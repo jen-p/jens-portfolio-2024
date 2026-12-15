@@ -1,5 +1,13 @@
 [
   {
+    "id": "reading-2026",
+    "title": "2026, Wrapped in Pages",
+    "desc": "My reading year in review, built from my Goodreads and StoryGraph exports",
+    "link": "/experiments/reading-2026/index.html",
+    "hero": "/images/experiments/reading-2026.png",
+    "alt": "2026, wrapped in pages: Jen's reading year in review"
+  },
+  {
     "id": "cursor-party",
     "title": "Cursor Party",
     "desc": "Experiments with Cursor",
@@ -14,13 +22,5 @@
     "link": "/experiments/timeline/",
     "hero": "/images/experiments/timeline.png",
     "alt": "something"
-  },
-  {
-    "id": "reading-2026",
-    "title": "2026, Wrapped in Pages",
-    "desc": "My reading year in review, built from my Goodreads and StoryGraph exports",
-    "link": "/experiments/reading-2026/",
-    "hero": "/images/experiments/reading-2026.png",
-    "alt": "2026, wrapped in pages: Jen's reading year in review"
   }
 ]
