@@ -6,3 +6,10 @@ package-lock.json
 /.next
 /.next/*
 out
+.agents
+.claude
+
+# Work-in-progress case study capture: raw notes and sanitized drafts for
+# confidential/employer work, kept out of version control entirely.
+# See .claude/skills/case-study-capture/SKILL.md
+/case-studies-drafts/
