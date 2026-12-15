@@ -35,11 +35,20 @@ em.t{font-style:italic}
 /* hero */
 .hero h1{font-size:clamp(56px,13vw,150px)}
 .hero h1 span{color:var(--marigold)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:24px 32px;border-top:1px solid var(--hair);padding-top:28px}
-.stat .num{font-size:clamp(44px,7vw,72px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px 32px;border-top:1px solid var(--hair);padding-top:28px}
+/* Size each number to its own column, so "100,714" never spills into its neighbour; columns drop to 2 or 1 before it gets too small. */
+.stat{container-type:inline-size;min-width:0}
+.stat .num{font-size:clamp(40px,22cqi,72px);white-space:nowrap}
 .stat .label{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:8px}
 .note{font-family:var(--mono);font-size:12.5px;color:var(--dim);line-height:1.6;max-width:70ch}
 
+/* goal (ink slab) */
+.s-goal{background:var(--ink)}
+.goalbar{display:flex;gap:2px;height:28px}
+.goalbar > div{border-radius:4px;display:flex;align-items:center;padding-inline:10px;font-family:var(--mono);font-size:13px;color:var(--on-light);white-space:nowrap;overflow:hidden;min-width:0}
+.goalbar .met{background:var(--marigold)}
+.goalbar .over{background:var(--rose)}
+.goalscale{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12.5px;color:var(--dim);margin-top:-18px}
 /* authors (marigold slab) */
 .s-authors{background:var(--marigold);color:var(--on-light)}
 .s-authors .eyebrow,.s-authors .lede,.s-authors .note{color:var(--on-light-dim)}
@@ -53,17 +62,23 @@ em.t{font-style:italic}
 .callout{background:var(--on-light);color:var(--marigold);padding:22px 24px;border-radius:4px;display:grid;gap:6px}
 .callout p{color:var(--paper)}
 
-/* favourites: library card */
+/* favourites: list on the teal slab, in the same language as the authors list */
 .s-fav{background:var(--teal)}
-.card{background:#f6efe0;color:#2a2219;border-radius:3px;padding:22px clamp(14px,3vw,28px) 26px;box-shadow:0 18px 40px rgba(0,0,0,.28);overflow-x:auto}
-.card-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:2px solid #b8413a;padding-bottom:10px;font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#b8413a}
-.card table{width:100%;border-collapse:collapse;min-width:520px}
-.card td{border-bottom:1px solid rgba(60,90,150,.35);padding:9px 8px;vertical-align:baseline}
-.card td.date{font-family:var(--mono);color:#6b2bb0;transform:rotate(-2deg);white-space:nowrap;width:9ch;font-size:14px}
-.card td.title{font-style:italic;font-size:19px}
-.card td.au{font-family:var(--mono);font-size:13px;color:#5a4f44}
-.card td.tag{text-align:right;width:8ch}
-.stamp{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid #b8413a;color:#b8413a;padding:2px 6px;border-radius:2px;display:inline-block;transform:rotate(-3deg)}
+.card{display:grid}
+.card-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--paper);padding-bottom:10px;font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.card table,.card tbody{display:block;width:100%}
+.card tr{display:grid;grid-template-columns:7ch minmax(0,1fr) minmax(0,16ch) 8ch;gap:4px 16px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--hair)}
+.card td{padding:0;min-width:0}
+.card td.date{font-family:var(--mono);font-size:13px;letter-spacing:.04em;color:var(--marigold);white-space:nowrap}
+.card td.title{font-family:var(--display);font-weight:700;font-size:clamp(19px,2.4vw,24px);line-height:1.15}
+.card td.au{font-family:var(--mono);font-size:13px;color:var(--dim)}
+.card td.tag{text-align:right}
+.stamp{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--on-light);background:var(--rose);padding:3px 9px;border-radius:999px;display:inline-block;white-space:nowrap}
+@media (max-width:640px){
+  .card tr{grid-template-columns:7ch minmax(0,1fr) auto}
+  .card td.au{grid-column:2;grid-row:2}
+  .card td.tag{grid-column:3;grid-row:1}
+}
 .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
 .split > div{min-width:0;display:grid;gap:10px;align-content:start}
 .split .num{font-size:clamp(48px,8vw,84px);color:var(--marigold)}
@@ -135,6 +150,13 @@ em.t{font-style:italic}
 .listens .t{font-style:italic;min-width:0}
 .listens .h{font-family:var(--mono);font-variant-numeric:tabular-nums}
 .listens .a{grid-column:1/-1;font-family:var(--mono);font-size:12.5px;color:var(--dim)}
+/* mini floating menu back to the portfolio */
+.sitenav{position:fixed;top:max(12px,env(safe-area-inset-top));left:12px;z-index:10;display:flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(43,20,55,.82);border:1px solid var(--hair);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.sitenav a{color:var(--paper);text-decoration:none;padding:7px 12px;border-radius:999px}
+.sitenav a:hover{background:rgba(251,247,255,.12)}
+.sitenav a:focus-visible{outline:2px solid var(--marigold);outline-offset:1px}
+.sitenav .sep{color:var(--dim)}
+.slab.hero{padding-top:clamp(76px,9vw,104px)}
 footer{padding:40px 16px 56px;background:var(--plum)}
 footer .wrap{gap:10px}
 @media (prefers-reduced-motion:no-preference){
@@ -144,7 +166,9 @@ footer .wrap{gap:10px}
 </style>
 </head>
 <body>
-
+<nav class="sitenav" aria-label="Site">
+  <a href="/">← Portfolio</a><span class="sep" aria-hidden="true">·</span><a href="/experiments/">Experiments</a>
+</nav>
 
 <section class="slab hero">
   <div class="wrap">
@@ -158,6 +182,24 @@ footer .wrap{gap:10px}
       <div class="stat"><div class="num" id="s-avg"></div><div class="label">average rating</div></div>
     </div>
     <p class="note">Sources: your StoryGraph and Goodreads exports from Dec 15, merged. StoryGraph supplied reread dates and half-star ratings. Goodreads added six books StoryGraph was missing, plus page counts.</p>
+  </div>
+</section>
+
+<section class="slab s-goal">
+  <div class="wrap">
+    <div class="eyebrow">Reading goal</div>
+    <h2>Your goal was 180 books. You read <span id="g-total"></span>.</h2>
+    <p class="lede" id="g-lede"></p>
+    <div>
+      <div class="goalbar" id="g-bar" role="img"></div>
+    </div>
+    <div class="goalscale" aria-hidden="true"><span>0</span><span id="g-scale-end"></span></div>
+    <div class="stats">
+      <div class="stat"><div class="num" id="g-pct"></div><div class="label">of your goal</div></div>
+      <div class="stat"><div class="num" id="g-extra"></div><div class="label">books past it</div></div>
+      <div class="stat"><div class="num" id="g-when"></div><div class="label">when you hit 180</div></div>
+    </div>
+    <p class="note">Counts every book finished, rereads included, the same as the 248 above.</p>
   </div>
 </section>
 
@@ -179,7 +221,7 @@ footer .wrap{gap:10px}
     <div class="eyebrow">Favourites</div>
     <h2>Fifteen five-star books. Seven of them were the Expanse.</h2>
     <div class="card">
-      <div class="card-head"><span>Five stars · 2026</span><span>Date finished</span></div>
+      <div class="card-head"><span>Five stars · 2026 · by date finished</span></div>
       <table><tbody id="favs"></tbody></table>
     </div>
     <div class="split">
@@ -294,6 +336,22 @@ $('s-books').textContent = D.total;
 $('s-pages').textContent = fmt(D.pages);
 $('s-rr').textContent = D.rereads;
 $('s-avg').textContent = D.avg.toFixed(1) + '★';
+
+// reading goal
+const GOAL = 180;
+const extra = D.total - GOAL;
+let run = 0, hitMonth = null;
+for (let m = 1; m <= 12; m++) { run += D.monthly_books[m] || 0; if (hitMonth === null && run >= GOAL) hitMonth = m; }
+const months = D.daily.length / 30.44;
+$('g-total').textContent = D.total;
+$('g-lede').textContent = `You needed 15 books a month to get there. You averaged about ${Math.round(D.total / months)}, and you passed 180 in ${['January','February','March','April','May','June','July','August','September','October','November','December'][hitMonth-1]} with more than ${['','one','two','three','four','five','six'][12-hitMonth] || 12-hitMonth} months to spare.`;
+$('g-pct').textContent = Math.round(D.total / GOAL * 100) + '%';
+$('g-extra').textContent = '+' + extra;
+$('g-when').textContent = MON[hitMonth-1];
+$('g-scale-end').textContent = D.total;
+const bar = $('g-bar');
+bar.setAttribute('aria-label', `${D.total} books read against a goal of ${GOAL}: ${GOAL} toward the goal, then ${extra} more.`);
+bar.innerHTML = `<div class="met" style="flex:${GOAL}" title="${GOAL} books: the goal">Goal · ${GOAL}</div><div class="over" style="flex:${extra}" title="${extra} books past the goal">+${extra}</div>`;
 
 $('authors').innerHTML = D.authors.slice(0,6).map((a,i) =>
   `<li><span class="rk">${String(i+1).padStart(2,'0')}</span><span class="who">${esc(a.a)}<small>avg ${a.avg.toFixed(2)}★${a.rr ? ` · ${a.rr} reread${a.rr>1?'s':''}` : ''}</small></span><span class="n">${a.n}</span></li>`).join('');
