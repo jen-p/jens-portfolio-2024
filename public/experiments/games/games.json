@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:37:11.531Z",
+  "builtAt": "2026-12-16T17:40:16.051Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -3051,7 +3051,7 @@
     {
       "id": "classic-lightning-returns-final-fantasy-xiii",
       "title": "Lightning Returns: Final Fantasy XIII",
-      "console": null,
+      "console": "PS3",
       "amount": "some",
       "years": null,
       "cover": "covers/art-classic-lightning-returns-final-fantasy-xiii.jpg",
