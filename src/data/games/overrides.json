@@ -1,3 +1,6 @@
 {
-  "ori-and-the-blind-forest": { "hidden": true, "notes": "Never got it to run" }
+  "ori-and-the-blind-forest": { "hidden": true, "notes": "Never got it to run" },
+  "batman-aa": { "sameAs": "batman-arkham-asylum" },
+  "p4a": { "title": "Persona 4 Arena" },
+  "marvel-ult-alliance": { "title": "Marvel: Ultimate Alliance" }
 }

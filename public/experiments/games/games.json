@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T16:49:58.090Z",
+  "builtAt": "2026-12-16T17:03:15.429Z",
   "games": [
     {
       "id": "monster-hunter-world",
@@ -1056,7 +1056,8 @@
       "rating": null,
       "notes": null,
       "platforms": [
-        "steam"
+        "steam",
+        "xbox"
       ],
       "copies": [
         {
@@ -1065,6 +1066,13 @@
           "title": "Batman: Arkham Asylum GOTY Edition",
           "playtimeMinutes": 1170,
           "lastPlayed": "2017-03-13T02:13:12.000Z"
+        },
+        {
+          "platform": "xbox",
+          "platformId": "1396901900",
+          "title": "Batman: AA GOTY",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2013-09-03T02:17:38.000Z"
         }
       ]
     },
@@ -1833,7 +1841,8 @@
       "rating": null,
       "notes": null,
       "platforms": [
-        "steam"
+        "steam",
+        "xbox"
       ],
       "copies": [
         {
@@ -1842,6 +1851,13 @@
           "title": "Alan Wake",
           "playtimeMinutes": 286,
           "lastPlayed": "2012-06-03T07:00:00.000Z"
+        },
+        {
+          "platform": "xbox",
+          "platformId": "1297287173",
+          "title": "Alan Wake",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2010-06-19T03:03:56.000Z"
         }
       ]
     },
@@ -2346,6 +2362,174 @@
           "title": "Half-Life 2",
           "playtimeMinutes": 1,
           "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "beautiful-katamari",
+      "title": "Beautiful Katamari",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2014-03-01T23:14:22.000Z",
+      "cover": "covers/xbox-1313671132.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1313671132",
+          "title": "Beautiful Katamari",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2014-03-01T23:14:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "fez",
+      "title": "Fez",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2014-03-09T15:39:12.000Z",
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1480657344",
+          "title": "Fez",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2014-03-09T15:39:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-xiii",
+      "title": "FINAL FANTASY XIII",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2013-06-17T01:39:46.000Z",
+      "cover": "covers/xbox-1397819364.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1397819364",
+          "title": "FINAL FANTASY XIII",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2013-06-17T01:39:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-xiii-2",
+      "title": "FINAL FANTASY XIII-2",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2013-07-26T01:18:48.000Z",
+      "cover": "covers/xbox-1397819398.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1397819398",
+          "title": "FINAL FANTASY XIII-2",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2013-07-26T01:18:48.000Z"
+        }
+      ]
+    },
+    {
+      "id": "marvel-ult-alliance",
+      "title": "Marvel: Ultimate Alliance",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2009-11-27T22:43:30.000Z",
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1096157146",
+          "title": "Marvel Ult. Alliance",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2009-11-27T22:43:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mass-effect",
+      "title": "Mass Effect",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2009-10-31T02:50:20.000Z",
+      "cover": "covers/xbox-1297287144.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1297287144",
+          "title": "Mass Effect",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2009-10-31T02:50:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "p4a",
+      "title": "Persona 4 Arena",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2014-12-29T01:22:20.000Z",
+      "cover": "covers/xbox-1161365458.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1161365458",
+          "title": "P4A",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2014-12-29T01:22:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "red-dead-redemption",
+      "title": "Red Dead Redemption",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2010-06-19T22:56:02.000Z",
+      "cover": "covers/xbox-1414793259.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1414793259",
+          "title": "Red Dead Redemption",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2010-06-19T22:56:02.000Z"
         }
       ]
     }

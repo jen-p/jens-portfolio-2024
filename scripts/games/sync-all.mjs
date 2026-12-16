@@ -11,6 +11,7 @@ const syncs = [
   ['gog', fs.existsSync(process.env.GALAXY_DB || 'C:/ProgramData/GOG.com/Galaxy/storage/galaxy-2.0.db')],
   ['ea', process.env.EA_TOKEN],
   ['playstation', process.env.PSN_NPSSO],
+  ['xbox', process.env.XBOX_API_KEY],
 ];
 
 const failed = [];

@@ -38,6 +38,7 @@ const copies = fs
 
 // Group copies: first by store id cross-references, then by title slug.
 const idByStoreKey = new Map();
+const foldedIds = new Set(); // Ids folded into another entry by "sameAs".
 const entries = new Map();
 for (const copy of copies) {
   const storeKey = `${STORE_KEY[copy.platform] ?? copy.platform}_${copy.platformId}`;
@@ -45,7 +46,10 @@ for (const copy of copies) {
     idByStoreKey.get(storeKey) ??
     (copy.otherReleases ?? []).map((k) => idByStoreKey.get(k)).find(Boolean) ??
     slug(copy.title);
-  while (overrides[id]?.sameAs) id = overrides[id].sameAs;
+  while (overrides[id]?.sameAs) {
+    foldedIds.add(id);
+    id = overrides[id].sameAs;
+  }
   if (!entries.has(id)) entries.set(id, []);
   entries.get(id).push(copy);
   idByStoreKey.set(storeKey, id);
@@ -84,7 +88,7 @@ for (const [id, group] of entries) {
 }
 
 for (const id of Object.keys(overrides)) {
-  if (!entries.has(id)) console.warn(`overrides.json: no game with id "${id}"`);
+  if (!entries.has(id) && !foldedIds.has(id)) console.warn(`overrides.json: no game with id "${id}"`);
 }
 
 games.sort((a, b) => b.playtimeMinutes - a.playtimeMinutes || a.title.localeCompare(b.title));

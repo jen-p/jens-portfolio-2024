@@ -136,7 +136,8 @@ function renderGrid() {
     ]);
     const bar = el('div', { className: 'bar' }, [el('div', { style: `width:${(g.playtimeMinutes / max) * 100}%` })]);
     const meta = el('div', { className: 'meta' }, [
-      el('span', { className: 'hours', textContent: fmtHours(g.playtimeMinutes) }),
+      // Some platforms (e.g. Xbox 360) never tracked time: played, but hours unknown.
+      el('span', { className: 'hours', textContent: g.playtimeMinutes ? fmtHours(g.playtimeMinutes) : 'hours unknown' }),
       g.lastPlayed ? el('span', { textContent: `last ${fmtDate(g.lastPlayed)}` }) : null,
     ]);
     const chips = el('div', { className: 'chips' }, g.platforms.map((p) =>
