@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jen's Games, by Hours Played</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Data comes from games.json, built by scripts/games/build.mjs. */
+:root{
+  --bg:#12131f; --panel:#1c1e2e; --text:#f3f1fa; --dim:rgba(243,241,250,.66); --hair:rgba(243,241,250,.14);
+  --accent:#f4b23e;
+  --steam:#66c0f4; --gog:#b58cf0; --ea:#ff6a4d; --xbox:#5dc21e; --playstation:#3d7cf5; --nintendo:#ff5a5f;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--display);line-height:1.4}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(72px,8vw,96px) 16px 80px}
+/* mini floating menu back to the portfolio, as on the reading page */
+.sitenav{position:fixed;top:max(12px,env(safe-area-inset-top));left:12px;z-index:10;display:flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(18,19,31,.82);border:1px solid var(--hair);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.sitenav a{color:var(--text);text-decoration:none;padding:7px 12px;border-radius:999px}
+.sitenav a:hover{background:rgba(243,241,250,.12)}
+.sitenav a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.sitenav .sep{color:var(--dim)}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+h1{font-size:clamp(44px,9vw,104px);font-weight:800;line-height:.92;letter-spacing:-.02em;margin:10px 0 0;text-wrap:balance}
+h1 span{color:var(--accent)}
+.stats{display:flex;flex-wrap:wrap;gap:16px 40px;margin:32px 0 0;padding-top:24px;border-top:1px solid var(--hair)}
+.stat .num{font-size:clamp(32px,5vw,52px);font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.stat .label{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:6px}
+.controls{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin:40px 0 24px;font-family:var(--mono);font-size:13px}
+.group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.group > span{color:var(--dim);margin-right:4px}
+button{font:inherit;color:var(--text);background:transparent;border:1px solid var(--hair);border-radius:999px;padding:6px 12px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+input[type=search]{font:inherit;color:var(--text);background:transparent;border:1px solid var(--hair);border-radius:999px;padding:6px 14px;min-width:200px;flex:1;max-width:320px}
+input[type=search]::placeholder{color:var(--dim)}
+input[type=search]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:28px 18px}
+.game{display:grid;gap:8px;align-content:start}
+.cover{position:relative;aspect-ratio:2/3;border-radius:8px;overflow:hidden;background:var(--panel)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .fallback{position:absolute;inset:0;display:grid;place-items:center;padding:14px;text-align:center;font-weight:700;font-size:18px;line-height:1.15;background:linear-gradient(160deg,var(--panel),#2a2d45)}
+.rank{position:absolute;top:8px;left:8px;font-family:var(--mono);font-size:12px;background:rgba(18,19,31,.82);padding:3px 7px;border-radius:999px}
+.title{font-weight:700;font-size:16px;line-height:1.2}
+.meta{font-family:var(--mono);font-size:12px;color:var(--dim);display:flex;flex-wrap:wrap;gap:4px 10px}
+.hours{color:var(--text);font-variant-numeric:tabular-nums}
+.bar{height:4px;border-radius:2px;background:var(--hair);overflow:hidden}
+.bar > div{height:100%;background:var(--accent)}
+.chips{display:flex;gap:4px;flex-wrap:wrap}
+.chip{font-family:var(--mono);font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid currentColor}
+.stars{color:var(--accent);letter-spacing:.1em;font-size:14px}
+/* rating mode (local edit server only) */
+.stars.rate{display:flex;gap:2px;letter-spacing:0}
+.stars.rate button{border:0;border-radius:4px;padding:2px 3px;background:none;color:var(--accent);font-size:18px;line-height:1}
+.stars.rate button:hover{background:var(--hair)}
+.stars.rate[aria-busy="true"]{opacity:.5}
+/* series: ranked bars, one hue (#c98a1f passes the palette checks on this surface) */
+.series{margin-top:56px;display:grid;gap:14px;position:relative}
+.series-list{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.series-row{width:100%;display:grid;grid-template-columns:minmax(120px,230px) 1fr;gap:16px;align-items:center;text-align:left;border:0;border-radius:6px;padding:5px 8px;background:none;min-height:32px}
+.series-row:hover,.series-row:focus-visible{background:var(--hair)}
+.series-row[aria-pressed="true"]{background:var(--hair)}
+.series-name{font-weight:700;font-size:15px;line-height:1.2}
+.series-count{display:block;font-family:var(--mono);font-size:11.5px;color:var(--dim);font-weight:400;margin-top:2px}
+.series-track{display:flex;align-items:center;gap:8px;min-width:0}
+.series-bar{height:14px;border-radius:0 4px 4px 0;background:#c98a1f;flex:none}
+.series-value{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.series-value.none{color:var(--dim)}
+@media (max-width:560px){.series-row{grid-template-columns:1fr;gap:6px;padding:8px}}
+.series-more{justify-self:start;font-family:var(--mono);font-size:13px}
+.series-note{font-family:var(--mono);font-size:12px;color:var(--dim);margin:0}
+.tip{position:absolute;z-index:3;pointer-events:none;background:var(--panel);border:1px solid var(--hair);border-radius:8px;padding:10px 12px;font-family:var(--mono);font-size:12px;line-height:1.6;min-width:220px;max-width:320px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.tip b{font-family:var(--display);font-size:14px;display:block;margin-bottom:4px}
+.tip .row{display:flex;justify-content:space-between;gap:16px}
+.tip .row span:last-child{font-variant-numeric:tabular-nums;color:var(--dim)}
+.series-chip{border-color:#c98a1f}
+.edit-banner{position:sticky;top:60px;z-index:2;margin:0 0 24px;padding:10px 14px;border-radius:8px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:13px}
+.notes{font-size:14px;color:var(--dim);margin:0}
+.empty{color:var(--dim);font-family:var(--mono)}
+/* classics: games from before playtime was tracked, grouped by how much */
+.classics{margin-top:88px;padding-top:40px;border-top:1px solid var(--hair);display:grid;gap:12px}
+.classics h2{font-size:clamp(32px,5.6vw,60px);font-weight:800;line-height:.95;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.classics .lede{color:var(--dim);font-size:18px;margin:0 0 8px;max-width:60ch}
+.amount{margin-top:28px;display:grid;gap:16px}
+.amount h3{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0}
+footer{margin-top:56px;font-family:var(--mono);font-size:12px;color:var(--dim)}
+footer a{color:var(--dim)}
+</style>
+</head>
+<body>
+<nav class="sitenav" aria-label="Site">
+  <a href="/">← Portfolio</a><span class="sep" aria-hidden="true">·</span><a href="/experiments/">Experiments</a>
+</nav>
+<main class="wrap">
+  <p class="edit-banner" id="edit-banner" role="status" hidden>Rating mode: click a star to save it, or click it again to clear. Stop the edit server to turn editing off.</p>
+  <div class="eyebrow">Jen's game library</div>
+  <h1>Every game, by <span>hours played</span></h1>
+  <div class="stats" id="stats"></div>
+
+  <section class="series" id="series" aria-labelledby="series-heading" hidden>
+    <h2 class="eyebrow" id="series-heading">Hours by series</h2>
+    <ol class="series-list" id="series-list"></ol>
+    <button type="button" class="series-more" id="series-more" hidden></button>
+    <p class="series-note">Classics count as games in a series but add no hours. Select a series to show only its games.</p>
+    <div class="tip" id="series-tip" role="tooltip" hidden></div>
+  </section>
+
+  <div class="controls">
+    <div class="group" id="sort" role="group" aria-label="Sort by">
+      <span>Sort</span>
+      <button data-sort="hours" aria-pressed="true">Hours</button>
+      <button data-sort="recent" aria-pressed="false">Last played</button>
+      <button data-sort="rating" aria-pressed="false">Rating</button>
+      <button data-sort="title" aria-pressed="false">A–Z</button>
+    </div>
+    <div class="group" id="platforms" role="group" aria-label="Platform"><span>Platform</span></div>
+    <button type="button" class="series-chip" id="series-chip" hidden></button>
+    <input type="search" id="search" placeholder="Find a game" aria-label="Find a game" autocomplete="off">
+  </div>
+
+  <ul class="grid" id="grid"></ul>
+  <p class="empty" id="empty" hidden>No games match.</p>
+
+  <section class="classics" id="classics" hidden>
+    <div class="eyebrow">Before the clock was running</div>
+    <h2>The games that came before</h2>
+    <p class="lede">From cartridges and discs, before anything counted the hours. Sorted by how much I played them.</p>
+    <div id="amounts"></div>
+  </section>
+
+  <footer>
+    <span id="synced"></span> · <a href="/experiments/">More experiments</a>
+  </footer>
+</main>
+
+<script>
+const PLATFORM_NAMES = { steam: 'Steam', gog: 'GOG', ea: 'EA', xbox: 'Xbox', playstation: 'PlayStation', nintendo: 'Switch', pc: 'PC' };
+const state = { sort: 'hours', platform: 'all', query: '', series: null };
+// Search ignores case, accents and symbols: "knights of the old" finds
+// "STAR WARS™ Knights of the Old Republic™", "pokemon" finds "Pokémon".
+const fold = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, '');
+let games = [];
+let classics = [];
+let series = [];
+// Ids in the selected series, for filtering the grid and the classics.
+const seriesIds = () => {
+  const s = series.find((x) => x.name === state.series);
+  return s ? new Set([...s.games, ...s.classics].map((g) => g.id)) : null;
+};
+// True only when served by the local edit server (npm run games:rate), never on the live site.
+let editing = false;
+
+// Read-only stars, or clickable ones in rating mode. Click the current rating to clear it.
+function renderStars(item) {
+  if (!editing) {
+    return item.rating
+      ? el('div', { className: 'stars', textContent: '★'.repeat(item.rating) + '☆'.repeat(5 - item.rating), ariaLabel: `${item.rating} out of 5` })
+      : null;
+  }
+  const group = el('div', { className: 'stars rate', role: 'group', ariaLabel: `Rate ${item.title}` });
+  for (let n = 1; n <= 5; n++) {
+    const button = el('button', { type: 'button', textContent: n <= (item.rating ?? 0) ? '★' : '☆', ariaLabel: `${n} out of 5` });
+    button.setAttribute('aria-pressed', String(item.rating === n));
+    button.addEventListener('click', () => saveRating(item, item.rating === n ? null : n, group));
+    group.append(button);
+  }
+  return group;
+}
+
+async function saveRating(item, rating, group) {
+  group.setAttribute('aria-busy', 'true');
+  try {
+    const res = await fetch('/__rating', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: item.id, rating }),
+    });
+    if (!res.ok) throw new Error(await res.text());
+    item.rating = rating;
+    renderGrid();
+    renderClassics();
+  } catch (err) {
+    group.removeAttribute('aria-busy');
+    alert(`Couldn't save the rating: ${err.message}`);
+  }
+}
+
+const fmtHours = (min) => {
+  const h = min / 60;
+  return h >= 10 ? `${Math.round(h).toLocaleString()}h` : h >= 1 ? `${h.toFixed(1)}h` : `${min}m`;
+};
+const fmtDate = (iso) => iso ? new Date(iso).toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : null;
+const el = (tag, props = {}, children = []) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children.filter((c) => c !== null && c !== undefined));
+  return node;
+};
+
+const sorters = {
+  hours: (a, b) => b.playtimeMinutes - a.playtimeMinutes,
+  recent: (a, b) => (b.lastPlayed ?? '').localeCompare(a.lastPlayed ?? ''),
+  rating: (a, b) => (b.rating ?? -1) - (a.rating ?? -1) || b.playtimeMinutes - a.playtimeMinutes,
+  title: (a, b) => a.title.localeCompare(b.title),
+};
+
+function renderStats() {
+  const minutes = games.reduce((s, g) => s + g.playtimeMinutes, 0);
+  const stats = [
+    [games.length.toLocaleString(), 'games played'],
+    [Math.round(minutes / 60).toLocaleString(), 'hours'],
+    [Math.round(minutes / 60 / 24).toLocaleString(), 'days, end to end'],
+  ];
+  document.getElementById('stats').replaceChildren(...stats.map(([num, label]) =>
+    el('div', { className: 'stat' }, [el('div', { className: 'num', textContent: num }), el('div', { className: 'label', textContent: label })])));
+}
+
+function renderPlatforms() {
+  const group = document.getElementById('platforms');
+  const present = [...new Set(games.flatMap((g) => g.platforms))];
+  for (const p of ['all', ...present]) {
+    const button = el('button', { textContent: p === 'all' ? 'All' : PLATFORM_NAMES[p] ?? p });
+    button.dataset.platform = p;
+    button.setAttribute('aria-pressed', String(p === state.platform));
+    group.append(button);
+  }
+}
+
+function renderGrid() {
+  const max = Math.max(1, ...games.map((g) => g.playtimeMinutes));
+  const byHours = [...games].sort(sorters.hours);
+  const rank = new Map(byHours.map((g, i) => [g.id, i + 1]));
+  const shown = games
+    .filter((g) => state.platform === 'all' || g.platforms.includes(state.platform))
+    .filter((g) => !state.query || fold(g.title).includes(state.query))
+    .filter((g) => !state.series || seriesIds().has(g.id))
+    .sort(sorters[state.sort]);
+
+  document.getElementById('grid').replaceChildren(...shown.map((g) => {
+    const cover = el('div', { className: 'cover' }, [
+      g.cover ? el('img', { src: g.cover, alt: '', loading: 'lazy' }) : el('div', { className: 'fallback', textContent: g.title }),
+      el('span', { className: 'rank', textContent: `#${rank.get(g.id)}` }),
+    ]);
+    const bar = el('div', { className: 'bar' }, [el('div', { style: `width:${(g.playtimeMinutes / max) * 100}%` })]);
+    const meta = el('div', { className: 'meta' }, [
+      // Some platforms (e.g. Xbox 360) never tracked time: played, but hours unknown.
+      el('span', { className: 'hours', textContent: g.playtimeMinutes ? fmtHours(g.playtimeMinutes) : 'hours unknown' }),
+      g.lastPlayed ? el('span', { textContent: `last ${fmtDate(g.lastPlayed)}` }) : null,
+    ]);
+    const chips = el('div', { className: 'chips' }, g.platforms.map((p) =>
+      el('span', { className: 'chip', textContent: PLATFORM_NAMES[p] ?? p, style: `color:var(--${p}, var(--dim))` })));
+    const stars = renderStars(g);
+    const notes = g.notes ? el('p', { className: 'notes', textContent: g.notes }) : null;
+    return el('li', { className: 'game' }, [cover, el('div', { className: 'title', textContent: g.title }), bar, meta, stars, chips, notes]);
+  }));
+  document.getElementById('empty').hidden = shown.length > 0;
+}
+
+// Ranked bars of hours per series. Every value is printed; the tooltip adds the top games.
+function renderSeries() {
+  if (!series.length) return;
+  const section = document.getElementById('series');
+  const tip = document.getElementById('series-tip');
+  const max = Math.max(1, ...series.map((s) => s.playtimeMinutes));
+  const countText = (s) => [
+    s.games.length ? `${s.games.length} game${s.games.length === 1 ? '' : 's'}` : null,
+    s.classics.length ? `${s.classics.length} classic${s.classics.length === 1 ? '' : 's'}` : null,
+  ].filter(Boolean).join(' + ');
+
+  const showTip = (s, row) => {
+    const top = s.games.filter((g) => g.playtimeMinutes).slice(0, 4);
+    tip.replaceChildren(
+      el('b', { textContent: s.name }),
+      ...top.map((g) => el('div', { className: 'row' }, [el('span', { textContent: g.title }), el('span', { textContent: fmtHours(g.playtimeMinutes) })])),
+      s.games.length > top.length ? el('div', { textContent: `+ ${s.games.length - top.length} more` }) : null,
+      s.classics.length ? el('div', { textContent: `Classics: ${s.classics.map((c) => c.title).join(', ')}` }) : null,
+    );
+    const box = section.getBoundingClientRect();
+    const r = row.getBoundingClientRect();
+    tip.style.left = `${Math.max(0, Math.min(r.left - box.left + 230, box.width - 330))}px`;
+    tip.style.top = `${r.bottom - box.top + 4}px`;
+    tip.hidden = false;
+  };
+  const hideTip = () => { tip.hidden = true; };
+
+  // Top 10 by default, so the chart doesn't push the games far down the page.
+  const TOP = 10;
+  const visible = state.allSeries || series.length <= TOP + 2 ? series : series.slice(0, TOP);
+  const more = document.getElementById('series-more');
+  more.hidden = series.length <= TOP + 2;
+  more.textContent = state.allSeries ? 'Show top 10' : `Show all ${series.length} series`;
+  more.setAttribute('aria-expanded', String(Boolean(state.allSeries)));
+  document.getElementById('series-list').replaceChildren(...visible.map((s) => {
+    const ratio = s.playtimeMinutes / max;
+    const row = el('button', { type: 'button', className: 'series-row', ariaLabel: `${s.name}: ${s.playtimeMinutes ? fmtHours(s.playtimeMinutes) : 'no tracked hours'}, ${countText(s)}` }, [
+      el('span', { className: 'series-name', textContent: s.name }, [el('span', { className: 'series-count', textContent: countText(s) })]),
+      el('span', { className: 'series-track' }, [
+        s.playtimeMinutes ? el('span', { className: 'series-bar', style: `width:calc((100% - 5em) * ${ratio})` }) : null,
+        el('span', { className: `series-value${s.playtimeMinutes ? '' : ' none'}`, textContent: s.playtimeMinutes ? fmtHours(s.playtimeMinutes) : 'classics only' }),
+      ]),
+    ]);
+    row.setAttribute('aria-pressed', String(state.series === s.name));
+    row.addEventListener('pointerenter', () => showTip(s, row));
+    row.addEventListener('pointerleave', hideTip);
+    row.addEventListener('focus', () => showTip(s, row));
+    row.addEventListener('blur', hideTip);
+    row.addEventListener('click', () => setSeries(state.series === s.name ? null : s.name));
+    return el('li', {}, [row]);
+  }));
+  section.hidden = false;
+}
+
+function setSeries(name) {
+  state.series = name;
+  const chip = document.getElementById('series-chip');
+  chip.hidden = !name;
+  chip.textContent = name ? `Series: ${name} ✕` : '';
+  chip.setAttribute('aria-label', name ? `Clear series filter: ${name}` : '');
+  for (const row of document.querySelectorAll('.series-row')) {
+    row.setAttribute('aria-pressed', String(row.querySelector('.series-name').firstChild.textContent === name));
+  }
+  renderGrid();
+  renderClassics();
+  if (name) document.querySelector('.controls').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function bindToggle(groupId, key) {
+  document.getElementById(groupId).addEventListener('click', (e) => {
+    const button = e.target.closest('button');
+    if (!button) return;
+    state[key] = button.dataset[key];
+    for (const b of e.currentTarget.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b === button));
+    renderGrid();
+  });
+}
+
+function renderClassics() {
+  const section = document.getElementById('classics');
+  const ids = seriesIds();
+  const shown = classics.filter((c) => (!state.query || fold(c.title).includes(state.query)) && (!ids || ids.has(c.id)));
+  section.hidden = shown.length === 0;
+  if (!shown.length) return;
+  const groups = [['a lot', 'A lot'], ['some', 'Some'], ['a little', 'A little']];
+  document.getElementById('amounts').replaceChildren(...groups
+    .map(([amount, label]) => [label, shown.filter((c) => c.amount === amount)])
+    .filter(([, list]) => list.length)
+    .map(([label, list]) => el('div', { className: 'amount' }, [
+      el('h3', { textContent: label }),
+      el('ul', { className: 'grid' }, list.map((c) => {
+        const cover = el('div', { className: 'cover' }, [
+          c.cover ? el('img', { src: c.cover, alt: '', loading: 'lazy' }) : el('div', { className: 'fallback', textContent: c.title }),
+        ]);
+        const meta = el('div', { className: 'meta' }, [
+          c.console ? el('span', { className: 'hours', textContent: c.console }) : null,
+          c.years ? el('span', { textContent: c.years }) : null,
+        ]);
+        const stars = renderStars(c);
+        const notes = c.notes ? el('p', { className: 'notes', textContent: c.notes }) : null;
+        return el('li', { className: 'game' }, [cover, el('div', { className: 'title', textContent: c.title }), meta, stars, notes]);
+      })),
+    ])));
+}
+
+fetch('games.json')
+  .then((res) => res.json())
+  .then((data) => {
+    games = data.games;
+    document.getElementById('synced').textContent = `Synced ${new Date(data.builtAt).toLocaleDateString('en-US', { dateStyle: 'medium' })}`;
+    renderStats();
+    renderPlatforms();
+    renderGrid();
+    classics = data.classics ?? [];
+    series = data.series ?? [];
+    renderSeries();
+    renderClassics();
+    document.getElementById('series-chip').addEventListener('click', () => setSeries(null));
+    document.getElementById('series-more').addEventListener('click', () => {
+      state.allSeries = !state.allSeries;
+      renderSeries();
+    });
+    bindToggle('sort', 'sort');
+    bindToggle('platforms', 'platform');
+    document.getElementById('search').addEventListener('input', (e) => {
+      state.query = fold(e.target.value).trim();
+      renderGrid();
+      renderClassics();
+    });
+    // Only the local edit server answers /__edit; skip the check anywhere else.
+    if (['localhost', '127.0.0.1'].includes(location.hostname)) {
+      fetch('/__edit').then((res) => {
+        if (!res.ok) return;
+        editing = true;
+        document.getElementById('edit-banner').hidden = false;
+        renderGrid();
+        renderClassics();
+      }).catch(() => {});
+    }
+  });
+</script>
+</body>
+</html>

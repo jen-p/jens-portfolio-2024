@@ -13,3 +13,13 @@ out
 # confidential/employer work, kept out of version control entirely.
 # See .claude/skills/case-study-capture/SKILL.md
 /case-studies-drafts/
+
+# API keys and tokens for the games library sync (scripts/games)
+.env
+.env*.local
+
+# Games library: raw synced data lists every owned game, and private overrides
+# can name hidden ones. Only the built page data is published.
+/src/data/games/*.json
+!/src/data/games/overrides.json
+!/src/data/games/series.json

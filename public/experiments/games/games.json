@@ -1,0 +1,3676 @@
+{
+  "builtAt": "2026-12-16T18:08:12.058Z",
+  "games": [
+    {
+      "id": "animal-crossing-new-horizons",
+      "title": "Animal Crossing: New Horizons",
+      "playtimeMinutes": 51300,
+      "lastPlayed": null,
+      "cover": "covers/art-animal-crossing-new-horizons.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-animal-crossing-new-horizons",
+          "title": "Animal Crossing: New Horizons",
+          "playtimeMinutes": 51300,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "monster-hunter-world",
+      "title": "Monster Hunter: World",
+      "playtimeMinutes": 30116,
+      "lastPlayed": "2024-08-25T01:38:27.000Z",
+      "cover": "covers/steam-582010.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "582010",
+          "title": "Monster Hunter: World",
+          "playtimeMinutes": 30116,
+          "lastPlayed": "2024-08-25T01:38:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dragon-age-inquisition",
+      "title": "Dragon Age: Inquisition",
+      "playtimeMinutes": 24071,
+      "lastPlayed": "2024-07-21T15:21:44.000Z",
+      "cover": "covers/steam-1222690.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "ea",
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "ea",
+          "platformId": "Origin.OFR.50.0001131",
+          "title": "Dragon Age: Inquisition",
+          "playtimeMinutes": 21397,
+          "lastPlayed": "2024-06-16T20:06:19.000Z"
+        },
+        {
+          "platform": "steam",
+          "platformId": "1222690",
+          "title": "Dragon Age™ Inquisition",
+          "playtimeMinutes": 2674,
+          "lastPlayed": "2024-07-21T15:21:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "persona-5-royal",
+      "title": "Persona 5 Royal",
+      "playtimeMinutes": 22717,
+      "lastPlayed": "2020-05-02T16:43:33.530Z",
+      "cover": "covers/playstation-CUSA17416_00.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "playstation",
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA17416_00",
+          "title": "Persona 5 Royal",
+          "playtimeMinutes": 11617,
+          "lastPlayed": "2020-05-02T16:43:33.530Z"
+        },
+        {
+          "platform": "nintendo",
+          "platformId": "mine-persona-5-royal",
+          "title": "Persona 5 Royal",
+          "playtimeMinutes": 11100,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "fire-emblem-three-houses",
+      "title": "Fire Emblem: Three Houses",
+      "playtimeMinutes": 22200,
+      "lastPlayed": null,
+      "cover": "covers/art-fire-emblem-three-houses.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-fire-emblem-three-houses",
+          "title": "Fire Emblem: Three Houses",
+          "playtimeMinutes": 22200,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "persona-5",
+      "title": "Persona 5",
+      "playtimeMinutes": 17536,
+      "lastPlayed": "2020-09-08T19:41:24.530Z",
+      "cover": "covers/playstation-CUSA05877_00.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA05877_00",
+          "title": "Persona 5",
+          "playtimeMinutes": 17536,
+          "lastPlayed": "2020-09-08T19:41:24.530Z"
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-zelda-breath-of-the-wild",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "playtimeMinutes": 16500,
+      "lastPlayed": null,
+      "cover": "covers/art-the-legend-of-zelda-breath-of-the-wild.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-the-legend-of-zelda-breath-of-the-wild",
+          "title": "The Legend of Zelda: Breath of the Wild",
+          "playtimeMinutes": 16500,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "cyberpunk-2077",
+      "title": "Cyberpunk 2077",
+      "playtimeMinutes": 16371,
+      "lastPlayed": "2023-12-03T19:53:09.000Z",
+      "cover": "covers/steam-1091500.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1091500",
+          "title": "Cyberpunk 2077",
+          "playtimeMinutes": 16371,
+          "lastPlayed": "2023-12-03T19:53:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher-3-wild-hunt",
+      "title": "The Witcher 3: Wild Hunt - Complete Edition",
+      "playtimeMinutes": 13188,
+      "lastPlayed": "2023-07-02T17:38:36.000Z",
+      "cover": "covers/gog-1207664643.webp",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "gog"
+      ],
+      "copies": [
+        {
+          "platform": "gog",
+          "platformId": "1207664643",
+          "title": "The Witcher 3: Wild Hunt - Complete Edition",
+          "playtimeMinutes": 7459,
+          "lastPlayed": "2019-04-14T20:33:00.000Z"
+        },
+        {
+          "platform": "gog",
+          "platformId": "1495134320",
+          "title": "The Witcher 3: Wild Hunt - Complete Edition",
+          "playtimeMinutes": 5729,
+          "lastPlayed": "2023-07-02T17:38:36.000Z"
+        },
+        {
+          "platform": "gog",
+          "platformId": "2021941787",
+          "title": "The Witcher 3: Wild Hunt",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-zelda-tears-of-the-kingdom",
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "playtimeMinutes": 11400,
+      "lastPlayed": null,
+      "cover": "covers/art-the-legend-of-zelda-tears-of-the-kingdom.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-the-legend-of-zelda-tears-of-the-kingdom",
+          "title": "The Legend of Zelda: Tears of the Kingdom",
+          "playtimeMinutes": 11400,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "persona-3-reload",
+      "title": "Persona 3 Reload",
+      "playtimeMinutes": 11355,
+      "lastPlayed": "2026-08-22T13:30:40.000Z",
+      "cover": "covers/steam-2161700.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "2161700",
+          "title": "Persona 3 Reload",
+          "playtimeMinutes": 11355,
+          "lastPlayed": "2026-08-22T13:30:40.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monster-hunter-rise",
+      "title": "Monster Hunter Rise",
+      "playtimeMinutes": 10800,
+      "lastPlayed": null,
+      "cover": "covers/art-monster-hunter-rise.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-monster-hunter-rise",
+          "title": "Monster Hunter Rise",
+          "playtimeMinutes": 10800,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "baldur-s-gate-3",
+      "title": "Baldur's Gate 3",
+      "playtimeMinutes": 10113,
+      "lastPlayed": "2023-09-23T21:38:00.000Z",
+      "cover": "covers/steam-1086940.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1086940",
+          "title": "Baldur's Gate 3",
+          "playtimeMinutes": 10113,
+          "lastPlayed": "2023-09-23T21:38:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mass-effect-andromeda",
+      "title": "Mass Effect: Andromeda",
+      "playtimeMinutes": 8258,
+      "lastPlayed": null,
+      "cover": "covers/art-mass-effect-andromeda.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "ea"
+      ],
+      "copies": [
+        {
+          "platform": "ea",
+          "platformId": "Origin.OFR.50.0001646",
+          "title": "Mass Effect: Andromeda",
+          "playtimeMinutes": 8258,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-xv",
+      "title": "FINAL FANTASY XV",
+      "playtimeMinutes": 7213,
+      "lastPlayed": "2018-03-25T18:04:57.410Z",
+      "cover": "covers/playstation-CUSA01633_00.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA01633_00",
+          "title": "FINAL FANTASY XV",
+          "playtimeMinutes": 7213,
+          "lastPlayed": "2018-03-25T18:04:57.410Z"
+        },
+        {
+          "platform": "playstation",
+          "platformId": "CUSA06300_00",
+          "title": "FINAL FANTASY XV",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2018-03-07T00:30:10.770Z"
+        }
+      ]
+    },
+    {
+      "id": "harvest-moon-the-winds-of-anthos",
+      "title": "Harvest Moon: The Winds of Anthos",
+      "playtimeMinutes": 6846,
+      "lastPlayed": "2026-06-09T12:00:11.000Z",
+      "cover": "covers/steam-2140650.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "2140650",
+          "title": "Harvest Moon: The Winds of Anthos",
+          "playtimeMinutes": 6846,
+          "lastPlayed": "2026-06-09T12:00:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "horizon-forbidden-west",
+      "title": "Horizon Forbidden West™ Complete Edition",
+      "playtimeMinutes": 6655,
+      "lastPlayed": "2024-06-02T12:38:10.000Z",
+      "cover": "covers/steam-2420110.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "2420110",
+          "title": "Horizon Forbidden West™ Complete Edition",
+          "playtimeMinutes": 6655,
+          "lastPlayed": "2024-06-02T12:38:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mass-effect-legendary-edition",
+      "title": "Mass Effect™ Legendary Edition",
+      "playtimeMinutes": 6375,
+      "lastPlayed": "2026-06-09T11:40:56.000Z",
+      "cover": "covers/steam-1328670.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1328670",
+          "title": "Mass Effect™ Legendary Edition",
+          "playtimeMinutes": 6375,
+          "lastPlayed": "2026-06-09T11:40:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-vii-remake",
+      "title": "FINAL FANTASY VII REMAKE",
+      "playtimeMinutes": 6207,
+      "lastPlayed": "2020-05-30T17:05:18.330Z",
+      "cover": "covers/playstation-CUSA07211_00.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA07211_00",
+          "title": "FINAL FANTASY VII REMAKE",
+          "playtimeMinutes": 6207,
+          "lastPlayed": "2020-05-30T17:05:18.330Z"
+        }
+      ]
+    },
+    {
+      "id": "fire-emblem-engage",
+      "title": "Fire Emblem Engage",
+      "playtimeMinutes": 6000,
+      "lastPlayed": null,
+      "cover": "covers/art-fire-emblem-engage.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-fire-emblem-engage",
+          "title": "Fire Emblem Engage",
+          "playtimeMinutes": 6000,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "ghost-of-tsushima",
+      "title": "Ghost of Tsushima",
+      "playtimeMinutes": 5830,
+      "lastPlayed": "2024-11-25T20:51:40.050Z",
+      "cover": "covers/playstation-CUSA11456_00.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA11456_00",
+          "title": "Ghost of Tsushima",
+          "playtimeMinutes": 5829,
+          "lastPlayed": "2024-11-25T20:51:40.050Z"
+        },
+        {
+          "platform": "playstation",
+          "platformId": "CUSA18331_00",
+          "title": "Ghost of Tsushima",
+          "playtimeMinutes": 1,
+          "lastPlayed": "2024-10-14T22:02:52.220Z"
+        }
+      ]
+    },
+    {
+      "id": "monster-hunter-wilds",
+      "title": "Monster Hunter Wilds",
+      "playtimeMinutes": 5621,
+      "lastPlayed": "2026-09-11T20:20:25.000Z",
+      "cover": "covers/steam-2246340.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "2246340",
+          "title": "Monster Hunter Wilds",
+          "playtimeMinutes": 5621,
+          "lastPlayed": "2026-09-11T20:20:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "harvest-moon-home-sweet-home-special-edition",
+      "title": "Harvest Moon: Home Sweet Home Special Edition",
+      "playtimeMinutes": 4976,
+      "lastPlayed": "2026-10-02T01:44:24.000Z",
+      "cover": "covers/steam-3523840.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "3523840",
+          "title": "Harvest Moon: Home Sweet Home Special Edition",
+          "playtimeMinutes": 4976,
+          "lastPlayed": "2026-10-02T01:44:24.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dragon-age-the-veilguard",
+      "title": "Dragon Age™: The Veilguard",
+      "playtimeMinutes": 4958,
+      "lastPlayed": "2024-12-22T18:10:09.000Z",
+      "cover": "covers/steam-1845910.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1845910",
+          "title": "Dragon Age™: The Veilguard",
+          "playtimeMinutes": 4958,
+          "lastPlayed": "2024-12-22T18:10:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-legends-arceus",
+      "title": "Pokémon Legends: Arceus",
+      "playtimeMinutes": 4800,
+      "lastPlayed": null,
+      "cover": "covers/art-pokemon-legends-arceus.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-pokemon-legends-arceus",
+          "title": "Pokémon Legends: Arceus",
+          "playtimeMinutes": 4800,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "mass-effect-2-2010",
+      "title": "Mass Effect 2 (2010)",
+      "playtimeMinutes": 4581,
+      "lastPlayed": "2017-03-05T22:13:44.000Z",
+      "cover": "covers/steam-24980.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "steam",
+        "ea"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "24980",
+          "title": "Mass Effect 2 (2010)",
+          "playtimeMinutes": 4581,
+          "lastPlayed": "2017-03-05T22:13:44.000Z"
+        },
+        {
+          "platform": "ea",
+          "platformId": "Origin.OFR.50.0005262",
+          "title": "Mass Effect™ 2 (2010)",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "hogwarts-legacy",
+      "title": "Hogwarts Legacy",
+      "playtimeMinutes": 4533,
+      "lastPlayed": "2023-03-12T02:56:16.000Z",
+      "cover": "covers/steam-990080.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "990080",
+          "title": "Hogwarts Legacy",
+          "playtimeMinutes": 4533,
+          "lastPlayed": "2023-03-12T02:56:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "star-wars-knights-of-the-old-republic-ii-the-sith-lords",
+      "title": "STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™",
+      "playtimeMinutes": 4160,
+      "lastPlayed": "2016-01-25T04:24:59.000Z",
+      "cover": "covers/steam-208580.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "208580",
+          "title": "STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™",
+          "playtimeMinutes": 4160,
+          "lastPlayed": "2016-01-25T04:24:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "gotham-knights",
+      "title": "Gotham Knights",
+      "playtimeMinutes": 4144,
+      "lastPlayed": "2024-01-27T19:04:58.000Z",
+      "cover": "covers/steam-1496790.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1496790",
+          "title": "Gotham Knights",
+          "playtimeMinutes": 4144,
+          "lastPlayed": "2024-01-27T19:04:58.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mass-effect",
+      "title": "Mass Effect (2007)",
+      "playtimeMinutes": 3901,
+      "lastPlayed": "2012-05-20T07:00:00.000Z",
+      "cover": "covers/steam-17460.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "steam",
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "17460",
+          "title": "Mass Effect (2007)",
+          "playtimeMinutes": 3901,
+          "lastPlayed": "2012-05-20T07:00:00.000Z"
+        },
+        {
+          "platform": "xbox",
+          "platformId": "1297287144",
+          "title": "Mass Effect",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2009-10-31T02:50:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dragon-age-origins",
+      "title": "Dragon Age: Origins - Ultimate Edition",
+      "playtimeMinutes": 3536,
+      "lastPlayed": "2024-07-08T23:57:21.000Z",
+      "cover": "covers/steam-47810.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "47810",
+          "title": "Dragon Age: Origins - Ultimate Edition",
+          "playtimeMinutes": 3536,
+          "lastPlayed": "2024-07-08T23:57:21.000Z"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher",
+      "title": "The Witcher: Enhanced Edition",
+      "playtimeMinutes": 3482,
+      "lastPlayed": "2016-08-20T23:32:06.000Z",
+      "cover": "covers/steam-20900.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam",
+        "gog"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "20900",
+          "title": "The Witcher: Enhanced Edition",
+          "playtimeMinutes": 3482,
+          "lastPlayed": "2016-08-20T23:32:06.000Z"
+        },
+        {
+          "platform": "gog",
+          "platformId": "1207658924",
+          "title": "The Witcher: Enhanced Edition",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "stardew-valley",
+      "title": "Stardew Valley",
+      "playtimeMinutes": 3073,
+      "lastPlayed": "2025-10-25T20:26:00.000Z",
+      "cover": "covers/steam-413150.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "413150",
+          "title": "Stardew Valley",
+          "playtimeMinutes": 3073,
+          "lastPlayed": "2025-10-25T20:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "star-wars-knights-of-the-old-republic",
+      "title": "STAR WARS™ Knights of the Old Republic™",
+      "playtimeMinutes": 3044,
+      "lastPlayed": "2016-01-16T00:25:31.000Z",
+      "cover": "covers/steam-32370.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "32370",
+          "title": "STAR WARS™ Knights of the Old Republic™",
+          "playtimeMinutes": 3044,
+          "lastPlayed": "2016-01-16T00:25:31.000Z"
+        }
+      ]
+    },
+    {
+      "id": "elden-ring",
+      "title": "ELDEN RING",
+      "playtimeMinutes": 2973,
+      "lastPlayed": "2024-07-04T20:06:06.000Z",
+      "cover": "covers/steam-1245620.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1245620",
+          "title": "ELDEN RING",
+          "playtimeMinutes": 2973,
+          "lastPlayed": "2024-07-04T20:06:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "persona5-strikers",
+      "title": "Persona®5 Strikers",
+      "playtimeMinutes": 2838,
+      "lastPlayed": "2021-03-13T00:23:51.250Z",
+      "cover": "covers/playstation-CUSA19640_00.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA19640_00",
+          "title": "Persona®5 Strikers",
+          "playtimeMinutes": 2838,
+          "lastPlayed": "2021-03-13T00:23:51.250Z"
+        }
+      ]
+    },
+    {
+      "id": "batman-arkham-knight",
+      "title": "Batman™: Arkham Knight",
+      "playtimeMinutes": 2801,
+      "lastPlayed": "2024-04-20T22:40:22.000Z",
+      "cover": "covers/steam-208650.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "208650",
+          "title": "Batman™: Arkham Knight",
+          "playtimeMinutes": 2801,
+          "lastPlayed": "2024-04-20T22:40:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "persona-3-portable",
+      "title": "Persona 3 Portable",
+      "playtimeMinutes": 2400,
+      "lastPlayed": null,
+      "cover": "covers/art-persona-3-portable.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-persona-3-portable",
+          "title": "Persona 3 Portable",
+          "playtimeMinutes": 2400,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "title": "Control",
+      "playtimeMinutes": 2214,
+      "lastPlayed": "2020-08-29T16:35:51.110Z",
+      "cover": "covers/playstation-CUSA11461_00.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA11461_00",
+          "title": "Control",
+          "playtimeMinutes": 2214,
+          "lastPlayed": "2020-08-29T16:35:51.110Z"
+        }
+      ]
+    },
+    {
+      "id": "birushana-rising-flower-of-genpei",
+      "title": "Birushana: Rising Flower of Genpei",
+      "playtimeMinutes": 2100,
+      "lastPlayed": null,
+      "cover": "covers/art-birushana-rising-flower-of-genpei.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-birushana-rising-flower-of-genpei",
+          "title": "Birushana: Rising Flower of Genpei",
+          "playtimeMinutes": 2100,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "the-longest-journey",
+      "title": "The Longest Journey",
+      "playtimeMinutes": 2051,
+      "lastPlayed": "2017-07-29T21:28:30.000Z",
+      "cover": "covers/steam-6310.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "6310",
+          "title": "The Longest Journey",
+          "playtimeMinutes": 2051,
+          "lastPlayed": "2017-07-29T21:28:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "evil-genius",
+      "title": "Evil Genius",
+      "playtimeMinutes": 2022,
+      "lastPlayed": "2014-06-15T20:43:52.000Z",
+      "cover": "covers/steam-3720.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "3720",
+          "title": "Evil Genius",
+          "playtimeMinutes": 2022,
+          "lastPlayed": "2014-06-15T20:43:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "detroit-become-human",
+      "title": "Detroit: Become Human™",
+      "playtimeMinutes": 2016,
+      "lastPlayed": "2024-10-14T22:05:08.490Z",
+      "cover": "covers/playstation-CUSA08344_00.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA08344_00",
+          "title": "Detroit: Become Human™",
+          "playtimeMinutes": 1844,
+          "lastPlayed": "2024-10-14T22:05:08.490Z"
+        },
+        {
+          "platform": "playstation",
+          "platformId": "CUSA10347_00",
+          "title": "Detroit: Become Human™",
+          "playtimeMinutes": 172,
+          "lastPlayed": "2018-05-10T00:52:52.120Z"
+        }
+      ]
+    },
+    {
+      "id": "batman-arkham-city",
+      "title": "Batman: Arkham City GOTY",
+      "playtimeMinutes": 1952,
+      "lastPlayed": "2024-01-26T23:02:59.000Z",
+      "cover": "covers/steam-200260.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "200260",
+          "title": "Batman: Arkham City GOTY",
+          "playtimeMinutes": 1952,
+          "lastPlayed": "2024-01-26T23:02:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "i-am-setsuna",
+      "title": "I am Setsuna",
+      "playtimeMinutes": 1874,
+      "lastPlayed": "2017-07-23T21:56:36.000Z",
+      "cover": "covers/steam-441830.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "441830",
+          "title": "I am Setsuna",
+          "playtimeMinutes": 1874,
+          "lastPlayed": "2017-07-23T21:56:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "star-wars-jedi-survivor",
+      "title": "STAR WARS Jedi: Survivor™",
+      "playtimeMinutes": 1845,
+      "lastPlayed": "2023-07-04T16:27:01.000Z",
+      "cover": "covers/steam-1774580.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1774580",
+          "title": "STAR WARS Jedi: Survivor™",
+          "playtimeMinutes": 1845,
+          "lastPlayed": "2023-07-04T16:27:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-iii-3d-remake",
+      "title": "Final Fantasy III (3D Remake)",
+      "playtimeMinutes": 1641,
+      "lastPlayed": "2019-04-06T04:15:31.000Z",
+      "cover": "covers/steam-239120.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "239120",
+          "title": "Final Fantasy III (3D Remake)",
+          "playtimeMinutes": 1641,
+          "lastPlayed": "2019-04-06T04:15:31.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beyond-good-and-evil",
+      "title": "Beyond Good & Evil",
+      "playtimeMinutes": 1522,
+      "lastPlayed": "2017-07-12T01:06:30.000Z",
+      "cover": "covers/steam-15130.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "15130",
+          "title": "Beyond Good & Evil",
+          "playtimeMinutes": 1522,
+          "lastPlayed": "2017-07-12T01:06:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "overcooked-2",
+      "title": "Overcooked! 2",
+      "playtimeMinutes": 1500,
+      "lastPlayed": null,
+      "cover": "covers/art-overcooked-2.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "nintendo",
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-overcooked-2",
+          "title": "Overcooked! 2",
+          "playtimeMinutes": 1500,
+          "lastPlayed": null
+        },
+        {
+          "platform": "steam",
+          "platformId": "728880",
+          "title": "Overcooked! 2",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-zelda-link-s-awakening",
+      "title": "The Legend of Zelda: Link's Awakening",
+      "playtimeMinutes": 1500,
+      "lastPlayed": null,
+      "cover": "covers/art-the-legend-of-zelda-link-s-awakening.png",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-the-legend-of-zelda-link-s-awakening",
+          "title": "The Legend of Zelda: Link's Awakening",
+          "playtimeMinutes": 1500,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "mass-effect-3-2012",
+      "title": "Mass Effect™ 3 (2012)",
+      "playtimeMinutes": 1489,
+      "lastPlayed": null,
+      "cover": "covers/art-mass-effect-3-2012.jpg",
+      "rating": 5,
+      "notes": null,
+      "platforms": [
+        "ea"
+      ],
+      "copies": [
+        {
+          "platform": "ea",
+          "platformId": "Origin.OFR.50.0005237",
+          "title": "Mass Effect™ 3 (2012)",
+          "playtimeMinutes": 1489,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "left-4-dead-2",
+      "title": "Left 4 Dead 2",
+      "playtimeMinutes": 1466,
+      "lastPlayed": "2011-12-10T08:00:00.000Z",
+      "cover": "covers/steam-550.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "550",
+          "title": "Left 4 Dead 2",
+          "playtimeMinutes": 1466,
+          "lastPlayed": "2011-12-10T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "psychonauts-2",
+      "title": "Psychonauts 2",
+      "playtimeMinutes": 1417,
+      "lastPlayed": "2021-09-04T03:19:45.000Z",
+      "cover": "covers/steam-607080.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "607080",
+          "title": "Psychonauts 2",
+          "playtimeMinutes": 1417,
+          "lastPlayed": "2021-09-04T03:19:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "star-wars-jedi-fallen-order",
+      "title": "STAR WARS Jedi: Fallen Order™ ",
+      "playtimeMinutes": 1376,
+      "lastPlayed": "2021-02-07T20:26:26.000Z",
+      "cover": "covers/steam-1172380.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1172380",
+          "title": "STAR WARS Jedi: Fallen Order™ ",
+          "playtimeMinutes": 1376,
+          "lastPlayed": "2021-02-07T20:26:26.000Z"
+        }
+      ]
+    },
+    {
+      "id": "team-fortress-2",
+      "title": "Team Fortress 2",
+      "playtimeMinutes": 1370,
+      "lastPlayed": null,
+      "cover": "covers/steam-440.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "440",
+          "title": "Team Fortress 2",
+          "playtimeMinutes": 1370,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-type-0-hd",
+      "title": "FINAL FANTASY TYPE-0 HD",
+      "playtimeMinutes": 1369,
+      "lastPlayed": "2017-02-17T00:00:20.160Z",
+      "cover": "covers/playstation-CUSA00994_00.jpg",
+      "rating": 1,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA00994_00",
+          "title": "FINAL FANTASY TYPE-0 HD",
+          "playtimeMinutes": 1369,
+          "lastPlayed": "2017-02-17T00:00:20.160Z"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher-2-assassins-of-kings",
+      "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
+      "playtimeMinutes": 1309,
+      "lastPlayed": "2016-08-25T00:32:01.000Z",
+      "cover": "covers/steam-20920.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "20920",
+          "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
+          "playtimeMinutes": 1309,
+          "lastPlayed": "2016-08-25T00:32:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dreamfall-the-longest-journey",
+      "title": "Dreamfall: The Longest Journey",
+      "playtimeMinutes": 1228,
+      "lastPlayed": "2017-08-05T05:02:35.000Z",
+      "cover": "covers/steam-6300.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "6300",
+          "title": "Dreamfall: The Longest Journey",
+          "playtimeMinutes": 1228,
+          "lastPlayed": "2017-08-05T05:02:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "batman-arkham-asylum",
+      "title": "Batman: Arkham Asylum GOTY Edition",
+      "playtimeMinutes": 1170,
+      "lastPlayed": "2017-03-13T02:13:12.000Z",
+      "cover": "covers/steam-35140.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam",
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "35140",
+          "title": "Batman: Arkham Asylum GOTY Edition",
+          "playtimeMinutes": 1170,
+          "lastPlayed": "2017-03-13T02:13:12.000Z"
+        },
+        {
+          "platform": "xbox",
+          "platformId": "1396901900",
+          "title": "Batman: AA GOTY",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2013-09-03T02:17:38.000Z"
+        }
+      ]
+    },
+    {
+      "id": "psychonauts",
+      "title": "Psychonauts",
+      "playtimeMinutes": 1131,
+      "lastPlayed": "2017-06-19T02:57:36.000Z",
+      "cover": "covers/steam-3830.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "3830",
+          "title": "Psychonauts",
+          "playtimeMinutes": 1131,
+          "lastPlayed": "2017-06-19T02:57:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "batman-the-telltale-series",
+      "title": "Batman - The Telltale Series",
+      "playtimeMinutes": 1061,
+      "lastPlayed": "2017-03-13T01:19:32.000Z",
+      "cover": "covers/steam-498240.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "498240",
+          "title": "Batman - The Telltale Series",
+          "playtimeMinutes": 1061,
+          "lastPlayed": "2017-03-13T01:19:32.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beacon-pines",
+      "title": "Beacon Pines",
+      "playtimeMinutes": 941,
+      "lastPlayed": "2025-11-01T21:50:36.000Z",
+      "cover": "covers/steam-1269640.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1269640",
+          "title": "Beacon Pines",
+          "playtimeMinutes": 941,
+          "lastPlayed": "2025-11-01T21:50:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "we-love-katamari-reroll-royal-reverie",
+      "title": "We Love Katamari REROLL+ Royal Reverie",
+      "playtimeMinutes": 917,
+      "lastPlayed": "2025-12-21T23:20:06.000Z",
+      "cover": "covers/steam-1730700.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1730700",
+          "title": "We Love Katamari REROLL+ Royal Reverie",
+          "playtimeMinutes": 917,
+          "lastPlayed": "2025-12-21T23:20:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ghost-trick-phantom-detective",
+      "title": "Ghost Trick: Phantom Detective",
+      "playtimeMinutes": 900,
+      "lastPlayed": null,
+      "cover": "covers/art-ghost-trick-phantom-detective.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-ghost-trick-phantom-detective",
+          "title": "Ghost Trick: Phantom Detective",
+          "playtimeMinutes": 900,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "pokemon-scarlet",
+      "title": "Pokémon Scarlet",
+      "playtimeMinutes": 900,
+      "lastPlayed": null,
+      "cover": "covers/art-pokemon-scarlet.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-pokemon-scarlet",
+          "title": "Pokémon Scarlet",
+          "playtimeMinutes": 900,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "wytchwood",
+      "title": "Wytchwood",
+      "playtimeMinutes": 900,
+      "lastPlayed": null,
+      "cover": "covers/art-wytchwood.png",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-wytchwood",
+          "title": "Wytchwood",
+          "playtimeMinutes": 900,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "star-wars-the-force-unleashed-ultimate-sith-edition",
+      "title": "STAR WARS™: The Force Unleashed™ Ultimate Sith Edition",
+      "playtimeMinutes": 857,
+      "lastPlayed": "2016-02-01T04:14:06.000Z",
+      "cover": "covers/steam-32430.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "32430",
+          "title": "STAR WARS™: The Force Unleashed™ Ultimate Sith Edition",
+          "playtimeMinutes": 857,
+          "lastPlayed": "2016-02-01T04:14:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "left-4-dead",
+      "title": "Left 4 Dead",
+      "playtimeMinutes": 828,
+      "lastPlayed": "2014-06-07T14:07:24.000Z",
+      "cover": "covers/steam-500.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "500",
+          "title": "Left 4 Dead",
+          "playtimeMinutes": 828,
+          "lastPlayed": "2014-06-07T14:07:24.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dragon-age-ii",
+      "title": "Dragon Age II: Ultimate Edition",
+      "playtimeMinutes": 784,
+      "lastPlayed": "2024-07-27T15:40:45.000Z",
+      "cover": "covers/steam-1238040.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1238040",
+          "title": "Dragon Age II: Ultimate Edition",
+          "playtimeMinutes": 784,
+          "lastPlayed": "2024-07-27T15:40:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "stray",
+      "title": "Stray",
+      "playtimeMinutes": 775,
+      "lastPlayed": "2022-07-23T17:47:37.000Z",
+      "cover": "covers/steam-1332010.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1332010",
+          "title": "Stray",
+          "playtimeMinutes": 775,
+          "lastPlayed": "2022-07-23T17:47:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monster-hunter-wilds-ascendance-beta-test",
+      "title": "Monster Hunter Wilds: Ascendance Beta test",
+      "playtimeMinutes": 719,
+      "lastPlayed": "2025-02-16T00:56:33.000Z",
+      "cover": "covers/steam-3065170.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "3065170",
+          "title": "Monster Hunter Wilds: Ascendance Beta test",
+          "playtimeMinutes": 719,
+          "lastPlayed": "2025-02-16T00:56:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "life-is-strange",
+      "title": "Life is Strange™",
+      "playtimeMinutes": 689,
+      "lastPlayed": "2017-03-02T00:52:38.000Z",
+      "cover": "covers/steam-319630.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "319630",
+          "title": "Life is Strange™",
+          "playtimeMinutes": 689,
+          "lastPlayed": "2017-03-02T00:52:38.000Z"
+        }
+      ]
+    },
+    {
+      "id": "death-stranding",
+      "title": "DEATH STRANDING™",
+      "playtimeMinutes": 647,
+      "lastPlayed": "2020-01-03T22:33:07.380Z",
+      "cover": "covers/playstation-CUSA11260_00.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA11260_00",
+          "title": "DEATH STRANDING™",
+          "playtimeMinutes": 647,
+          "lastPlayed": "2020-01-03T22:33:07.380Z"
+        }
+      ]
+    },
+    {
+      "id": "schrodinger-s-cat-burglar",
+      "title": "Schrodinger's Cat Burglar",
+      "playtimeMinutes": 633,
+      "lastPlayed": "2026-06-20T00:50:39.000Z",
+      "cover": "covers/steam-2111550.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "2111550",
+          "title": "Schrodinger's Cat Burglar",
+          "playtimeMinutes": 633,
+          "lastPlayed": "2026-06-20T00:50:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "the-expanse-a-telltale-series",
+      "title": "The Expanse: A Telltale Series",
+      "playtimeMinutes": 608,
+      "lastPlayed": "2025-08-25T18:27:30.000Z",
+      "cover": "covers/steam-1708010.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1708010",
+          "title": "The Expanse: A Telltale Series",
+          "playtimeMinutes": 608,
+          "lastPlayed": "2025-08-25T18:27:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "overcooked",
+      "title": "Overcooked",
+      "playtimeMinutes": 590,
+      "lastPlayed": "2018-12-30T05:14:16.000Z",
+      "cover": "covers/steam-448510.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "448510",
+          "title": "Overcooked",
+          "playtimeMinutes": 590,
+          "lastPlayed": "2018-12-30T05:14:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "whisper-of-the-house",
+      "title": "Whisper of the House",
+      "playtimeMinutes": 582,
+      "lastPlayed": "2026-05-15T00:39:20.000Z",
+      "cover": "covers/steam-2589500.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "2589500",
+          "title": "Whisper of the House",
+          "playtimeMinutes": 582,
+          "lastPlayed": "2026-05-15T00:39:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "oxenfree",
+      "title": "Oxenfree",
+      "playtimeMinutes": 575,
+      "lastPlayed": "2016-08-05T02:36:35.000Z",
+      "cover": "covers/steam-388880.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "388880",
+          "title": "Oxenfree",
+          "playtimeMinutes": 575,
+          "lastPlayed": "2016-08-05T02:36:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "night-in-the-woods",
+      "title": "Night in the Woods",
+      "playtimeMinutes": 571,
+      "lastPlayed": "2018-01-13T23:08:37.000Z",
+      "cover": "covers/steam-481510.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "481510",
+          "title": "Night in the Woods",
+          "playtimeMinutes": 571,
+          "lastPlayed": "2018-01-13T23:08:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "heavy-rain",
+      "title": "HEAVY RAIN™",
+      "playtimeMinutes": 544,
+      "lastPlayed": "2018-05-05T13:02:45.730Z",
+      "cover": "covers/playstation-CUSA02533_00.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA02533_00",
+          "title": "HEAVY RAIN™",
+          "playtimeMinutes": 544,
+          "lastPlayed": "2018-05-05T13:02:45.730Z"
+        }
+      ]
+    },
+    {
+      "id": "call-of-cthulhu",
+      "title": "Call of Cthulhu",
+      "playtimeMinutes": 526,
+      "lastPlayed": "2019-09-14T16:31:20.000Z",
+      "cover": "covers/steam-399810.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "399810",
+          "title": "Call of Cthulhu",
+          "playtimeMinutes": 526,
+          "lastPlayed": "2019-09-14T16:31:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "the-last-of-us-remastered",
+      "title": "The Last of Us™ Remastered",
+      "playtimeMinutes": 525,
+      "lastPlayed": "2017-01-04T00:01:18.480Z",
+      "cover": "covers/playstation-CUSA00552_00.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA00552_00",
+          "title": "The Last of Us™ Remastered",
+          "playtimeMinutes": 525,
+          "lastPlayed": "2017-01-04T00:01:18.480Z"
+        }
+      ]
+    },
+    {
+      "id": "murdered-soul-suspect",
+      "title": "MURDERED: SOUL SUSPECT™",
+      "playtimeMinutes": 517,
+      "lastPlayed": "2014-08-17T18:37:30.000Z",
+      "cover": "covers/steam-233290.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "233290",
+          "title": "MURDERED: SOUL SUSPECT™",
+          "playtimeMinutes": 517,
+          "lastPlayed": "2014-08-17T18:37:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "the-jackbox-party-pack-3",
+      "title": "The Jackbox Party Pack 3",
+      "playtimeMinutes": 514,
+      "lastPlayed": "2025-05-11T01:42:40.000Z",
+      "cover": "covers/steam-434170.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "434170",
+          "title": "The Jackbox Party Pack 3",
+          "playtimeMinutes": 514,
+          "lastPlayed": "2025-05-11T01:42:40.000Z"
+        }
+      ]
+    },
+    {
+      "id": "crypt-of-the-necrodancer",
+      "title": "Crypt of the NecroDancer",
+      "playtimeMinutes": 508,
+      "lastPlayed": "2017-03-12T16:55:23.000Z",
+      "cover": "covers/steam-247080.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "247080",
+          "title": "Crypt of the NecroDancer",
+          "playtimeMinutes": 508,
+          "lastPlayed": "2017-03-12T16:55:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "everything",
+      "title": "Everything",
+      "playtimeMinutes": 471,
+      "lastPlayed": "2017-05-20T17:18:58.220Z",
+      "cover": "covers/playstation-CUSA05962_00.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA05962_00",
+          "title": "Everything",
+          "playtimeMinutes": 471,
+          "lastPlayed": "2017-05-20T17:18:58.220Z"
+        }
+      ]
+    },
+    {
+      "id": "divinity-original-sin-2",
+      "title": "Divinity: Original Sin 2",
+      "playtimeMinutes": 450,
+      "lastPlayed": "2020-11-22T18:10:31.000Z",
+      "cover": "covers/steam-435150.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "435150",
+          "title": "Divinity: Original Sin 2",
+          "playtimeMinutes": 450,
+          "lastPlayed": "2020-11-22T18:10:31.000Z"
+        }
+      ]
+    },
+    {
+      "id": "injustice-gods-among-us",
+      "title": "Injustice: Gods Among Us Ultimate Edition",
+      "playtimeMinutes": 434,
+      "lastPlayed": "2014-06-07T20:34:49.000Z",
+      "cover": "covers/steam-242700.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "242700",
+          "title": "Injustice: Gods Among Us Ultimate Edition",
+          "playtimeMinutes": 434,
+          "lastPlayed": "2014-06-07T20:34:49.000Z"
+        }
+      ]
+    },
+    {
+      "id": "little-kitty-big-city",
+      "title": "Little Kitty, Big City",
+      "playtimeMinutes": 420,
+      "lastPlayed": null,
+      "cover": "covers/art-little-kitty-big-city.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-little-kitty-big-city",
+          "title": "Little Kitty, Big City",
+          "playtimeMinutes": 420,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "unpacking",
+      "title": "Unpacking",
+      "playtimeMinutes": 420,
+      "lastPlayed": null,
+      "cover": "covers/art-unpacking.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-unpacking",
+          "title": "Unpacking",
+          "playtimeMinutes": 420,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "star-wars-the-force-unleashed-ii",
+      "title": "STAR WARS™: The Force Unleashed™ II",
+      "playtimeMinutes": 385,
+      "lastPlayed": "2016-02-05T04:10:03.000Z",
+      "cover": "covers/steam-32500.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "32500",
+          "title": "STAR WARS™: The Force Unleashed™ II",
+          "playtimeMinutes": 385,
+          "lastPlayed": "2016-02-05T04:10:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "doki-doki-literature-club",
+      "title": "Doki Doki Literature Club",
+      "playtimeMinutes": 383,
+      "lastPlayed": "2018-04-21T23:11:27.000Z",
+      "cover": "covers/steam-698780.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "698780",
+          "title": "Doki Doki Literature Club",
+          "playtimeMinutes": 383,
+          "lastPlayed": "2018-04-21T23:11:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-iv-3d-remake",
+      "title": "Final Fantasy IV (3D Remake)",
+      "playtimeMinutes": 351,
+      "lastPlayed": "2019-03-08T03:25:03.000Z",
+      "cover": "covers/steam-312750.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "312750",
+          "title": "Final Fantasy IV (3D Remake)",
+          "playtimeMinutes": 351,
+          "lastPlayed": "2019-03-08T03:25:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "story-of-seasons-a-wonderful-life",
+      "title": "STORY OF SEASONS: A Wonderful Life",
+      "playtimeMinutes": 346,
+      "lastPlayed": "2025-12-21T19:22:00.000Z",
+      "cover": "covers/steam-2111170.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "2111170",
+          "title": "STORY OF SEASONS: A Wonderful Life",
+          "playtimeMinutes": 346,
+          "lastPlayed": "2025-12-21T19:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "broken-age",
+      "title": "Broken Age",
+      "playtimeMinutes": 330,
+      "lastPlayed": "2015-05-16T20:54:25.000Z",
+      "cover": "covers/steam-232790.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "232790",
+          "title": "Broken Age",
+          "playtimeMinutes": 330,
+          "lastPlayed": "2015-05-16T20:54:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "jade-empire-special-edition",
+      "title": "Jade Empire™: Special Edition",
+      "playtimeMinutes": 330,
+      "lastPlayed": null,
+      "cover": "covers/art-jade-empire-special-edition.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "ea"
+      ],
+      "copies": [
+        {
+          "platform": "ea",
+          "platformId": "OFB-EAST:1000017",
+          "title": "Jade Empire™: Special Edition",
+          "playtimeMinutes": 330,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "audiosurf",
+      "title": "Audiosurf",
+      "playtimeMinutes": 306,
+      "lastPlayed": "2011-09-13T07:00:00.000Z",
+      "cover": "covers/steam-12900.jpg",
+      "rating": 2,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "12900",
+          "title": "Audiosurf",
+          "playtimeMinutes": 306,
+          "lastPlayed": "2011-09-13T07:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "path-of-exile",
+      "title": "Path of Exile",
+      "playtimeMinutes": 306,
+      "lastPlayed": "2024-12-31T02:29:31.000Z",
+      "cover": "covers/steam-238960.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "238960",
+          "title": "Path of Exile",
+          "playtimeMinutes": 306,
+          "lastPlayed": "2024-12-31T02:29:31.000Z"
+        }
+      ]
+    },
+    {
+      "id": "quantum-break",
+      "title": "Quantum Break",
+      "playtimeMinutes": 300,
+      "lastPlayed": "2022-01-02T00:30:45.000Z",
+      "cover": "covers/steam-474960.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "474960",
+          "title": "Quantum Break",
+          "playtimeMinutes": 300,
+          "lastPlayed": "2022-01-02T00:30:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "super-mario-party",
+      "title": "Super Mario Party",
+      "playtimeMinutes": 300,
+      "lastPlayed": null,
+      "cover": "covers/art-super-mario-party.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-super-mario-party",
+          "title": "Super Mario Party",
+          "playtimeMinutes": 300,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "disco-elysium",
+      "title": "Disco Elysium",
+      "playtimeMinutes": 298,
+      "lastPlayed": "2020-08-23T22:22:47.000Z",
+      "cover": "covers/steam-632470.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "632470",
+          "title": "Disco Elysium",
+          "playtimeMinutes": 298,
+          "lastPlayed": "2020-08-23T22:22:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "alan-wake",
+      "title": "Alan Wake",
+      "playtimeMinutes": 286,
+      "lastPlayed": "2012-06-03T07:00:00.000Z",
+      "cover": "covers/steam-108710.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam",
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "108710",
+          "title": "Alan Wake",
+          "playtimeMinutes": 286,
+          "lastPlayed": "2012-06-03T07:00:00.000Z"
+        },
+        {
+          "platform": "xbox",
+          "platformId": "1297287173",
+          "title": "Alan Wake",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2010-06-19T03:03:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "tabletop-simulator",
+      "title": "Tabletop Simulator",
+      "playtimeMinutes": 285,
+      "lastPlayed": "2024-01-27T21:11:46.000Z",
+      "cover": "covers/steam-286160.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "286160",
+          "title": "Tabletop Simulator",
+          "playtimeMinutes": 285,
+          "lastPlayed": "2024-01-27T21:11:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "portal",
+      "title": "Portal",
+      "playtimeMinutes": 258,
+      "lastPlayed": null,
+      "cover": "covers/steam-400.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "400",
+          "title": "Portal",
+          "playtimeMinutes": 258,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "oxenfree-ii-lost-signals",
+      "title": "OXENFREE II: Lost Signals",
+      "playtimeMinutes": 248,
+      "lastPlayed": "2025-12-22T17:45:38.000Z",
+      "cover": "covers/steam-1574310.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1574310",
+          "title": "OXENFREE II: Lost Signals",
+          "playtimeMinutes": 248,
+          "lastPlayed": "2025-12-22T17:45:38.000Z"
+        }
+      ]
+    },
+    {
+      "id": "firewatch",
+      "title": "Firewatch",
+      "playtimeMinutes": 244,
+      "lastPlayed": "2016-09-06T21:24:53.000Z",
+      "cover": "covers/steam-383870.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "383870",
+          "title": "Firewatch",
+          "playtimeMinutes": 244,
+          "lastPlayed": "2016-09-06T21:24:53.000Z"
+        }
+      ]
+    },
+    {
+      "id": "tekken-7",
+      "title": "TEKKEN 7",
+      "playtimeMinutes": 228,
+      "lastPlayed": "2022-12-12T03:33:36.000Z",
+      "cover": "covers/steam-389730.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "389730",
+          "title": "TEKKEN 7",
+          "playtimeMinutes": 228,
+          "lastPlayed": "2022-12-12T03:33:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "once-upon-a-katamari",
+      "title": "Once Upon A KATAMARI",
+      "playtimeMinutes": 223,
+      "lastPlayed": "2026-08-18T01:15:51.000Z",
+      "cover": "covers/steam-1880620.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1880620",
+          "title": "Once Upon A KATAMARI",
+          "playtimeMinutes": 223,
+          "lastPlayed": "2026-08-18T01:15:51.000Z"
+        }
+      ]
+    },
+    {
+      "id": "world-of-goo",
+      "title": "World of Goo",
+      "playtimeMinutes": 202,
+      "lastPlayed": "2014-06-01T19:49:21.000Z",
+      "cover": "covers/steam-22000.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "22000",
+          "title": "World of Goo",
+          "playtimeMinutes": 202,
+          "lastPlayed": "2014-06-01T19:49:21.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dustborn",
+      "title": "Dustborn",
+      "playtimeMinutes": 167,
+      "lastPlayed": "2025-11-15T01:47:04.000Z",
+      "cover": "covers/steam-721180.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "721180",
+          "title": "Dustborn",
+          "playtimeMinutes": 167,
+          "lastPlayed": "2025-11-15T01:47:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "osmos",
+      "title": "Osmos",
+      "playtimeMinutes": 161,
+      "lastPlayed": "2012-11-08T08:00:00.000Z",
+      "cover": "covers/steam-29180.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "29180",
+          "title": "Osmos",
+          "playtimeMinutes": 161,
+          "lastPlayed": "2012-11-08T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "donut-county",
+      "title": "Donut County",
+      "playtimeMinutes": 98,
+      "lastPlayed": "2019-09-15T01:05:33.000Z",
+      "cover": "covers/steam-702670.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "702670",
+          "title": "Donut County",
+          "playtimeMinutes": 98,
+          "lastPlayed": "2019-09-15T01:05:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "lethal-company",
+      "title": "Lethal Company",
+      "playtimeMinutes": 92,
+      "lastPlayed": "2024-11-06T01:41:52.000Z",
+      "cover": "covers/steam-1966720.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1966720",
+          "title": "Lethal Company",
+          "playtimeMinutes": 92,
+          "lastPlayed": "2024-11-06T01:41:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "obduction",
+      "title": "Obduction",
+      "playtimeMinutes": 86,
+      "lastPlayed": "2017-07-03T21:13:41.000Z",
+      "cover": "covers/steam-306760.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "306760",
+          "title": "Obduction",
+          "playtimeMinutes": 86,
+          "lastPlayed": "2017-07-03T21:13:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monster-hunter-stories-3-twisted-reflection-trial-version",
+      "title": "Monster Hunter Stories 3: Twisted Reflection Trial Version",
+      "playtimeMinutes": 63,
+      "lastPlayed": "2026-02-11T01:42:13.000Z",
+      "cover": "covers/steam-3470630.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "3470630",
+          "title": "Monster Hunter Stories 3: Twisted Reflection Trial Version",
+          "playtimeMinutes": 63,
+          "lastPlayed": "2026-02-11T01:42:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cozy-grove",
+      "title": "Cozy Grove",
+      "playtimeMinutes": 60,
+      "lastPlayed": null,
+      "cover": "covers/art-cozy-grove.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-cozy-grove",
+          "title": "Cozy Grove",
+          "playtimeMinutes": 60,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "penumbra-overture",
+      "title": "Penumbra: Overture",
+      "playtimeMinutes": 60,
+      "lastPlayed": "2011-11-30T08:00:00.000Z",
+      "cover": "covers/steam-22180.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "22180",
+          "title": "Penumbra: Overture",
+          "playtimeMinutes": 60,
+          "lastPlayed": "2011-11-30T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "hatoful-boyfriend",
+      "title": "Hatoful Boyfriend",
+      "playtimeMinutes": 59,
+      "lastPlayed": "2016-08-17T02:43:28.000Z",
+      "cover": "covers/steam-310080.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "310080",
+          "title": "Hatoful Boyfriend",
+          "playtimeMinutes": 59,
+          "lastPlayed": "2016-08-17T02:43:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "spyro-reignited-trilogy",
+      "title": "Spyro™ Reignited Trilogy",
+      "playtimeMinutes": 58,
+      "lastPlayed": "2026-07-03T18:52:13.000Z",
+      "cover": "covers/steam-996580.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "996580",
+          "title": "Spyro™ Reignited Trilogy",
+          "playtimeMinutes": 58,
+          "lastPlayed": "2026-07-03T18:52:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "realmyst",
+      "title": "realMyst",
+      "playtimeMinutes": 56,
+      "lastPlayed": null,
+      "cover": "covers/steam-63600.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "63600",
+          "title": "realMyst",
+          "playtimeMinutes": 56,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "type-rider",
+      "title": "Type:Rider",
+      "playtimeMinutes": 48,
+      "lastPlayed": "2015-01-14T02:06:24.000Z",
+      "cover": "covers/steam-258890.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "258890",
+          "title": "Type:Rider",
+          "playtimeMinutes": 48,
+          "lastPlayed": "2015-01-14T02:06:24.000Z"
+        }
+      ]
+    },
+    {
+      "id": "the-cosmic-wheel-sisterhood",
+      "title": "The Cosmic Wheel Sisterhood",
+      "playtimeMinutes": 20,
+      "lastPlayed": "2025-11-24T13:15:42.000Z",
+      "cover": "covers/steam-1340480.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "1340480",
+          "title": "The Cosmic Wheel Sisterhood",
+          "playtimeMinutes": 20,
+          "lastPlayed": "2025-11-24T13:15:42.000Z"
+        }
+      ]
+    },
+    {
+      "id": "design-and-conjure-demo",
+      "title": "Design and Conjure Demo",
+      "playtimeMinutes": 15,
+      "lastPlayed": "2025-10-24T19:11:59.000Z",
+      "cover": "covers/steam-3641540.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "3641540",
+          "title": "Design and Conjure Demo",
+          "playtimeMinutes": 15,
+          "lastPlayed": "2025-10-24T19:11:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "half-life-2-deathmatch",
+      "title": "Half-Life 2: Deathmatch",
+      "playtimeMinutes": 15,
+      "lastPlayed": null,
+      "cover": "covers/steam-320.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "320",
+          "title": "Half-Life 2: Deathmatch",
+          "playtimeMinutes": 15,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "star-trek-online",
+      "title": "Star Trek Online",
+      "playtimeMinutes": 7,
+      "lastPlayed": "2019-09-15T00:12:42.000Z",
+      "cover": "covers/steam-9900.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "9900",
+          "title": "Star Trek Online",
+          "playtimeMinutes": 7,
+          "lastPlayed": "2019-09-15T00:12:42.000Z"
+        }
+      ]
+    },
+    {
+      "id": "half-life-2",
+      "title": "Half-Life 2",
+      "playtimeMinutes": 1,
+      "lastPlayed": null,
+      "cover": "covers/steam-220.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "steam",
+          "platformId": "220",
+          "title": "Half-Life 2",
+          "playtimeMinutes": 1,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "beautiful-katamari",
+      "title": "Beautiful Katamari",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2014-03-01T23:14:22.000Z",
+      "cover": "covers/xbox-1313671132.jpg",
+      "rating": 4,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1313671132",
+          "title": "Beautiful Katamari",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2014-03-01T23:14:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "fez",
+      "title": "Fez",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2014-03-09T15:39:12.000Z",
+      "cover": "covers/art-fez.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1480657344",
+          "title": "Fez",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2014-03-09T15:39:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "marvel-ult-alliance",
+      "title": "Marvel: Ultimate Alliance",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2009-11-27T22:43:30.000Z",
+      "cover": "covers/art-marvel-ult-alliance.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1096157146",
+          "title": "Marvel Ult. Alliance",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2009-11-27T22:43:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "p4a",
+      "title": "Persona 4 Arena",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2014-12-29T01:22:20.000Z",
+      "cover": "covers/xbox-1161365458.jpg",
+      "rating": 3,
+      "notes": null,
+      "platforms": [
+        "xbox"
+      ],
+      "copies": [
+        {
+          "platform": "xbox",
+          "platformId": "1161365458",
+          "title": "P4A",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2014-12-29T01:22:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "star-wars-the-old-republic",
+      "title": "Star Wars: The Old Republic",
+      "playtimeMinutes": 0,
+      "lastPlayed": null,
+      "cover": "covers/art-star-wars-the-old-republic.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-star-wars-the-old-republic",
+          "title": "Star Wars: The Old Republic",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    }
+  ],
+  "classics": [
+    {
+      "id": "classic-final-fantasy-vii",
+      "title": "Final Fantasy VII",
+      "console": "PS1",
+      "amount": "a lot",
+      "years": null,
+      "cover": "covers/art-classic-final-fantasy-vii.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-final-fantasy-viii",
+      "title": "Final Fantasy VIII",
+      "console": "PS1",
+      "amount": "a lot",
+      "years": null,
+      "cover": "covers/art-classic-final-fantasy-viii.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-hakuoki",
+      "title": "Hakuoki",
+      "console": "PSP / PS Vita / PS3",
+      "amount": "a lot",
+      "years": null,
+      "cover": "covers/art-classic-hakuoki.jpg",
+      "rating": 5,
+      "notes": null
+    },
+    {
+      "id": "classic-persona-3-fes",
+      "title": "Persona 3 FES",
+      "console": "PS2",
+      "amount": "a lot",
+      "years": null,
+      "cover": "covers/art-classic-persona-3-fes.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-persona-4",
+      "title": "Persona 4",
+      "console": "PS2",
+      "amount": "a lot",
+      "years": null,
+      "cover": "covers/art-classic-persona-4.jpg",
+      "rating": 5,
+      "notes": null
+    },
+    {
+      "id": "classic-persona-4-golden",
+      "title": "Persona 4 Golden",
+      "console": "PS Vita",
+      "amount": "a lot",
+      "years": null,
+      "cover": "covers/art-classic-persona-4-golden.jpg",
+      "rating": 5,
+      "notes": null
+    },
+    {
+      "id": "classic-the-legend-of-dragoon",
+      "title": "The Legend of Dragoon",
+      "console": "PS1",
+      "amount": "a lot",
+      "years": null,
+      "cover": "covers/art-classic-the-legend-of-dragoon.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-amplitude",
+      "title": "Amplitude",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-amplitude.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-final-fantasy-xiii",
+      "title": "Final Fantasy XIII",
+      "console": "Xbox 360",
+      "amount": "some",
+      "years": "2013",
+      "cover": "covers/art-classic-final-fantasy-xiii.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-final-fantasy-xiii-2",
+      "title": "Final Fantasy XIII-2",
+      "console": "Xbox 360",
+      "amount": "some",
+      "years": "2013",
+      "cover": "covers/art-classic-final-fantasy-xiii-2.jpg",
+      "rating": 2,
+      "notes": null
+    },
+    {
+      "id": "classic-fire-emblem-awakening",
+      "title": "Fire Emblem Awakening",
+      "console": "3DS",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-fire-emblem-awakening.jpg",
+      "rating": 5,
+      "notes": null
+    },
+    {
+      "id": "classic-fire-emblem-fates",
+      "title": "Fire Emblem Fates",
+      "console": "3DS",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-fire-emblem-fates.png",
+      "rating": 3,
+      "notes": null
+    },
+    {
+      "id": "classic-ghost-trick-phantom-detective",
+      "title": "Ghost Trick: Phantom Detective",
+      "console": "DS",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-ghost-trick-phantom-detective.jpg",
+      "rating": 5,
+      "notes": null
+    },
+    {
+      "id": "classic-harvest-moon-friends-of-mineral-town",
+      "title": "Harvest Moon: Friends of Mineral Town",
+      "console": "Game Boy Advance",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-harvest-moon-friends-of-mineral-town.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-harvest-moon-more-friends-of-mineral-town",
+      "title": "Harvest Moon: More Friends of Mineral Town",
+      "console": "Game Boy Advance",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-harvest-moon-more-friends-of-mineral-town.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-katamari-damacy",
+      "title": "Katamari Damacy",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-katamari-damacy.jpg",
+      "rating": 5,
+      "notes": null
+    },
+    {
+      "id": "classic-lightning-returns-final-fantasy-xiii",
+      "title": "Lightning Returns: Final Fantasy XIII",
+      "console": "PS3",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-lightning-returns-final-fantasy-xiii.jpg",
+      "rating": 5,
+      "notes": null
+    },
+    {
+      "id": "classic-littlebigplanet",
+      "title": "LittleBigPlanet",
+      "console": "PSP",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-littlebigplanet.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-metal-gear-solid",
+      "title": "Metal Gear Solid",
+      "console": "PS1",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-metal-gear-solid.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-metal-gear-solid-2-sons-of-liberty",
+      "title": "Metal Gear Solid 2: Sons of Liberty",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-metal-gear-solid-2-sons-of-liberty.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-monster-hunter-3ds",
+      "title": "Monster Hunter (3DS)",
+      "console": "3DS",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-monster-hunter-3ds.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-myst-iii-exile",
+      "title": "Myst III: Exile",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-myst-iii-exile.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-persona-3-portable",
+      "title": "Persona 3 Portable",
+      "console": "PSP",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-persona-3-portable.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-phoenix-wright-ace-attorney-series",
+      "title": "Phoenix Wright: Ace Attorney series",
+      "console": "DS / 3DS",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-phoenix-wright-ace-attorney-series.jpg",
+      "rating": null,
+      "notes": "All of them"
+    },
+    {
+      "id": "classic-the-legend-of-zelda-a-link-to-the-past",
+      "title": "The Legend of Zelda: A Link to the Past",
+      "console": "SNES",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-the-legend-of-zelda-a-link-to-the-past.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-the-legend-of-zelda-link-s-awakening",
+      "title": "The Legend of Zelda: Link's Awakening",
+      "console": "Game Boy",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-the-legend-of-zelda-link-s-awakening.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-we-love-katamari",
+      "title": "We Love Katamari",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-we-love-katamari.jpg",
+      "rating": null,
+      "notes": null
+    }
+  ],
+  "series": [
+    {
+      "name": "Persona",
+      "playtimeMinutes": 56846,
+      "games": [
+        {
+          "id": "persona-5-royal",
+          "title": "Persona 5 Royal",
+          "playtimeMinutes": 22717
+        },
+        {
+          "id": "persona-5",
+          "title": "Persona 5",
+          "playtimeMinutes": 17536
+        },
+        {
+          "id": "persona-3-reload",
+          "title": "Persona 3 Reload",
+          "playtimeMinutes": 11355
+        },
+        {
+          "id": "persona5-strikers",
+          "title": "Persona®5 Strikers",
+          "playtimeMinutes": 2838
+        },
+        {
+          "id": "persona-3-portable",
+          "title": "Persona 3 Portable",
+          "playtimeMinutes": 2400
+        },
+        {
+          "id": "p4a",
+          "title": "Persona 4 Arena",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-persona-3-fes",
+          "title": "Persona 3 FES"
+        },
+        {
+          "id": "classic-persona-4",
+          "title": "Persona 4"
+        },
+        {
+          "id": "classic-persona-4-golden",
+          "title": "Persona 4 Golden"
+        },
+        {
+          "id": "classic-persona-3-portable",
+          "title": "Persona 3 Portable"
+        }
+      ]
+    },
+    {
+      "name": "Monster Hunter",
+      "playtimeMinutes": 47319,
+      "games": [
+        {
+          "id": "monster-hunter-world",
+          "title": "Monster Hunter: World",
+          "playtimeMinutes": 30116
+        },
+        {
+          "id": "monster-hunter-rise",
+          "title": "Monster Hunter Rise",
+          "playtimeMinutes": 10800
+        },
+        {
+          "id": "monster-hunter-wilds",
+          "title": "Monster Hunter Wilds",
+          "playtimeMinutes": 5621
+        },
+        {
+          "id": "monster-hunter-wilds-ascendance-beta-test",
+          "title": "Monster Hunter Wilds: Ascendance Beta test",
+          "playtimeMinutes": 719
+        },
+        {
+          "id": "monster-hunter-stories-3-twisted-reflection-trial-version",
+          "title": "Monster Hunter Stories 3: Twisted Reflection Trial Version",
+          "playtimeMinutes": 63
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-monster-hunter-3ds",
+          "title": "Monster Hunter (3DS)"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Age",
+      "playtimeMinutes": 33349,
+      "games": [
+        {
+          "id": "dragon-age-inquisition",
+          "title": "Dragon Age: Inquisition",
+          "playtimeMinutes": 24071
+        },
+        {
+          "id": "dragon-age-the-veilguard",
+          "title": "Dragon Age™: The Veilguard",
+          "playtimeMinutes": 4958
+        },
+        {
+          "id": "dragon-age-origins",
+          "title": "Dragon Age: Origins - Ultimate Edition",
+          "playtimeMinutes": 3536
+        },
+        {
+          "id": "dragon-age-ii",
+          "title": "Dragon Age II: Ultimate Edition",
+          "playtimeMinutes": 784
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "The Legend of Zelda",
+      "playtimeMinutes": 29400,
+      "games": [
+        {
+          "id": "the-legend-of-zelda-breath-of-the-wild",
+          "title": "The Legend of Zelda: Breath of the Wild",
+          "playtimeMinutes": 16500
+        },
+        {
+          "id": "the-legend-of-zelda-tears-of-the-kingdom",
+          "title": "The Legend of Zelda: Tears of the Kingdom",
+          "playtimeMinutes": 11400
+        },
+        {
+          "id": "the-legend-of-zelda-link-s-awakening",
+          "title": "The Legend of Zelda: Link's Awakening",
+          "playtimeMinutes": 1500
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-the-legend-of-zelda-a-link-to-the-past",
+          "title": "The Legend of Zelda: A Link to the Past"
+        },
+        {
+          "id": "classic-the-legend-of-zelda-link-s-awakening",
+          "title": "The Legend of Zelda: Link's Awakening"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "playtimeMinutes": 28200,
+      "games": [
+        {
+          "id": "fire-emblem-three-houses",
+          "title": "Fire Emblem: Three Houses",
+          "playtimeMinutes": 22200
+        },
+        {
+          "id": "fire-emblem-engage",
+          "title": "Fire Emblem Engage",
+          "playtimeMinutes": 6000
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-fire-emblem-awakening",
+          "title": "Fire Emblem Awakening"
+        },
+        {
+          "id": "classic-fire-emblem-fates",
+          "title": "Fire Emblem Fates"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect",
+      "playtimeMinutes": 24604,
+      "games": [
+        {
+          "id": "mass-effect-andromeda",
+          "title": "Mass Effect: Andromeda",
+          "playtimeMinutes": 8258
+        },
+        {
+          "id": "mass-effect-legendary-edition",
+          "title": "Mass Effect™ Legendary Edition",
+          "playtimeMinutes": 6375
+        },
+        {
+          "id": "mass-effect-2-2010",
+          "title": "Mass Effect 2 (2010)",
+          "playtimeMinutes": 4581
+        },
+        {
+          "id": "mass-effect",
+          "title": "Mass Effect (2007)",
+          "playtimeMinutes": 3901
+        },
+        {
+          "id": "mass-effect-3-2012",
+          "title": "Mass Effect™ 3 (2012)",
+          "playtimeMinutes": 1489
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "The Witcher",
+      "playtimeMinutes": 17979,
+      "games": [
+        {
+          "id": "the-witcher-3-wild-hunt",
+          "title": "The Witcher 3: Wild Hunt - Complete Edition",
+          "playtimeMinutes": 13188
+        },
+        {
+          "id": "the-witcher",
+          "title": "The Witcher: Enhanced Edition",
+          "playtimeMinutes": 3482
+        },
+        {
+          "id": "the-witcher-2-assassins-of-kings",
+          "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
+          "playtimeMinutes": 1309
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Final Fantasy",
+      "playtimeMinutes": 16781,
+      "games": [
+        {
+          "id": "final-fantasy-xv",
+          "title": "FINAL FANTASY XV",
+          "playtimeMinutes": 7213
+        },
+        {
+          "id": "final-fantasy-vii-remake",
+          "title": "FINAL FANTASY VII REMAKE",
+          "playtimeMinutes": 6207
+        },
+        {
+          "id": "final-fantasy-iii-3d-remake",
+          "title": "Final Fantasy III (3D Remake)",
+          "playtimeMinutes": 1641
+        },
+        {
+          "id": "final-fantasy-type-0-hd",
+          "title": "FINAL FANTASY TYPE-0 HD",
+          "playtimeMinutes": 1369
+        },
+        {
+          "id": "final-fantasy-iv-3d-remake",
+          "title": "Final Fantasy IV (3D Remake)",
+          "playtimeMinutes": 351
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-final-fantasy-vii",
+          "title": "Final Fantasy VII"
+        },
+        {
+          "id": "classic-final-fantasy-viii",
+          "title": "Final Fantasy VIII"
+        },
+        {
+          "id": "classic-final-fantasy-xiii",
+          "title": "Final Fantasy XIII"
+        },
+        {
+          "id": "classic-final-fantasy-xiii-2",
+          "title": "Final Fantasy XIII-2"
+        },
+        {
+          "id": "classic-lightning-returns-final-fantasy-xiii",
+          "title": "Lightning Returns: Final Fantasy XIII"
+        }
+      ]
+    },
+    {
+      "name": "Harvest Moon & Story of Seasons",
+      "playtimeMinutes": 12168,
+      "games": [
+        {
+          "id": "harvest-moon-the-winds-of-anthos",
+          "title": "Harvest Moon: The Winds of Anthos",
+          "playtimeMinutes": 6846
+        },
+        {
+          "id": "harvest-moon-home-sweet-home-special-edition",
+          "title": "Harvest Moon: Home Sweet Home Special Edition",
+          "playtimeMinutes": 4976
+        },
+        {
+          "id": "story-of-seasons-a-wonderful-life",
+          "title": "STORY OF SEASONS: A Wonderful Life",
+          "playtimeMinutes": 346
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-harvest-moon-friends-of-mineral-town",
+          "title": "Harvest Moon: Friends of Mineral Town"
+        },
+        {
+          "id": "classic-harvest-moon-more-friends-of-mineral-town",
+          "title": "Harvest Moon: More Friends of Mineral Town"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "playtimeMinutes": 11667,
+      "games": [
+        {
+          "id": "star-wars-knights-of-the-old-republic-ii-the-sith-lords",
+          "title": "STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™",
+          "playtimeMinutes": 4160
+        },
+        {
+          "id": "star-wars-knights-of-the-old-republic",
+          "title": "STAR WARS™ Knights of the Old Republic™",
+          "playtimeMinutes": 3044
+        },
+        {
+          "id": "star-wars-jedi-survivor",
+          "title": "STAR WARS Jedi: Survivor™",
+          "playtimeMinutes": 1845
+        },
+        {
+          "id": "star-wars-jedi-fallen-order",
+          "title": "STAR WARS Jedi: Fallen Order™ ",
+          "playtimeMinutes": 1376
+        },
+        {
+          "id": "star-wars-the-force-unleashed-ultimate-sith-edition",
+          "title": "STAR WARS™: The Force Unleashed™ Ultimate Sith Edition",
+          "playtimeMinutes": 857
+        },
+        {
+          "id": "star-wars-the-force-unleashed-ii",
+          "title": "STAR WARS™: The Force Unleashed™ II",
+          "playtimeMinutes": 385
+        },
+        {
+          "id": "star-wars-the-old-republic",
+          "title": "Star Wars: The Old Republic",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Batman",
+      "playtimeMinutes": 6984,
+      "games": [
+        {
+          "id": "batman-arkham-knight",
+          "title": "Batman™: Arkham Knight",
+          "playtimeMinutes": 2801
+        },
+        {
+          "id": "batman-arkham-city",
+          "title": "Batman: Arkham City GOTY",
+          "playtimeMinutes": 1952
+        },
+        {
+          "id": "batman-arkham-asylum",
+          "title": "Batman: Arkham Asylum GOTY Edition",
+          "playtimeMinutes": 1170
+        },
+        {
+          "id": "batman-the-telltale-series",
+          "title": "Batman - The Telltale Series",
+          "playtimeMinutes": 1061
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Pokémon",
+      "playtimeMinutes": 5700,
+      "games": [
+        {
+          "id": "pokemon-legends-arceus",
+          "title": "Pokémon Legends: Arceus",
+          "playtimeMinutes": 4800
+        },
+        {
+          "id": "pokemon-scarlet",
+          "title": "Pokémon Scarlet",
+          "playtimeMinutes": 900
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "The Longest Journey",
+      "playtimeMinutes": 3279,
+      "games": [
+        {
+          "id": "the-longest-journey",
+          "title": "The Longest Journey",
+          "playtimeMinutes": 2051
+        },
+        {
+          "id": "dreamfall-the-longest-journey",
+          "title": "Dreamfall: The Longest Journey",
+          "playtimeMinutes": 1228
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Psychonauts",
+      "playtimeMinutes": 2548,
+      "games": [
+        {
+          "id": "psychonauts-2",
+          "title": "Psychonauts 2",
+          "playtimeMinutes": 1417
+        },
+        {
+          "id": "psychonauts",
+          "title": "Psychonauts",
+          "playtimeMinutes": 1131
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Left 4 Dead",
+      "playtimeMinutes": 2294,
+      "games": [
+        {
+          "id": "left-4-dead-2",
+          "title": "Left 4 Dead 2",
+          "playtimeMinutes": 1466
+        },
+        {
+          "id": "left-4-dead",
+          "title": "Left 4 Dead",
+          "playtimeMinutes": 828
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Overcooked",
+      "playtimeMinutes": 2090,
+      "games": [
+        {
+          "id": "overcooked-2",
+          "title": "Overcooked! 2",
+          "playtimeMinutes": 1500
+        },
+        {
+          "id": "overcooked",
+          "title": "Overcooked",
+          "playtimeMinutes": 590
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Katamari",
+      "playtimeMinutes": 1140,
+      "games": [
+        {
+          "id": "we-love-katamari-reroll-royal-reverie",
+          "title": "We Love Katamari REROLL+ Royal Reverie",
+          "playtimeMinutes": 917
+        },
+        {
+          "id": "once-upon-a-katamari",
+          "title": "Once Upon A KATAMARI",
+          "playtimeMinutes": 223
+        },
+        {
+          "id": "beautiful-katamari",
+          "title": "Beautiful Katamari",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-katamari-damacy",
+          "title": "Katamari Damacy"
+        },
+        {
+          "id": "classic-we-love-katamari",
+          "title": "We Love Katamari"
+        }
+      ]
+    },
+    {
+      "name": "Oxenfree",
+      "playtimeMinutes": 823,
+      "games": [
+        {
+          "id": "oxenfree",
+          "title": "Oxenfree",
+          "playtimeMinutes": 575
+        },
+        {
+          "id": "oxenfree-ii-lost-signals",
+          "title": "OXENFREE II: Lost Signals",
+          "playtimeMinutes": 248
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Myst",
+      "playtimeMinutes": 56,
+      "games": [
+        {
+          "id": "realmyst",
+          "title": "realMyst",
+          "playtimeMinutes": 56
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-myst-iii-exile",
+          "title": "Myst III: Exile"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid",
+      "playtimeMinutes": 0,
+      "games": [],
+      "classics": [
+        {
+          "id": "classic-metal-gear-solid",
+          "title": "Metal Gear Solid"
+        },
+        {
+          "id": "classic-metal-gear-solid-2-sons-of-liberty",
+          "title": "Metal Gear Solid 2: Sons of Liberty"
+        }
+      ]
+    }
+  ]
+}
