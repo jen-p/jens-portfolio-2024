@@ -13,3 +13,4 @@ out
 # confidential/employer work, kept out of version control entirely.
 # See .claude/skills/case-study-capture/SKILL.md
 /case-studies-drafts/
+next-env.d.ts
