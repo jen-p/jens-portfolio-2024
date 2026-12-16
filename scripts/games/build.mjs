@@ -144,6 +144,10 @@ const classicFile = path.join(MANUAL_DIR, CLASSIC_FILE);
 const classics = [];
 for (const row of fs.existsSync(classicFile) ? readCsv(classicFile) : []) {
   const id = `classic-${slug(row.title)}`;
+  if (classics.some((c) => c.id === id)) {
+    console.warn(`classic.csv: "${row.title}" is listed twice; give each a distinct title (e.g. add a subtitle).`);
+    continue;
+  }
   const amount = (row.amount || 'some').toLowerCase();
   if (!AMOUNTS.includes(amount)) console.warn(`classic.csv: "${row.title}" has amount "${row.amount}"; use ${AMOUNTS.join(', ')}`);
   const classic = {

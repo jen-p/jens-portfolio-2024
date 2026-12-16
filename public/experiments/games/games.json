@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:15:11.606Z",
+  "builtAt": "2026-12-16T17:23:28.219Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -2928,5 +2928,176 @@
       ]
     }
   ],
-  "classics": []
+  "classics": [
+    {
+      "id": "classic-final-fantasy-vii",
+      "title": "Final Fantasy VII",
+      "console": "PS1",
+      "amount": "a lot",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-final-fantasy-viii",
+      "title": "Final Fantasy VIII",
+      "console": "PS1",
+      "amount": "a lot",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-the-legend-of-dragoon",
+      "title": "The Legend of Dragoon",
+      "console": "PS1",
+      "amount": "a lot",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-fire-emblem-awakening",
+      "title": "Fire Emblem Awakening",
+      "console": "3DS",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-fire-emblem-fates",
+      "title": "Fire Emblem Fates",
+      "console": "3DS",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-ghost-trick-phantom-detective",
+      "title": "Ghost Trick: Phantom Detective",
+      "console": "DS",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-hakuoki",
+      "title": "Hakuoki",
+      "console": "PSP / PS Vita / PS3",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-harvest-moon-friends-of-mineral-town",
+      "title": "Harvest Moon: Friends of Mineral Town",
+      "console": "Game Boy Advance",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-katamari-damacy",
+      "title": "Katamari Damacy",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-littlebigplanet",
+      "title": "LittleBigPlanet",
+      "console": "PSP",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-metal-gear-solid-2-sons-of-liberty",
+      "title": "Metal Gear Solid 2: Sons of Liberty",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-monster-hunter-3ds",
+      "title": "Monster Hunter (3DS)",
+      "console": "3DS",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-persona-3-portable",
+      "title": "Persona 3 Portable",
+      "console": "PSP",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-phoenix-wright-ace-attorney-series",
+      "title": "Phoenix Wright: Ace Attorney series",
+      "console": "DS / 3DS",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": "All of them"
+    },
+    {
+      "id": "classic-the-legend-of-zelda-a-link-to-the-past",
+      "title": "The Legend of Zelda: A Link to the Past",
+      "console": "SNES",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-the-legend-of-zelda-link-s-awakening",
+      "title": "The Legend of Zelda: Link's Awakening",
+      "console": "Game Boy",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-we-love-katamari",
+      "title": "We Love Katamari",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    }
+  ]
 }
