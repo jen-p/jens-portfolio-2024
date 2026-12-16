@@ -8,6 +8,14 @@
     "alt": "2026, wrapped in pages: Jen's reading year in review"
   },
   {
+    "id": "games",
+    "title": "Every Game, by Hours Played",
+    "desc": "My game library across Steam, GOG, EA, PlayStation, Xbox and Switch, ranked by hours played",
+    "link": "/experiments/games/index.html",
+    "hero": "/images/experiments/games.png",
+    "alt": "Every game, by hours played: 131 games and 7,315 hours, led by the Persona series"
+  },
+  {
     "id": "cursor-party",
     "title": "Cursor Party",
     "desc": "Experiments with Cursor",
