@@ -1,0 +1,22 @@
+{
+  "Persona": ["persona"],
+  "Monster Hunter": ["monster hunter"],
+  "Dragon Age": ["dragon age"],
+  "Final Fantasy": ["final fantasy"],
+  "Mass Effect": ["mass effect"],
+  "The Legend of Zelda": ["zelda"],
+  "Fire Emblem": ["fire emblem"],
+  "Star Wars": ["star wars"],
+  "Harvest Moon & Story of Seasons": ["harvest moon", "story of seasons"],
+  "The Witcher": ["witcher"],
+  "Batman": ["batman"],
+  "Pokémon": ["pokemon"],
+  "Katamari": ["katamari"],
+  "The Longest Journey": ["longest journey", "dreamfall"],
+  "Overcooked": ["overcooked"],
+  "Psychonauts": ["psychonauts"],
+  "Left 4 Dead": ["left 4 dead"],
+  "Oxenfree": ["oxenfree"],
+  "Metal Gear Solid": ["metal gear"],
+  "Myst": ["myst", "realmyst"]
+}

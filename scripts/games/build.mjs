@@ -80,7 +80,7 @@ function readManual(file) {
 const copies = [
   ...fs
     .readdirSync(DATA_DIR)
-    .filter((f) => f.endsWith('.json') && !f.startsWith('overrides'))
+    .filter((f) => f.endsWith('.json') && !f.startsWith('overrides') && f !== 'series.json')
     .flatMap((f) => readJson(path.join(DATA_DIR, f)).games),
   ...(fs.existsSync(MANUAL_DIR) ? fs.readdirSync(MANUAL_DIR) : [])
     .filter((f) => f.endsWith('.csv') && f !== CLASSIC_FILE)
@@ -176,12 +176,39 @@ for (const g of [...games, ...classics]) {
   delete g.coverId;
 }
 
+// Series: src/data/games/series.json maps a series name to words that must appear in a title,
+// as whole words ("myst" doesn't match "mystery"). A game's override can name its series
+// ("series": "Persona") or opt out ("series": false). Only series with 2+ games are kept.
+const seriesWords = readJson(path.join(DATA_DIR, 'series.json'), {});
+const foldTitle = (t) => ` ${t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()} `;
+const seriesOf = (item) => {
+  const set = overrides[item.id]?.series;
+  if (set !== undefined) return set || null;
+  const title = foldTitle(item.title);
+  return Object.keys(seriesWords).find((name) => seriesWords[name].some((w) => title.includes(foldTitle(w)))) ?? null;
+};
+const series = Object.keys(seriesWords)
+  .map((name) => {
+    const inSeries = games.filter((g) => seriesOf(g) === name);
+    const classicsIn = classics.filter((c) => seriesOf(c) === name);
+    return {
+      name,
+      playtimeMinutes: inSeries.reduce((sum, g) => sum + g.playtimeMinutes, 0),
+      games: inSeries.map(({ id, title, playtimeMinutes }) => ({ id, title, playtimeMinutes })),
+      classics: classicsIn.map(({ id, title }) => ({ id, title })),
+    };
+  })
+  .filter((s) => s.games.length + s.classics.length >= 2)
+  .sort((a, b) => b.playtimeMinutes - a.playtimeMinutes || b.classics.length - a.classics.length);
+for (const s of series) s.games.sort((a, b) => b.playtimeMinutes - a.playtimeMinutes);
+for (const g of [...games, ...classics]) delete g.series;
+
 for (const id of Object.keys(overrides)) {
   if (!entries.has(id) && !foldedIds.has(id)) console.warn(`overrides.json: no game with id "${id}"`);
 }
 
 const out = path.join(PAGE_DIR, 'games.json');
-writeJson(out, { builtAt: new Date().toISOString(), games, classics });
+writeJson(out, { builtAt: new Date().toISOString(), games, classics, series });
 
 // Covers ship with the site, so drop any not on the page (hidden or no longer played).
 // A later sync downloads them again if they're needed.

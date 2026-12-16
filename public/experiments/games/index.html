@@ -53,6 +53,26 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .stars.rate button{border:0;border-radius:4px;padding:2px 3px;background:none;color:var(--accent);font-size:18px;line-height:1}
 .stars.rate button:hover{background:var(--hair)}
 .stars.rate[aria-busy="true"]{opacity:.5}
+/* series: ranked bars, one hue (#c98a1f passes the palette checks on this surface) */
+.series{margin-top:56px;display:grid;gap:14px;position:relative}
+.series-list{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.series-row{width:100%;display:grid;grid-template-columns:minmax(120px,230px) 1fr;gap:16px;align-items:center;text-align:left;border:0;border-radius:6px;padding:5px 8px;background:none;min-height:32px}
+.series-row:hover,.series-row:focus-visible{background:var(--hair)}
+.series-row[aria-pressed="true"]{background:var(--hair)}
+.series-name{font-weight:700;font-size:15px;line-height:1.2}
+.series-count{display:block;font-family:var(--mono);font-size:11.5px;color:var(--dim);font-weight:400;margin-top:2px}
+.series-track{display:flex;align-items:center;gap:8px;min-width:0}
+.series-bar{height:14px;border-radius:0 4px 4px 0;background:#c98a1f;flex:none}
+.series-value{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.series-value.none{color:var(--dim)}
+@media (max-width:560px){.series-row{grid-template-columns:1fr;gap:6px;padding:8px}}
+.series-more{justify-self:start;font-family:var(--mono);font-size:13px}
+.series-note{font-family:var(--mono);font-size:12px;color:var(--dim);margin:0}
+.tip{position:absolute;z-index:3;pointer-events:none;background:var(--panel);border:1px solid var(--hair);border-radius:8px;padding:10px 12px;font-family:var(--mono);font-size:12px;line-height:1.6;min-width:220px;max-width:320px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.tip b{font-family:var(--display);font-size:14px;display:block;margin-bottom:4px}
+.tip .row{display:flex;justify-content:space-between;gap:16px}
+.tip .row span:last-child{font-variant-numeric:tabular-nums;color:var(--dim)}
+.series-chip{border-color:#c98a1f}
 .edit-banner{position:sticky;top:0;z-index:2;margin:0 0 24px;padding:10px 14px;border-radius:8px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:13px}
 .notes{font-size:14px;color:var(--dim);margin:0}
 .empty{color:var(--dim);font-family:var(--mono)}
@@ -73,6 +93,14 @@ footer a{color:var(--dim)}
   <h1>Every game, by <span>hours played</span></h1>
   <div class="stats" id="stats"></div>
 
+  <section class="series" id="series" aria-labelledby="series-heading" hidden>
+    <h2 class="eyebrow" id="series-heading">Hours by series</h2>
+    <ol class="series-list" id="series-list"></ol>
+    <button type="button" class="series-more" id="series-more" hidden></button>
+    <p class="series-note">Classics count as games in a series but add no hours. Select a series to show only its games.</p>
+    <div class="tip" id="series-tip" role="tooltip" hidden></div>
+  </section>
+
   <div class="controls">
     <div class="group" id="sort" role="group" aria-label="Sort by">
       <span>Sort</span>
@@ -82,6 +110,7 @@ footer a{color:var(--dim)}
       <button data-sort="title" aria-pressed="false">A–Z</button>
     </div>
     <div class="group" id="platforms" role="group" aria-label="Platform"><span>Platform</span></div>
+    <button type="button" class="series-chip" id="series-chip" hidden></button>
     <input type="search" id="search" placeholder="Find a game" aria-label="Find a game" autocomplete="off">
   </div>
 
@@ -102,12 +131,18 @@ footer a{color:var(--dim)}
 
 <script>
 const PLATFORM_NAMES = { steam: 'Steam', gog: 'GOG', ea: 'EA', xbox: 'Xbox', playstation: 'PlayStation', nintendo: 'Switch', pc: 'PC' };
-const state = { sort: 'hours', platform: 'all', query: '' };
+const state = { sort: 'hours', platform: 'all', query: '', series: null };
 // Search ignores case, accents and symbols: "knights of the old" finds
 // "STAR WARS™ Knights of the Old Republic™", "pokemon" finds "Pokémon".
 const fold = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, '');
 let games = [];
 let classics = [];
+let series = [];
+// Ids in the selected series, for filtering the grid and the classics.
+const seriesIds = () => {
+  const s = series.find((x) => x.name === state.series);
+  return s ? new Set([...s.games, ...s.classics].map((g) => g.id)) : null;
+};
 // True only when served by the local edit server (npm run games:rate), never on the live site.
 let editing = false;
 
@@ -193,6 +228,7 @@ function renderGrid() {
   const shown = games
     .filter((g) => state.platform === 'all' || g.platforms.includes(state.platform))
     .filter((g) => !state.query || fold(g.title).includes(state.query))
+    .filter((g) => !state.series || seriesIds().has(g.id))
     .sort(sorters[state.sort]);
 
   document.getElementById('grid').replaceChildren(...shown.map((g) => {
@@ -215,6 +251,74 @@ function renderGrid() {
   document.getElementById('empty').hidden = shown.length > 0;
 }
 
+// Ranked bars of hours per series. Every value is printed; the tooltip adds the top games.
+function renderSeries() {
+  if (!series.length) return;
+  const section = document.getElementById('series');
+  const tip = document.getElementById('series-tip');
+  const max = Math.max(1, ...series.map((s) => s.playtimeMinutes));
+  const countText = (s) => [
+    s.games.length ? `${s.games.length} game${s.games.length === 1 ? '' : 's'}` : null,
+    s.classics.length ? `${s.classics.length} classic${s.classics.length === 1 ? '' : 's'}` : null,
+  ].filter(Boolean).join(' + ');
+
+  const showTip = (s, row) => {
+    const top = s.games.filter((g) => g.playtimeMinutes).slice(0, 4);
+    tip.replaceChildren(
+      el('b', { textContent: s.name }),
+      ...top.map((g) => el('div', { className: 'row' }, [el('span', { textContent: g.title }), el('span', { textContent: fmtHours(g.playtimeMinutes) })])),
+      s.games.length > top.length ? el('div', { textContent: `+ ${s.games.length - top.length} more` }) : null,
+      s.classics.length ? el('div', { textContent: `Classics: ${s.classics.map((c) => c.title).join(', ')}` }) : null,
+    );
+    const box = section.getBoundingClientRect();
+    const r = row.getBoundingClientRect();
+    tip.style.left = `${Math.max(0, Math.min(r.left - box.left + 230, box.width - 330))}px`;
+    tip.style.top = `${r.bottom - box.top + 4}px`;
+    tip.hidden = false;
+  };
+  const hideTip = () => { tip.hidden = true; };
+
+  // Top 10 by default, so the chart doesn't push the games far down the page.
+  const TOP = 10;
+  const visible = state.allSeries || series.length <= TOP + 2 ? series : series.slice(0, TOP);
+  const more = document.getElementById('series-more');
+  more.hidden = series.length <= TOP + 2;
+  more.textContent = state.allSeries ? 'Show top 10' : `Show all ${series.length} series`;
+  more.setAttribute('aria-expanded', String(Boolean(state.allSeries)));
+  document.getElementById('series-list').replaceChildren(...visible.map((s) => {
+    const ratio = s.playtimeMinutes / max;
+    const row = el('button', { type: 'button', className: 'series-row', ariaLabel: `${s.name}: ${s.playtimeMinutes ? fmtHours(s.playtimeMinutes) : 'no tracked hours'}, ${countText(s)}` }, [
+      el('span', { className: 'series-name', textContent: s.name }, [el('span', { className: 'series-count', textContent: countText(s) })]),
+      el('span', { className: 'series-track' }, [
+        s.playtimeMinutes ? el('span', { className: 'series-bar', style: `width:calc((100% - 5em) * ${ratio})` }) : null,
+        el('span', { className: `series-value${s.playtimeMinutes ? '' : ' none'}`, textContent: s.playtimeMinutes ? fmtHours(s.playtimeMinutes) : 'classics only' }),
+      ]),
+    ]);
+    row.setAttribute('aria-pressed', String(state.series === s.name));
+    row.addEventListener('pointerenter', () => showTip(s, row));
+    row.addEventListener('pointerleave', hideTip);
+    row.addEventListener('focus', () => showTip(s, row));
+    row.addEventListener('blur', hideTip);
+    row.addEventListener('click', () => setSeries(state.series === s.name ? null : s.name));
+    return el('li', {}, [row]);
+  }));
+  section.hidden = false;
+}
+
+function setSeries(name) {
+  state.series = name;
+  const chip = document.getElementById('series-chip');
+  chip.hidden = !name;
+  chip.textContent = name ? `Series: ${name} ✕` : '';
+  chip.setAttribute('aria-label', name ? `Clear series filter: ${name}` : '');
+  for (const row of document.querySelectorAll('.series-row')) {
+    row.setAttribute('aria-pressed', String(row.querySelector('.series-name').firstChild.textContent === name));
+  }
+  renderGrid();
+  renderClassics();
+  if (name) document.querySelector('.controls').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
 function bindToggle(groupId, key) {
   document.getElementById(groupId).addEventListener('click', (e) => {
     const button = e.target.closest('button');
@@ -227,7 +331,8 @@ function bindToggle(groupId, key) {
 
 function renderClassics() {
   const section = document.getElementById('classics');
-  const shown = classics.filter((c) => !state.query || fold(c.title).includes(state.query));
+  const ids = seriesIds();
+  const shown = classics.filter((c) => (!state.query || fold(c.title).includes(state.query)) && (!ids || ids.has(c.id)));
   section.hidden = shown.length === 0;
   if (!shown.length) return;
   const groups = [['a lot', 'A lot'], ['some', 'Some'], ['a little', 'A little']];
@@ -260,7 +365,14 @@ fetch('games.json')
     renderPlatforms();
     renderGrid();
     classics = data.classics ?? [];
+    series = data.series ?? [];
+    renderSeries();
     renderClassics();
+    document.getElementById('series-chip').addEventListener('click', () => setSeries(null));
+    document.getElementById('series-more').addEventListener('click', () => {
+      state.allSeries = !state.allSeries;
+      renderSeries();
+    });
     bindToggle('sort', 'sort');
     bindToggle('platforms', 'platform');
     document.getElementById('search').addEventListener('input', (e) => {

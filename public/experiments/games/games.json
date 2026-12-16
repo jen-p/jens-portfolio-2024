@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:56:41.124Z",
+  "builtAt": "2026-12-16T18:08:12.058Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -663,7 +663,7 @@
       ]
     },
     {
-      "id": "mass-effect-2007",
+      "id": "mass-effect",
       "title": "Mass Effect (2007)",
       "playtimeMinutes": 3901,
       "lastPlayed": "2012-05-20T07:00:00.000Z",
@@ -671,7 +671,8 @@
       "rating": 5,
       "notes": null,
       "platforms": [
-        "steam"
+        "steam",
+        "xbox"
       ],
       "copies": [
         {
@@ -680,6 +681,13 @@
           "title": "Mass Effect (2007)",
           "playtimeMinutes": 3901,
           "lastPlayed": "2012-05-20T07:00:00.000Z"
+        },
+        {
+          "platform": "xbox",
+          "platformId": "1297287144",
+          "title": "Mass Effect",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2009-10-31T02:50:20.000Z"
         }
       ]
     },
@@ -2802,27 +2810,6 @@
       ]
     },
     {
-      "id": "mass-effect",
-      "title": "Mass Effect",
-      "playtimeMinutes": 0,
-      "lastPlayed": "2009-10-31T02:50:20.000Z",
-      "cover": "covers/xbox-1297287144.jpg",
-      "rating": 5,
-      "notes": null,
-      "platforms": [
-        "xbox"
-      ],
-      "copies": [
-        {
-          "platform": "xbox",
-          "platformId": "1297287144",
-          "title": "Mass Effect",
-          "playtimeMinutes": 0,
-          "lastPlayed": "2009-10-31T02:50:20.000Z"
-        }
-      ]
-    },
-    {
       "id": "p4a",
       "title": "Persona 4 Arena",
       "playtimeMinutes": 0,
@@ -3135,6 +3122,555 @@
       "cover": "covers/art-classic-we-love-katamari.jpg",
       "rating": null,
       "notes": null
+    }
+  ],
+  "series": [
+    {
+      "name": "Persona",
+      "playtimeMinutes": 56846,
+      "games": [
+        {
+          "id": "persona-5-royal",
+          "title": "Persona 5 Royal",
+          "playtimeMinutes": 22717
+        },
+        {
+          "id": "persona-5",
+          "title": "Persona 5",
+          "playtimeMinutes": 17536
+        },
+        {
+          "id": "persona-3-reload",
+          "title": "Persona 3 Reload",
+          "playtimeMinutes": 11355
+        },
+        {
+          "id": "persona5-strikers",
+          "title": "Persona®5 Strikers",
+          "playtimeMinutes": 2838
+        },
+        {
+          "id": "persona-3-portable",
+          "title": "Persona 3 Portable",
+          "playtimeMinutes": 2400
+        },
+        {
+          "id": "p4a",
+          "title": "Persona 4 Arena",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-persona-3-fes",
+          "title": "Persona 3 FES"
+        },
+        {
+          "id": "classic-persona-4",
+          "title": "Persona 4"
+        },
+        {
+          "id": "classic-persona-4-golden",
+          "title": "Persona 4 Golden"
+        },
+        {
+          "id": "classic-persona-3-portable",
+          "title": "Persona 3 Portable"
+        }
+      ]
+    },
+    {
+      "name": "Monster Hunter",
+      "playtimeMinutes": 47319,
+      "games": [
+        {
+          "id": "monster-hunter-world",
+          "title": "Monster Hunter: World",
+          "playtimeMinutes": 30116
+        },
+        {
+          "id": "monster-hunter-rise",
+          "title": "Monster Hunter Rise",
+          "playtimeMinutes": 10800
+        },
+        {
+          "id": "monster-hunter-wilds",
+          "title": "Monster Hunter Wilds",
+          "playtimeMinutes": 5621
+        },
+        {
+          "id": "monster-hunter-wilds-ascendance-beta-test",
+          "title": "Monster Hunter Wilds: Ascendance Beta test",
+          "playtimeMinutes": 719
+        },
+        {
+          "id": "monster-hunter-stories-3-twisted-reflection-trial-version",
+          "title": "Monster Hunter Stories 3: Twisted Reflection Trial Version",
+          "playtimeMinutes": 63
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-monster-hunter-3ds",
+          "title": "Monster Hunter (3DS)"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Age",
+      "playtimeMinutes": 33349,
+      "games": [
+        {
+          "id": "dragon-age-inquisition",
+          "title": "Dragon Age: Inquisition",
+          "playtimeMinutes": 24071
+        },
+        {
+          "id": "dragon-age-the-veilguard",
+          "title": "Dragon Age™: The Veilguard",
+          "playtimeMinutes": 4958
+        },
+        {
+          "id": "dragon-age-origins",
+          "title": "Dragon Age: Origins - Ultimate Edition",
+          "playtimeMinutes": 3536
+        },
+        {
+          "id": "dragon-age-ii",
+          "title": "Dragon Age II: Ultimate Edition",
+          "playtimeMinutes": 784
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "The Legend of Zelda",
+      "playtimeMinutes": 29400,
+      "games": [
+        {
+          "id": "the-legend-of-zelda-breath-of-the-wild",
+          "title": "The Legend of Zelda: Breath of the Wild",
+          "playtimeMinutes": 16500
+        },
+        {
+          "id": "the-legend-of-zelda-tears-of-the-kingdom",
+          "title": "The Legend of Zelda: Tears of the Kingdom",
+          "playtimeMinutes": 11400
+        },
+        {
+          "id": "the-legend-of-zelda-link-s-awakening",
+          "title": "The Legend of Zelda: Link's Awakening",
+          "playtimeMinutes": 1500
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-the-legend-of-zelda-a-link-to-the-past",
+          "title": "The Legend of Zelda: A Link to the Past"
+        },
+        {
+          "id": "classic-the-legend-of-zelda-link-s-awakening",
+          "title": "The Legend of Zelda: Link's Awakening"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "playtimeMinutes": 28200,
+      "games": [
+        {
+          "id": "fire-emblem-three-houses",
+          "title": "Fire Emblem: Three Houses",
+          "playtimeMinutes": 22200
+        },
+        {
+          "id": "fire-emblem-engage",
+          "title": "Fire Emblem Engage",
+          "playtimeMinutes": 6000
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-fire-emblem-awakening",
+          "title": "Fire Emblem Awakening"
+        },
+        {
+          "id": "classic-fire-emblem-fates",
+          "title": "Fire Emblem Fates"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect",
+      "playtimeMinutes": 24604,
+      "games": [
+        {
+          "id": "mass-effect-andromeda",
+          "title": "Mass Effect: Andromeda",
+          "playtimeMinutes": 8258
+        },
+        {
+          "id": "mass-effect-legendary-edition",
+          "title": "Mass Effect™ Legendary Edition",
+          "playtimeMinutes": 6375
+        },
+        {
+          "id": "mass-effect-2-2010",
+          "title": "Mass Effect 2 (2010)",
+          "playtimeMinutes": 4581
+        },
+        {
+          "id": "mass-effect",
+          "title": "Mass Effect (2007)",
+          "playtimeMinutes": 3901
+        },
+        {
+          "id": "mass-effect-3-2012",
+          "title": "Mass Effect™ 3 (2012)",
+          "playtimeMinutes": 1489
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "The Witcher",
+      "playtimeMinutes": 17979,
+      "games": [
+        {
+          "id": "the-witcher-3-wild-hunt",
+          "title": "The Witcher 3: Wild Hunt - Complete Edition",
+          "playtimeMinutes": 13188
+        },
+        {
+          "id": "the-witcher",
+          "title": "The Witcher: Enhanced Edition",
+          "playtimeMinutes": 3482
+        },
+        {
+          "id": "the-witcher-2-assassins-of-kings",
+          "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
+          "playtimeMinutes": 1309
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Final Fantasy",
+      "playtimeMinutes": 16781,
+      "games": [
+        {
+          "id": "final-fantasy-xv",
+          "title": "FINAL FANTASY XV",
+          "playtimeMinutes": 7213
+        },
+        {
+          "id": "final-fantasy-vii-remake",
+          "title": "FINAL FANTASY VII REMAKE",
+          "playtimeMinutes": 6207
+        },
+        {
+          "id": "final-fantasy-iii-3d-remake",
+          "title": "Final Fantasy III (3D Remake)",
+          "playtimeMinutes": 1641
+        },
+        {
+          "id": "final-fantasy-type-0-hd",
+          "title": "FINAL FANTASY TYPE-0 HD",
+          "playtimeMinutes": 1369
+        },
+        {
+          "id": "final-fantasy-iv-3d-remake",
+          "title": "Final Fantasy IV (3D Remake)",
+          "playtimeMinutes": 351
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-final-fantasy-vii",
+          "title": "Final Fantasy VII"
+        },
+        {
+          "id": "classic-final-fantasy-viii",
+          "title": "Final Fantasy VIII"
+        },
+        {
+          "id": "classic-final-fantasy-xiii",
+          "title": "Final Fantasy XIII"
+        },
+        {
+          "id": "classic-final-fantasy-xiii-2",
+          "title": "Final Fantasy XIII-2"
+        },
+        {
+          "id": "classic-lightning-returns-final-fantasy-xiii",
+          "title": "Lightning Returns: Final Fantasy XIII"
+        }
+      ]
+    },
+    {
+      "name": "Harvest Moon & Story of Seasons",
+      "playtimeMinutes": 12168,
+      "games": [
+        {
+          "id": "harvest-moon-the-winds-of-anthos",
+          "title": "Harvest Moon: The Winds of Anthos",
+          "playtimeMinutes": 6846
+        },
+        {
+          "id": "harvest-moon-home-sweet-home-special-edition",
+          "title": "Harvest Moon: Home Sweet Home Special Edition",
+          "playtimeMinutes": 4976
+        },
+        {
+          "id": "story-of-seasons-a-wonderful-life",
+          "title": "STORY OF SEASONS: A Wonderful Life",
+          "playtimeMinutes": 346
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-harvest-moon-friends-of-mineral-town",
+          "title": "Harvest Moon: Friends of Mineral Town"
+        },
+        {
+          "id": "classic-harvest-moon-more-friends-of-mineral-town",
+          "title": "Harvest Moon: More Friends of Mineral Town"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "playtimeMinutes": 11667,
+      "games": [
+        {
+          "id": "star-wars-knights-of-the-old-republic-ii-the-sith-lords",
+          "title": "STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™",
+          "playtimeMinutes": 4160
+        },
+        {
+          "id": "star-wars-knights-of-the-old-republic",
+          "title": "STAR WARS™ Knights of the Old Republic™",
+          "playtimeMinutes": 3044
+        },
+        {
+          "id": "star-wars-jedi-survivor",
+          "title": "STAR WARS Jedi: Survivor™",
+          "playtimeMinutes": 1845
+        },
+        {
+          "id": "star-wars-jedi-fallen-order",
+          "title": "STAR WARS Jedi: Fallen Order™ ",
+          "playtimeMinutes": 1376
+        },
+        {
+          "id": "star-wars-the-force-unleashed-ultimate-sith-edition",
+          "title": "STAR WARS™: The Force Unleashed™ Ultimate Sith Edition",
+          "playtimeMinutes": 857
+        },
+        {
+          "id": "star-wars-the-force-unleashed-ii",
+          "title": "STAR WARS™: The Force Unleashed™ II",
+          "playtimeMinutes": 385
+        },
+        {
+          "id": "star-wars-the-old-republic",
+          "title": "Star Wars: The Old Republic",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Batman",
+      "playtimeMinutes": 6984,
+      "games": [
+        {
+          "id": "batman-arkham-knight",
+          "title": "Batman™: Arkham Knight",
+          "playtimeMinutes": 2801
+        },
+        {
+          "id": "batman-arkham-city",
+          "title": "Batman: Arkham City GOTY",
+          "playtimeMinutes": 1952
+        },
+        {
+          "id": "batman-arkham-asylum",
+          "title": "Batman: Arkham Asylum GOTY Edition",
+          "playtimeMinutes": 1170
+        },
+        {
+          "id": "batman-the-telltale-series",
+          "title": "Batman - The Telltale Series",
+          "playtimeMinutes": 1061
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Pokémon",
+      "playtimeMinutes": 5700,
+      "games": [
+        {
+          "id": "pokemon-legends-arceus",
+          "title": "Pokémon Legends: Arceus",
+          "playtimeMinutes": 4800
+        },
+        {
+          "id": "pokemon-scarlet",
+          "title": "Pokémon Scarlet",
+          "playtimeMinutes": 900
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "The Longest Journey",
+      "playtimeMinutes": 3279,
+      "games": [
+        {
+          "id": "the-longest-journey",
+          "title": "The Longest Journey",
+          "playtimeMinutes": 2051
+        },
+        {
+          "id": "dreamfall-the-longest-journey",
+          "title": "Dreamfall: The Longest Journey",
+          "playtimeMinutes": 1228
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Psychonauts",
+      "playtimeMinutes": 2548,
+      "games": [
+        {
+          "id": "psychonauts-2",
+          "title": "Psychonauts 2",
+          "playtimeMinutes": 1417
+        },
+        {
+          "id": "psychonauts",
+          "title": "Psychonauts",
+          "playtimeMinutes": 1131
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Left 4 Dead",
+      "playtimeMinutes": 2294,
+      "games": [
+        {
+          "id": "left-4-dead-2",
+          "title": "Left 4 Dead 2",
+          "playtimeMinutes": 1466
+        },
+        {
+          "id": "left-4-dead",
+          "title": "Left 4 Dead",
+          "playtimeMinutes": 828
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Overcooked",
+      "playtimeMinutes": 2090,
+      "games": [
+        {
+          "id": "overcooked-2",
+          "title": "Overcooked! 2",
+          "playtimeMinutes": 1500
+        },
+        {
+          "id": "overcooked",
+          "title": "Overcooked",
+          "playtimeMinutes": 590
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Katamari",
+      "playtimeMinutes": 1140,
+      "games": [
+        {
+          "id": "we-love-katamari-reroll-royal-reverie",
+          "title": "We Love Katamari REROLL+ Royal Reverie",
+          "playtimeMinutes": 917
+        },
+        {
+          "id": "once-upon-a-katamari",
+          "title": "Once Upon A KATAMARI",
+          "playtimeMinutes": 223
+        },
+        {
+          "id": "beautiful-katamari",
+          "title": "Beautiful Katamari",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-katamari-damacy",
+          "title": "Katamari Damacy"
+        },
+        {
+          "id": "classic-we-love-katamari",
+          "title": "We Love Katamari"
+        }
+      ]
+    },
+    {
+      "name": "Oxenfree",
+      "playtimeMinutes": 823,
+      "games": [
+        {
+          "id": "oxenfree",
+          "title": "Oxenfree",
+          "playtimeMinutes": 575
+        },
+        {
+          "id": "oxenfree-ii-lost-signals",
+          "title": "OXENFREE II: Lost Signals",
+          "playtimeMinutes": 248
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Myst",
+      "playtimeMinutes": 56,
+      "games": [
+        {
+          "id": "realmyst",
+          "title": "realMyst",
+          "playtimeMinutes": 56
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-myst-iii-exile",
+          "title": "Myst III: Exile"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid",
+      "playtimeMinutes": 0,
+      "games": [],
+      "classics": [
+        {
+          "id": "classic-metal-gear-solid",
+          "title": "Metal Gear Solid"
+        },
+        {
+          "id": "classic-metal-gear-solid-2-sons-of-liberty",
+          "title": "Metal Gear Solid 2: Sons of Liberty"
+        }
+      ]
     }
   ]
 }

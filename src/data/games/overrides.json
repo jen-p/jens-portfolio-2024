@@ -39,7 +39,7 @@
   "hogwarts-legacy": { "rating": 4 },
   "star-wars-knights-of-the-old-republic-ii-the-sith-lords": { "rating": 4 },
   "gotham-knights": { "rating": 3 },
-  "mass-effect-2007": { "rating": 5 },
+  "mass-effect-2007": { "rating": 5, "sameAs": "mass-effect" },
   "dragon-age-origins": { "rating": 5 },
   "the-witcher": { "rating": 3 },
   "stardew-valley": { "rating": 3 },

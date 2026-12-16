@@ -22,3 +22,4 @@ out
 # can name hidden ones. Only the built page data is published.
 /src/data/games/*.json
 !/src/data/games/overrides.json
+!/src/data/games/series.json
