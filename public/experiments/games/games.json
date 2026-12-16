@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:25:27.104Z",
+  "builtAt": "2026-12-16T17:32:15.482Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -2905,6 +2905,27 @@
           "lastPlayed": "2014-12-29T01:22:20.000Z"
         }
       ]
+    },
+    {
+      "id": "star-wars-the-old-republic",
+      "title": "Star Wars: The Old Republic",
+      "playtimeMinutes": 0,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-star-wars-the-old-republic",
+          "title": "Star Wars: The Old Republic",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
     }
   ],
   "classics": [
@@ -3029,6 +3050,16 @@
       "notes": null
     },
     {
+      "id": "classic-harvest-moon-more-friends-of-mineral-town",
+      "title": "Harvest Moon: More Friends of Mineral Town",
+      "console": "Game Boy Advance",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
       "id": "classic-katamari-damacy",
       "title": "Katamari Damacy",
       "console": "PS2",
@@ -3039,9 +3070,29 @@
       "notes": null
     },
     {
+      "id": "classic-lightning-returns-final-fantasy-xiii",
+      "title": "Lightning Returns: Final Fantasy XIII",
+      "console": null,
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
       "id": "classic-littlebigplanet",
       "title": "LittleBigPlanet",
       "console": "PSP",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-metal-gear-solid",
+      "title": "Metal Gear Solid",
+      "console": "PS1",
       "amount": "some",
       "years": null,
       "cover": null,

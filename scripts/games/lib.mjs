@@ -53,13 +53,13 @@ export function writePlatform(platform, games) {
 
 // Downloads the first URL that works to covers/<name>.<ext>.
 // Returns the page-relative path, or null. Skips covers already on disk.
-export async function downloadCover(name, urls) {
+export async function downloadCover(name, urls, headers = {}) {
   fs.mkdirSync(COVERS_DIR, { recursive: true });
   const existing = fs.readdirSync(COVERS_DIR).find((f) => f.startsWith(name + '.'));
   if (existing) return `covers/${existing}`;
   for (const url of urls.filter(Boolean)) {
     try {
-      const res = await fetch(url);
+      const res = await fetch(url, { headers });
       if (!res.ok) continue;
       const type = res.headers.get('content-type') || '';
       if (!type.startsWith('image/')) continue;

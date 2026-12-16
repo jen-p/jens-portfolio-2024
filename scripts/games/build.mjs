@@ -167,6 +167,14 @@ for (const row of fs.existsSync(classicFile) ? readCsv(classicFile) : []) {
   classics.push(classic);
 }
 classics.sort((a, b) => AMOUNTS.indexOf(a.amount) - AMOUNTS.indexOf(b.amount) || a.title.localeCompare(b.title));
+// Box art found by covers.mjs (covers/art-<id>.*) fills in where no platform gave a cover.
+const artFiles = fs.existsSync(COVERS_DIR) ? fs.readdirSync(COVERS_DIR).filter((f) => f.startsWith('art-')) : [];
+for (const g of [...games, ...classics]) {
+  const art = artFiles.find((f) => f.startsWith(`art-${g.id}.`));
+  if (!g.cover && art) g.cover = `covers/${art}`;
+  delete g.coverSearch;
+}
+
 for (const id of Object.keys(overrides)) {
   if (!entries.has(id) && !foldedIds.has(id)) console.warn(`overrides.json: no game with id "${id}"`);
 }

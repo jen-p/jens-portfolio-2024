@@ -27,6 +27,13 @@ for (const [platform, ready] of syncs) {
 
 console.log('\n— build');
 spawnSync(process.execPath, ['scripts/games/build.mjs'], { stdio: 'inherit' });
+
+if (process.env.STEAMGRIDDB_API_KEY) {
+  console.log('\n— covers');
+  spawnSync(process.execPath, ['scripts/games/covers.mjs'], { stdio: 'inherit' });
+} else {
+  console.log('\n— covers: STEAMGRIDDB_API_KEY not set, skipping');
+}
 if (failed.length) {
   console.log(`\nFailed: ${failed.join(', ')}. Their previous data was used.`);
   process.exitCode = 1;

@@ -30,6 +30,9 @@ h1 span{color:var(--accent)}
 .group > span{color:var(--dim);margin-right:4px}
 button{font:inherit;color:var(--text);background:transparent;border:1px solid var(--hair);border-radius:999px;padding:6px 12px;cursor:pointer}
 button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+input[type=search]{font:inherit;color:var(--text);background:transparent;border:1px solid var(--hair);border-radius:999px;padding:6px 14px;min-width:200px;flex:1;max-width:320px}
+input[type=search]::placeholder{color:var(--dim)}
+input[type=search]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:28px 18px}
 .game{display:grid;gap:8px;align-content:start}
@@ -72,6 +75,7 @@ footer a{color:var(--dim)}
       <button data-sort="title" aria-pressed="false">A–Z</button>
     </div>
     <div class="group" id="platforms" role="group" aria-label="Platform"><span>Platform</span></div>
+    <input type="search" id="search" placeholder="Find a game" aria-label="Find a game" autocomplete="off">
   </div>
 
   <ul class="grid" id="grid"></ul>
@@ -90,9 +94,13 @@ footer a{color:var(--dim)}
 </main>
 
 <script>
-const PLATFORM_NAMES = { steam: 'Steam', gog: 'GOG', ea: 'EA', xbox: 'Xbox', playstation: 'PlayStation', nintendo: 'Switch' };
-const state = { sort: 'hours', platform: 'all' };
+const PLATFORM_NAMES = { steam: 'Steam', gog: 'GOG', ea: 'EA', xbox: 'Xbox', playstation: 'PlayStation', nintendo: 'Switch', pc: 'PC' };
+const state = { sort: 'hours', platform: 'all', query: '' };
+// Search ignores case, accents and symbols: "knights of the old" finds
+// "STAR WARS™ Knights of the Old Republic™", "pokemon" finds "Pokémon".
+const fold = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, '');
 let games = [];
+let classics = [];
 
 const fmtHours = (min) => {
   const h = min / 60;
@@ -140,6 +148,7 @@ function renderGrid() {
   const rank = new Map(byHours.map((g, i) => [g.id, i + 1]));
   const shown = games
     .filter((g) => state.platform === 'all' || g.platforms.includes(state.platform))
+    .filter((g) => !state.query || fold(g.title).includes(state.query))
     .sort(sorters[state.sort]);
 
   document.getElementById('grid').replaceChildren(...shown.map((g) => {
@@ -172,11 +181,14 @@ function bindToggle(groupId, key) {
   });
 }
 
-function renderClassics(classics) {
-  if (!classics?.length) return;
+function renderClassics() {
+  const section = document.getElementById('classics');
+  const shown = classics.filter((c) => !state.query || fold(c.title).includes(state.query));
+  section.hidden = shown.length === 0;
+  if (!shown.length) return;
   const groups = [['a lot', 'A lot'], ['some', 'Some'], ['a little', 'A little']];
   document.getElementById('amounts').replaceChildren(...groups
-    .map(([amount, label]) => [label, classics.filter((c) => c.amount === amount)])
+    .map(([amount, label]) => [label, shown.filter((c) => c.amount === amount)])
     .filter(([, list]) => list.length)
     .map(([label, list]) => el('div', { className: 'amount' }, [
       el('h3', { textContent: label }),
@@ -193,7 +205,6 @@ function renderClassics(classics) {
         return el('li', { className: 'game' }, [cover, el('div', { className: 'title', textContent: c.title }), meta, stars, notes]);
       })),
     ])));
-  document.getElementById('classics').hidden = false;
 }
 
 fetch('games.json')
@@ -204,9 +215,15 @@ fetch('games.json')
     renderStats();
     renderPlatforms();
     renderGrid();
-    renderClassics(data.classics);
+    classics = data.classics ?? [];
+    renderClassics();
     bindToggle('sort', 'sort');
     bindToggle('platforms', 'platform');
+    document.getElementById('search').addEventListener('input', (e) => {
+      state.query = fold(e.target.value).trim();
+      renderGrid();
+      renderClassics();
+    });
   });
 </script>
 </body>
