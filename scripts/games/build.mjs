@@ -21,6 +21,8 @@ for (const [id, fields] of Object.entries(secret)) overrides[id] = { ...override
 const EDITION = /\s*[-–:]?\s*\(?(complete|enhanced|definitive|game of the year|goty|deluxe|digital deluxe|ultimate|gold|standard|director'?s cut)( edition)?\)?\s*$/i;
 const slug = (title) =>
   title
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '') // é -> e, so Pokémon and Pokemon match.
     .toLowerCase()
     .replace(/[™®©]/g, '')
     .replace(EDITION, '')
@@ -31,10 +33,51 @@ const slug = (title) =>
 // Store keys as Galaxy writes them, e.g. steam_292030, so GOG's otherReleases can match.
 const STORE_KEY = { steam: 'steam', gog: 'gog', ea: 'origin', xbox: 'xboxone', playstation: 'psn' };
 
-const copies = fs
-  .readdirSync(DATA_DIR)
-  .filter((f) => f.endsWith('.json') && !f.startsWith('overrides'))
-  .flatMap((f) => readJson(path.join(DATA_DIR, f)).games);
+// Hand-kept lists for platforms with no API: src/data/games/manual/<platform>.csv,
+// with columns title,hours,last_played,console. Only title is required; last_played
+// can be 2024, 2024-03 or 2024-03-15. These are committed, unlike the synced files.
+const MANUAL_DIR = path.join(DATA_DIR, 'manual');
+function parseCsvLine(line) {
+  const cells = [];
+  let cell = '';
+  let quoted = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (quoted && ch === '"' && line[i + 1] === '"') cell += line[++i];
+    else if (ch === '"') quoted = !quoted;
+    else if (ch === ',' && !quoted) cells.push(cell.trim()), (cell = '');
+    else cell += ch;
+  }
+  return [...cells, cell.trim()];
+}
+function readManual(file) {
+  const platform = path.basename(file, '.csv');
+  const [header, ...lines] = fs.readFileSync(file, 'utf8').split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#'));
+  const columns = parseCsvLine(header);
+  return lines.map((line) => {
+    const row = Object.fromEntries(parseCsvLine(line).map((v, i) => [columns[i], v]));
+    const date = row.last_played ? new Date(row.last_played) : null;
+    return {
+      platform,
+      platformId: `${row.console || platform}-${slug(row.title)}`,
+      title: row.title,
+      playtimeMinutes: Math.round(Number(row.hours || 0) * 60),
+      lastPlayed: date && !isNaN(date) ? date.toISOString() : null,
+      played: true, // Being on a hand-kept list means it was played, even with no hours.
+      cover: null,
+    };
+  });
+}
+
+const copies = [
+  ...fs
+    .readdirSync(DATA_DIR)
+    .filter((f) => f.endsWith('.json') && !f.startsWith('overrides'))
+    .flatMap((f) => readJson(path.join(DATA_DIR, f)).games),
+  ...(fs.existsSync(MANUAL_DIR) ? fs.readdirSync(MANUAL_DIR) : [])
+    .filter((f) => f.endsWith('.csv'))
+    .flatMap((f) => readManual(path.join(MANUAL_DIR, f))),
+];
 
 // Group copies: first by store id cross-references, then by title slug.
 const idByStoreKey = new Map();
@@ -76,7 +119,7 @@ for (const [id, group] of entries) {
     ...overrides[id],
   };
   delete merged.sameAs;
-  const played = merged.played ?? (merged.playtimeMinutes > 0 || merged.lastPlayed !== null);
+  const played = merged.played ?? (merged.playtimeMinutes > 0 || merged.lastPlayed !== null || group.some((c) => c.played));
   delete merged.played;
   if (merged.hidden) continue;
   if (!played) {

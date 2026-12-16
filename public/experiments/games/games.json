@@ -1,6 +1,27 @@
 {
-  "builtAt": "2026-12-16T17:03:15.429Z",
+  "builtAt": "2026-12-16T17:13:21.632Z",
   "games": [
+    {
+      "id": "animal-crossing-new-horizons",
+      "title": "Animal Crossing: New Horizons",
+      "playtimeMinutes": 51300,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-animal-crossing-new-horizons",
+          "title": "Animal Crossing: New Horizons",
+          "playtimeMinutes": 51300,
+          "lastPlayed": null
+        }
+      ]
+    },
     {
       "id": "monster-hunter-world",
       "title": "Monster Hunter: World",
@@ -52,6 +73,56 @@
       ]
     },
     {
+      "id": "persona-5-royal",
+      "title": "Persona 5 Royal",
+      "playtimeMinutes": 22717,
+      "lastPlayed": "2020-05-02T16:43:33.530Z",
+      "cover": "covers/playstation-CUSA17416_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation",
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA17416_00",
+          "title": "Persona 5 Royal",
+          "playtimeMinutes": 11617,
+          "lastPlayed": "2020-05-02T16:43:33.530Z"
+        },
+        {
+          "platform": "nintendo",
+          "platformId": "mine-persona-5-royal",
+          "title": "Persona 5 Royal",
+          "playtimeMinutes": 11100,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "fire-emblem-three-houses",
+      "title": "Fire Emblem: Three Houses",
+      "playtimeMinutes": 22200,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-fire-emblem-three-houses",
+          "title": "Fire Emblem: Three Houses",
+          "playtimeMinutes": 22200,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
       "id": "persona-5",
       "title": "Persona 5",
       "playtimeMinutes": 17536,
@@ -69,6 +140,27 @@
           "title": "Persona 5",
           "playtimeMinutes": 17536,
           "lastPlayed": "2020-09-08T19:41:24.530Z"
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-zelda-breath-of-the-wild",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "playtimeMinutes": 16500,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-the-legend-of-zelda-breath-of-the-wild",
+          "title": "The Legend of Zelda: Breath of the Wild",
+          "playtimeMinutes": 16500,
+          "lastPlayed": null
         }
       ]
     },
@@ -129,23 +221,23 @@
       ]
     },
     {
-      "id": "persona-5-royal",
-      "title": "Persona 5 Royal",
-      "playtimeMinutes": 11617,
-      "lastPlayed": "2020-05-02T16:43:33.530Z",
-      "cover": "covers/playstation-CUSA17416_00.jpg",
+      "id": "the-legend-of-zelda-tears-of-the-kingdom",
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "playtimeMinutes": 11400,
+      "lastPlayed": null,
+      "cover": null,
       "rating": null,
       "notes": null,
       "platforms": [
-        "playstation"
+        "nintendo"
       ],
       "copies": [
         {
-          "platform": "playstation",
-          "platformId": "CUSA17416_00",
-          "title": "Persona 5 Royal",
-          "playtimeMinutes": 11617,
-          "lastPlayed": "2020-05-02T16:43:33.530Z"
+          "platform": "nintendo",
+          "platformId": "mine-the-legend-of-zelda-tears-of-the-kingdom",
+          "title": "The Legend of Zelda: Tears of the Kingdom",
+          "playtimeMinutes": 11400,
+          "lastPlayed": null
         }
       ]
     },
@@ -167,6 +259,27 @@
           "title": "Persona 3 Reload",
           "playtimeMinutes": 11355,
           "lastPlayed": "2026-08-22T13:30:40.000Z"
+        }
+      ]
+    },
+    {
+      "id": "monster-hunter-rise",
+      "title": "Monster Hunter Rise",
+      "playtimeMinutes": 10800,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-monster-hunter-rise",
+          "title": "Monster Hunter Rise",
+          "playtimeMinutes": 10800,
+          "lastPlayed": null
         }
       ]
     },
@@ -325,6 +438,27 @@
       ]
     },
     {
+      "id": "fire-emblem-engage",
+      "title": "Fire Emblem Engage",
+      "playtimeMinutes": 6000,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-fire-emblem-engage",
+          "title": "Fire Emblem Engage",
+          "playtimeMinutes": 6000,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
       "id": "ghost-of-tsushima",
       "title": "Ghost of Tsushima",
       "playtimeMinutes": 5830,
@@ -412,6 +546,27 @@
           "title": "Dragon Age™: The Veilguard",
           "playtimeMinutes": 4958,
           "lastPlayed": "2024-12-22T18:10:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-legends-arceus",
+      "title": "Pokémon Legends: Arceus",
+      "playtimeMinutes": 4800,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-pokemon-legends-arceus",
+          "title": "Pokémon Legends: Arceus",
+          "playtimeMinutes": 4800,
+          "lastPlayed": null
         }
       ]
     },
@@ -684,6 +839,27 @@
       ]
     },
     {
+      "id": "persona-3-portable",
+      "title": "Persona 3 Portable",
+      "playtimeMinutes": 2400,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-persona-3-portable",
+          "title": "Persona 3 Portable",
+          "playtimeMinutes": 2400,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
       "id": "control",
       "title": "Control",
       "playtimeMinutes": 2214,
@@ -701,6 +877,27 @@
           "title": "Control",
           "playtimeMinutes": 2214,
           "lastPlayed": "2020-08-29T16:35:51.110Z"
+        }
+      ]
+    },
+    {
+      "id": "birushana-rising-flower-of-genpei",
+      "title": "Birushana: Rising Flower of Genpei",
+      "playtimeMinutes": 2100,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-birushana-rising-flower-of-genpei",
+          "title": "Birushana: Rising Flower of Genpei",
+          "playtimeMinutes": 2100,
+          "lastPlayed": null
         }
       ]
     },
@@ -876,6 +1073,56 @@
           "title": "Beyond Good & Evil",
           "playtimeMinutes": 1522,
           "lastPlayed": "2017-07-12T01:06:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "overcooked-2",
+      "title": "Overcooked! 2",
+      "playtimeMinutes": 1500,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo",
+        "steam"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-overcooked-2",
+          "title": "Overcooked! 2",
+          "playtimeMinutes": 1500,
+          "lastPlayed": null
+        },
+        {
+          "platform": "steam",
+          "platformId": "728880",
+          "title": "Overcooked! 2",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-zelda-link-s-awakening",
+      "title": "The Legend of Zelda: Link's Awakening",
+      "playtimeMinutes": 1500,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-the-legend-of-zelda-link-s-awakening",
+          "title": "The Legend of Zelda: Link's Awakening",
+          "playtimeMinutes": 1500,
+          "lastPlayed": null
         }
       ]
     },
@@ -1157,6 +1404,69 @@
           "title": "We Love Katamari REROLL+ Royal Reverie",
           "playtimeMinutes": 917,
           "lastPlayed": "2025-12-21T23:20:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ghost-trick-phantom-detective",
+      "title": "Ghost Trick: Phantom Detective",
+      "playtimeMinutes": 900,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-ghost-trick-phantom-detective",
+          "title": "Ghost Trick: Phantom Detective",
+          "playtimeMinutes": 900,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "pokemon-scarlet",
+      "title": "Pokémon Scarlet",
+      "playtimeMinutes": 900,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-pokemon-scarlet",
+          "title": "Pokémon Scarlet",
+          "playtimeMinutes": 900,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "wytchwood",
+      "title": "Wytchwood",
+      "playtimeMinutes": 900,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-wytchwood",
+          "title": "Wytchwood",
+          "playtimeMinutes": 900,
+          "lastPlayed": null
         }
       ]
     },
@@ -1623,6 +1933,48 @@
       ]
     },
     {
+      "id": "little-kitty-big-city",
+      "title": "Little Kitty, Big City",
+      "playtimeMinutes": 420,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-little-kitty-big-city",
+          "title": "Little Kitty, Big City",
+          "playtimeMinutes": 420,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "unpacking",
+      "title": "Unpacking",
+      "playtimeMinutes": 420,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-unpacking",
+          "title": "Unpacking",
+          "playtimeMinutes": 420,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
       "id": "star-wars-the-force-unleashed-ii",
       "title": "STAR WARS™: The Force Unleashed™ II",
       "playtimeMinutes": 385,
@@ -1808,6 +2160,27 @@
           "title": "Quantum Break",
           "playtimeMinutes": 300,
           "lastPlayed": "2022-01-02T00:30:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "super-mario-party",
+      "title": "Super Mario Party",
+      "playtimeMinutes": 300,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-super-mario-party",
+          "title": "Super Mario Party",
+          "playtimeMinutes": 300,
+          "lastPlayed": null
         }
       ]
     },
@@ -2152,6 +2525,27 @@
           "title": "Monster Hunter Stories 3: Twisted Reflection Trial Version",
           "playtimeMinutes": 63,
           "lastPlayed": "2026-02-11T01:42:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cozy-grove",
+      "title": "Cozy Grove",
+      "playtimeMinutes": 60,
+      "lastPlayed": null,
+      "cover": null,
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "nintendo"
+      ],
+      "copies": [
+        {
+          "platform": "nintendo",
+          "platformId": "mine-cozy-grove",
+          "title": "Cozy Grove",
+          "playtimeMinutes": 60,
+          "lastPlayed": null
         }
       ]
     },
