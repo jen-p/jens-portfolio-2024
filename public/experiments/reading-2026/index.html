@@ -9,7 +9,7 @@
 <style>
 /* Layout: a stack of full-bleed colour slabs, one story per slab, like flipping through a year of checkout cards. Single committed look. */
 :root{
-  --plum:#2b1437; --plum-2:#3d1f4d;
+  --plum:#2b1437; --plum-2:#3d1f4d; --raspberry:#6e1f3c;
   --marigold:#f4b23e; --teal:#0e4f52; --rose:#f2899a; --ink:#191a33; --deep:#102f36;
   --paper:#fbf7ff; --dim:rgba(251,247,255,.72); --hair:rgba(251,247,255,.18);
   --on-light:#22122c; --on-light-dim:rgba(34,18,44,.7); --hair-dark:rgba(34,18,44,.2);
@@ -41,6 +41,14 @@ em.t{font-style:italic}
 .stat .num{font-size:clamp(40px,22cqi,72px);white-space:nowrap}
 .stat .label{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:8px}
 .note{font-family:var(--mono);font-size:12.5px;color:var(--dim);line-height:1.6;max-width:70ch}
+/* source notes fold away behind one short line */
+details.note summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px}
+details.note summary:hover{color:inherit;filter:brightness(1.25)}
+details.note summary::-webkit-details-marker{display:none}
+details.note summary::before{content:"+";display:inline-block;width:1ch;text-decoration:none}
+details.note[open] summary::before{content:"−"}
+details.note summary:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+details.note p{margin-top:8px}
 
 /* goal (ink slab) */
 .s-goal{background:var(--ink)}
@@ -88,8 +96,8 @@ em.t{font-style:italic}
 .legend{display:flex;flex-wrap:wrap;gap:10px 18px;font-family:var(--mono);font-size:13px}
 .legend span{display:inline-flex;align-items:center;gap:8px}
 .legend i{width:12px;height:12px;border-radius:2px;display:inline-block}
-.chart{overflow-x:auto}
-.chart svg{display:block;width:100%;height:auto;min-width:560px}
+.chart{min-width:0}
+.chart svg{display:block;width:100%;height:auto}
 .chart text{font-family:var(--mono);font-size:11px;fill:var(--dim)}
 .seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
 .seasons div{border-top:2px solid var(--hair);padding-top:12px;display:grid;gap:4px;min-width:0}
@@ -98,7 +106,6 @@ em.t{font-style:italic}
 
 /* rhythm */
 .s-rhythm{background:var(--plum-2)}
-.heat svg{min-width:760px}
 .days{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
 .days > div{display:grid;gap:12px;align-content:start;min-width:0}
 .days h3{font-family:var(--display);font-size:26px;margin:0}
@@ -108,8 +115,8 @@ em.t{font-style:italic}
 .dayrow .bk{grid-column:1/-1;font-style:italic;color:var(--dim);font-size:15.5px}
 
 /* hot takes */
-.s-hot{background:var(--rose);color:var(--on-light)}
-.s-hot .eyebrow,.s-hot .lede,.s-hot .note{color:var(--on-light-dim)}
+.s-hot{background:var(--raspberry);color:var(--paper)}
+.s-hot .eyebrow,.s-hot .lede,.s-hot .note{color:var(--dim)}
 .pending{border:2px dashed var(--on-light);padding:20px 22px;border-radius:4px;display:grid;gap:8px;font-family:var(--mono);font-size:14px}
 .harsh{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
 .harsh div{background:rgba(34,18,44,.08);padding:14px 16px;border-radius:3px;display:grid;gap:4px;min-width:0}
@@ -119,22 +126,21 @@ em.t{font-style:italic}
 
 
 .s-hot h3{font-family:var(--display);font-size:24px;margin:0;line-height:1.1}
-.scatter svg{min-width:520px}
-.scatter text{fill:var(--on-light-dim)}
+.scatter text{fill:var(--dim)}
 .takes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
 .takes > div{display:grid;gap:12px;align-content:start;min-width:0}
 .tk{list-style:none;margin:0;padding:0}
-.tk li{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:11px 0;border-bottom:1px solid var(--hair-dark)}
+.tk li{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:11px 0;border-bottom:1px solid var(--hair)}
 .tk .t{font-style:italic;font-size:18px;line-height:1.25;min-width:0}
 .tk .g{font-family:var(--display);font-weight:800;font-size:22px;font-variant-numeric:tabular-nums}
-.tk .m{grid-column:1/-1;font-family:var(--mono);font-size:12.5px;color:var(--on-light-dim)}
-.hotcall{background:var(--on-light)} .hotcall .eyebrow{color:var(--rose)}
+.tk .m{grid-column:1/-1;font-family:var(--mono);font-size:12.5px;color:var(--dim)}
+.hotcall{background:var(--paper);color:var(--on-light)} .hotcall .eyebrow{color:var(--raspberry)} .hotcall p{color:var(--on-light)}
 .hottest{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .hottest .callout{gap:12px;align-content:start}
 .vs{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.vs .num{font-size:clamp(44px,7vw,64px);color:var(--rose)}
-.vs .num.dim{color:var(--paper);opacity:.75}
-.vs-mid{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.vs .num{font-size:clamp(44px,7vw,64px);color:var(--raspberry)}
+.vs .num.dim{color:var(--on-light);opacity:.6}
+.vs-mid{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--on-light-dim)}
 
 /* eyes vs ears */
 .s-ears{background:var(--deep)}
@@ -162,6 +168,9 @@ footer .wrap{gap:10px}
 @media (prefers-reduced-motion:no-preference){
   .hero h1{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
   @keyframes rise{from{transform:translateY(18px)}to{transform:none}}
+  /* section reveal: each part of a slab fades up as it scrolls into view (classes set by the script below) */
+  .reveal .slab:not(.hero) .wrap > *{opacity:0;transform:translateY(28px);transition:opacity .7s ease-out,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+  .reveal .slab:not(.hero) .wrap > .in{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -181,7 +190,7 @@ footer .wrap{gap:10px}
       <div class="stat"><div class="num" id="s-rr"></div><div class="label">were rereads</div></div>
       <div class="stat"><div class="num" id="s-avg"></div><div class="label">average rating</div></div>
     </div>
-    <p class="note">Sources: your StoryGraph and Goodreads exports from Dec 15, merged. StoryGraph supplied reread dates and half-star ratings. Goodreads added six books StoryGraph was missing, plus page counts.</p>
+    <details class="note"><summary>Sources</summary><p>Your StoryGraph and Goodreads exports from Dec 15, merged. StoryGraph supplied reread dates and half-star ratings. Goodreads added six books StoryGraph was missing, plus page counts.</p></details>
   </div>
 </section>
 
@@ -245,7 +254,7 @@ footer .wrap{gap:10px}
       <div><b>Late summer: things got dark</b><span>July and August had the most dark and tense books of the year, mostly romantasy (Armentrout, Maniscalco, Palphreyman).</span></div>
       <div><b>Fall: lighter, then Hobb</b><span>September had the most funny and reflective reads. November turned toward Robin Hobb and emotional books.</span></div>
     </div>
-    <p class="note">These moods are estimates. StoryGraph only had moods on 4 of this year's books, so Claude tagged the rest using StoryGraph's own mood labels.</p>
+    <details class="note"><summary>How moods were tagged</summary><p>These moods are estimates. StoryGraph only had moods on 4 of this year's books, so Claude tagged the rest using StoryGraph's own mood labels.</p></details>
   </div>
 </section>
 
@@ -263,7 +272,7 @@ footer .wrap{gap:10px}
       <div><div class="eyebrow">Best day of the week</div><div class="num" style="color:var(--rose)">Sunday</div><p>About 320 pages on an average Sunday. Friday is your lightest day, at about 255.</p></div>
       <div><div class="eyebrow">Most finished in one day</div><div class="num" style="color:var(--rose)">3 books</div><p id="sameday"></p></div>
     </div>
-    <p class="note">How pages per day are estimated: each book's page count is spread evenly across the days between its start and finish dates. Books that only Goodreads had (no start date) use the day you shelved them as the start.</p>
+    <details class="note"><summary>How pages per day were estimated</summary><p>Each book's page count is spread evenly across the days between its start and finish dates. Books that only Goodreads had (no start date) use the day you shelved them as the start.</p></details>
   </div>
 </section>
 
@@ -285,7 +294,7 @@ footer .wrap{gap:10px}
       <div><div class="eyebrow">Longest listens</div><ul class="listens" id="listens"></ul></div>
       <div><div class="eyebrow">Peak listening</div><div class="num" style="color:var(--marigold)">Jul–Aug</div><p>About 300 hours of audiobooks finished in each of July and August, close to 10 hours a day. <em class="t">The Fragile Threads of Power</em> and two Armentrout books made up about 40 hours of July.</p></div>
     </div>
-    <p class="note">How these are counted: you listed the books you read with your eyes, and everything else counts as audio. Audiobook lengths come from your library's Libby catalog for <span id="e-lib"></span> of the 217 books. The rest are estimated at about 1.9 minutes per page, and two-part audiobooks are counted at double the Part 1 length.</p>
+    <details class="note"><summary>How audio and print were counted</summary><p>You listed the books you read with your eyes, and everything else counts as audio. Audiobook lengths come from your library's Libby catalog for <span id="e-lib"></span> of the 217 books. The rest are estimated at about 1.9 minutes per page, and two-part audiobooks are counted at double the Part 1 length.</p></details>
   </div>
 </section>
 
@@ -294,12 +303,6 @@ footer .wrap{gap:10px}
     <div class="eyebrow">Hot takes</div>
     <h2>You're a tougher grader than the crowd.</h2>
     <p class="lede">On average, you rated books <b>0.44 stars below</b> their Goodreads average. You landed within a tenth of a star of the crowd on only 28 of 214 books.</p>
-    <div class="chart scatter" id="scatter"></div>
-    <p class="note">Each dot is a book you rated. Dots on the diagonal line are books where you agreed with the crowd. Below the line, you liked it less than most readers; above it, you liked it more.</p>
-    <div class="takes">
-      <div><h3>The crowd loved them. You didn't.</h3><ol class="tk" id="harsher"></ol></div>
-      <div><h3>You loved them more than most.</h3><ol class="tk" id="kinder"></ol></div>
-    </div>
     <div class="hottest">
       <div class="callout hotcall">
         <div class="eyebrow">Hottest take: you loved it</div>
@@ -316,6 +319,12 @@ footer .wrap{gap:10px}
         <div class="vs"><span class="num">1★</span><span class="vs-mid">vs.</span><span class="num dim">4.12</span></div>
         <p><em class="t">A Fire in the Flesh</em>, Jennifer L. Armentrout. This is your biggest gap with the crowd all year. Four of your seven biggest disagreements are Armentrout books, and you finished eight of them anyway.</p>
       </div>
+    </div>
+    <div class="chart scatter" id="scatter"></div>
+    <p class="note">Each dot is a book you rated. Above the dashed line, you liked it more than the crowd did; below it, less.</p>
+    <div class="takes">
+      <div><h3>The crowd loved them. You didn't.</h3><ol class="tk" id="harsher"></ol></div>
+      <div><h3>You loved them more than most.</h3><ol class="tk" id="kinder"></ol></div>
     </div>
   </div>
 </section>
@@ -363,8 +372,14 @@ $('favs').innerHTML = [...D.fav].sort((a,b)=>a.e.localeCompare(b.e)).map(f =>
 const MOODS = [['Adventurous','--m-adv'],['Mysterious','--m-mys'],['Funny & light','--m-fun'],['Emotional','--m-emo'],['Dark & tense','--m-dark'],['Reflective','--m-ref'],['Informative','--m-info']];
 const cv = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 $('legend').innerHTML = MOODS.map(([m,v]) => `<span><i style="background:var(${v})"></i>${m}</span>`).join('');
-(() => {
-  const W=900,H=300,L=34,B=26,T=8, cw=(W-L)/12, bw=cw*0.72;
+// charts draw at the width they actually have (so labels stay 11px), and redraw when that width changes
+const chart = (el, draw) => {
+  const go = () => { const w = Math.round(el.clientWidth); if (w && w !== el._w) { el._w = w; el.innerHTML = draw(w); } };
+  go(); if ('ResizeObserver' in window) new ResizeObserver(() => requestAnimationFrame(go)).observe(el);
+};
+const monLab = (i, narrow) => narrow ? MON[i][0] : MON[i];
+chart($('moodchart'), W => {
+  const narrow=W<560, H=narrow?200:300, L=34,B=26,T=8, cw=(W-L)/12, bw=cw*0.72;
   let s=`<svg viewBox="0 0 ${W} ${H+B+T}" role="img" aria-label="Share of books by mood, by month">`;
   [0,50,100].forEach(p=>{const y=T+H-H*p/100; s+=`<line x1="${L}" x2="${W}" y1="${y}" y2="${y}" stroke="rgba(251,247,255,.14)"/><text x="${L-6}" y="${y+4}" text-anchor="end">${p}%</text>`;});
   for(let m=1;m<=12;m++){
@@ -372,30 +387,31 @@ $('legend').innerHTML = MOODS.map(([m,v]) => `<span><i style="background:var(${v
     const x=L+(m-1)*cw+(cw-bw)/2;
     MOODS.forEach(([k,v])=>{ const n=c[k]||0; if(!n) return; const h=H*n/tot; y-=h;
       s+=`<rect x="${x}" y="${y}" width="${bw}" height="${h}" fill="${cv(v)}"><title>${MON[m-1]}: ${k} ${n} of ${tot}</title></rect>`; });
-    s+=`<text x="${x+bw/2}" y="${T+H+18}" text-anchor="middle">${MON[m-1]}</text>`;
+    s+=`<text x="${x+bw/2}" y="${T+H+18}" text-anchor="middle">${monLab(m-1,narrow)}</text>`;
   }
-  $('moodchart').innerHTML = s+'</svg>';
-})();
+  return s+'</svg>';
+});
 
-// calendar heatmap
-(() => {
-  const start = new Date(Date.UTC(2026,0,1)), cell=13, gap=3, L=30, T=20;
-  const max = Math.max(...D.daily);
+// calendar heatmap: one long strip on wide screens, two half-year strips on phones
+chart($('heat'), W => {
+  const start = new Date(Date.UTC(2026,0,1)), max = Math.max(...D.daily);
   const off = (start.getUTCDay()+6)%7; // Monday-first
-  const weeks = Math.ceil((D.daily.length+off)/7);
-  const W=L+weeks*(cell+gap), H=T+7*(cell+gap);
-  let s=`<svg viewBox="0 0 ${W} ${H+4}" role="img" aria-label="Pages read per day in 2026">`;
-  ['Mon','','Wed','','Fri','','Sun'].forEach((d,i)=>{ if(d) s+=`<text x="0" y="${T+i*(cell+gap)+10}">${d}</text>`; });
+  const weeks = Math.ceil((D.daily.length+off)/7), bands = W<640 ? 2 : 1, per = Math.ceil(weeks/bands);
+  const narrow = W<640, L = narrow?16:30, T=18, step=(W-L)/per, gap=Math.max(1.5,step*0.18), cell=step-gap;
+  const bandH = T+7*step, bandGap = 16, Htot = bands*bandH+(bands-1)*bandGap;
+  let s=`<svg viewBox="0 0 ${W} ${Htot+2}" role="img" aria-label="Pages read per day in 2026">`;
+  for(let b=0;b<bands;b++){ const oy=b*(bandH+bandGap);
+    (narrow?['M','','W','','F','','S']:['Mon','','Wed','','Fri','','Sun']).forEach((d,i)=>{ if(d) s+=`<text x="0" y="${oy+T+i*step+cell*0.8}">${d}</text>`; }); }
   let lastM=-1;
   D.daily.forEach((p,i)=>{
-    const k=i+off, w=Math.floor(k/7), r=k%7, dt=new Date(start.getTime()+i*864e5), m=dt.getUTCMonth();
-    const x=L+w*(cell+gap), y=T+r*(cell+gap);
-    if(m!==lastM && r<=(dt.getUTCDate()===1?6:0)){ s+=`<text x="${x}" y="12">${MON[m]}</text>`; lastM=m; }
+    const k=i+off, wk=Math.floor(k/7), r=k%7, dt=new Date(start.getTime()+i*864e5), m=dt.getUTCMonth();
+    const b=Math.floor(wk/per), oy=b*(bandH+bandGap), x=L+(wk%per)*step, y=oy+T+r*step;
+    if(m!==lastM && r<=(dt.getUTCDate()===1?6:0)){ s+=`<text x="${x}" y="${oy+11}">${MON[m]}</text>`; lastM=m; }
     const t=Math.pow(p/max,0.75), a=(0.08+0.92*t).toFixed(3);
-    s+=`<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2" fill="${cv('--marigold')}" fill-opacity="${a}"><title>${MON[m]} ${dt.getUTCDate()}: ~${p} pages</title></rect>`;
+    s+=`<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="${Math.min(2,cell/4)}" fill="${cv('--marigold')}" fill-opacity="${a}"><title>${MON[m]} ${dt.getUTCDate()}: ~${p} pages</title></rect>`;
   });
-  $('heat').innerHTML = s+'</svg>';
-})();
+  return s+'</svg>';
+});
 
 const row = d => `<div class="dayrow"><span class="d">${niceDate(d.date)}</span><span class="p">~${d.pages} pp</span><span class="bk">${d.books.map(esc).join(' · ')}</span></div>`;
 $('big').innerHTML = D.top.slice(0,4).map(row).join('');
@@ -411,40 +427,63 @@ $('y-pages').textContent = fmt(D.eyes.pages);
 $('y-n').textContent = D.eyes.n;
 $('y-list').innerHTML = D.eyes.books.map(esc).join(' · ');
 $('listens').innerHTML = D.ears.longest.map(x => `<li><span class="t">${esc(x.t)}</span><span class="h">${x.src==='est'?'~':''}${x.h.toFixed(1)} h</span><span class="a">${esc(x.a)}${x.src==='est'?' · estimated':''}</span></li>`).join('');
-(() => {
-  const W=900,H=200,L=40,B=26,T=10, cw=(W-L)/12, bw=cw*0.62, vals=[...Array(12)].map((_,i)=>D.ears.monthly[i+1]||0), max=330;
+chart($('earchart'), W => {
+  const narrow=W<560, H=narrow?160:200, L=36,B=26,T=14, cw=(W-L)/12, bw=cw*0.62, vals=[...Array(12)].map((_,i)=>D.ears.monthly[i+1]||0), max=330;
   let s=`<svg viewBox="0 0 ${W} ${H+B+T}" role="img" aria-label="Audiobook hours finished per month">`;
   [0,100,200,300].forEach(v=>{const y=T+H-H*v/max; s+=`<line x1="${L}" x2="${W}" y1="${y}" y2="${y}" stroke="rgba(251,247,255,.14)"/><text x="${L-6}" y="${y+4}" text-anchor="end">${v}h</text>`;});
   vals.forEach((v,i)=>{const h=H*v/max,x=L+i*cw+(cw-bw)/2,y=T+H-h;
     s+=`<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="2" fill="${cv(i===6||i===7?'--marigold':'--m-ref')}"><title>${MON[i]}: ~${v} hours</title></rect>`;
-    s+=`<text x="${x+bw/2}" y="${y-6}" text-anchor="middle">${v}</text><text x="${x+bw/2}" y="${T+H+18}" text-anchor="middle">${MON[i]}</text>`;});
-  $('earchart').innerHTML = s+'</svg>';
-})();
+    s+=`<text x="${x+bw/2}" y="${y-6}" text-anchor="middle"${narrow?' style="font-size:9.5px"':''}>${v}</text><text x="${x+bw/2}" y="${T+H+18}" text-anchor="middle">${monLab(i,narrow)}</text>`;});
+  return s+'</svg>';
+});
 
 const H = D.hot.map(p => ({...p, d: +(p.me - p.avg).toFixed(2)})).sort((a,b) => a.d - b.d);
 const tk = (p) => `<li><span class="t">${esc(p.t)}</span><span class="g">${p.d>0?'+':'−'}${Math.abs(p.d).toFixed(1)}</span><span class="m">${esc(p.a)} · you ${p.me}★ · crowd ${p.avg.toFixed(2)}★</span></li>`;
 $('harsher').innerHTML = H.slice(0,7).map(tk).join('');
 $('kinder').innerHTML = H.slice().reverse().slice(0,7).map(tk).join('');
-(() => {
-  const W=760,Hh=420,L=46,B=40,T=14,R=14, x=v=>L+(v-2.5)/(5-2.5)*(W-L-R), y=v=>T+(5-v)/(5-1)*(Hh-T-B);
-  const ink=getComputedStyle(document.documentElement).getPropertyValue('--on-light').trim();
+chart($('scatter'), W => {
+  const narrow=W<560, Hh=narrow?Math.round(W*1.05):420, L=narrow?40:46,B=40,T=14,R=10, x=v=>L+(v-2.5)/(5-2.5)*(W-L-R), y=v=>T+(5-v)/(5-1)*(Hh-T-B);
+  const ink=cv('--paper');
   let s=`<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Your rating versus the Goodreads average for each book">`;
-  [1,2,3,4,5].forEach(v=>{s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(34,18,44,.15)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}★</text>`;});
-  [2.5,3,3.5,4,4.5,5].forEach(v=>{s+=`<text x="${x(v)}" y="${Hh-B+18}" text-anchor="middle">${v}</text>`;});
+  [1,2,3,4,5].forEach(v=>{s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(251,247,255,.16)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}★</text>`;});
+  [2.5,3,3.5,4,4.5,5].forEach(v=>{s+=`<text x="${x(v)}" y="${Hh-B+18}" text-anchor="${v===5?'end':'middle'}">${v}</text>`;});
   s+=`<text x="${(L+W-R)/2}" y="${Hh-4}" text-anchor="middle">Goodreads average</text>`;
   s+=`<text x="12" y="${(T+Hh-B)/2}" transform="rotate(-90 12 ${(T+Hh-B)/2})" text-anchor="middle">Your rating</text>`;
   s+=`<line x1="${x(2.5)}" y1="${y(2.5)}" x2="${x(5)}" y2="${y(5)}" stroke="${ink}" stroke-width="1.5" stroke-dasharray="5 5"/>`;
-  const big=new Set([...H.slice(0,4),...H.slice(-3)]);
-  H.forEach(p=>{const j=((p.t.length*37)%9-4)*0.9;
-    s+=`<circle cx="${x(p.avg)}" cy="${y(p.me)+j}" r="${big.has(p)?6:4.5}" fill="${ink}" fill-opacity="${big.has(p)?0.95:0.38}"><title>${esc(p.t)}: you ${p.me}★, crowd ${p.avg}★</title></circle>`;});
-  const lab=(p,dx,dy,anchor)=>{ if(p) s+=`<text x="${x(p.avg)+dx}" y="${y(p.me)+dy}" text-anchor="${anchor}" style="fill:${ink};font-family:var(--serif);font-style:italic;font-size:14px">${esc(p.t)}</text>`; };
+  const big=new Set([...H.slice(0,4),...H.slice(-3)]), r=narrow?3.5:4.5;
+  H.forEach(p=>{const j=((p.t.length*37)%9-4)*(narrow?0.6:0.9);
+    s+=`<circle cx="${x(p.avg)}" cy="${y(p.me)+j}" r="${big.has(p)?r+1.5:r}" fill="${ink}" fill-opacity="${big.has(p)?1:0.4}"><title>${esc(p.t)}: you ${p.me}★, crowd ${p.avg}★</title></circle>`;});
+  const fs=narrow?12.5:14;
+  const lab=(p,dx,dy,anchor)=>{ if(p) s+=`<text x="${x(p.avg)+dx}" y="${y(p.me)+dy}" text-anchor="${anchor}" style="fill:${ink};font-family:var(--serif);font-style:italic;font-size:${fs}px">${esc(p.t)}</text>`; };
   const byT=n=>H.find(p=>p.t.startsWith(n));
-  lab(byT('Positioning'),-12,-12,'end');
-  lab(byT('A Fire in the Flesh'),12,-12,'start');
+  if (narrow) {
+    // the two 1-star books sit side by side: stack their labels on the left so neither runs off the edge
+    lab(byT('Positioning'),-10,-6,'end');
+    lab(byT('A Fire in the Flesh'),-10,-24,'end');
+  } else {
+    lab(byT('Positioning'),-12,-12,'end');
+    lab(byT('A Fire in the Flesh'),12,-12,'start');
+  }
   lab(byT('The Mercy of Gods'),-12,20,'end');
   lab(byT("Baldur"),12,-10,'start');
-  $('scatter').innerHTML=s+'</svg>';
-})();
+  return s+'</svg>';
+});
+
+// section reveal: only when motion is welcome and IntersectionObserver exists; otherwise everything just shows
+if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) {
+  document.documentElement.classList.add('reveal');
+  const io = new IntersectionObserver(entries => {
+    entries.filter(e => e.isIntersecting).forEach((e, i) => {
+      e.target.style.setProperty('--d', Math.min(i, 5) * 90 + 'ms');
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.slab:not(.hero) .wrap > *').forEach(el => {
+    // anything already above the fold on load (e.g. a reload partway down) shows at once
+    if (el.getBoundingClientRect().top < innerHeight) el.classList.add('in'); else io.observe(el);
+  });
+}
 </script>
 
 </body>
