@@ -18,7 +18,13 @@
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:var(--display);line-height:1.4}
-.wrap{max-width:1180px;margin:0 auto;padding:clamp(32px,6vw,72px) 16px 80px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(72px,8vw,96px) 16px 80px}
+/* mini floating menu back to the portfolio, as on the reading page */
+.sitenav{position:fixed;top:max(12px,env(safe-area-inset-top));left:12px;z-index:10;display:flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(18,19,31,.82);border:1px solid var(--hair);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.sitenav a{color:var(--text);text-decoration:none;padding:7px 12px;border-radius:999px}
+.sitenav a:hover{background:rgba(243,241,250,.12)}
+.sitenav a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.sitenav .sep{color:var(--dim)}
 .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
 h1{font-size:clamp(44px,9vw,104px);font-weight:800;line-height:.92;letter-spacing:-.02em;margin:10px 0 0;text-wrap:balance}
 h1 span{color:var(--accent)}
@@ -73,7 +79,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .tip .row{display:flex;justify-content:space-between;gap:16px}
 .tip .row span:last-child{font-variant-numeric:tabular-nums;color:var(--dim)}
 .series-chip{border-color:#c98a1f}
-.edit-banner{position:sticky;top:0;z-index:2;margin:0 0 24px;padding:10px 14px;border-radius:8px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:13px}
+.edit-banner{position:sticky;top:60px;z-index:2;margin:0 0 24px;padding:10px 14px;border-radius:8px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:13px}
 .notes{font-size:14px;color:var(--dim);margin:0}
 .empty{color:var(--dim);font-family:var(--mono)}
 /* classics: games from before playtime was tracked, grouped by how much */
@@ -87,6 +93,9 @@ footer a{color:var(--dim)}
 </style>
 </head>
 <body>
+<nav class="sitenav" aria-label="Site">
+  <a href="/">← Portfolio</a><span class="sep" aria-hidden="true">·</span><a href="/experiments/">Experiments</a>
+</nav>
 <main class="wrap">
   <p class="edit-banner" id="edit-banner" role="status" hidden>Rating mode: click a star to save it, or click it again to clear. Stop the edit server to turn editing off.</p>
   <div class="eyebrow">Jen's game library</div>
