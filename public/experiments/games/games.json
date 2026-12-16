@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:32:15.482Z",
+  "builtAt": "2026-12-16T17:34:00.653Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -2361,27 +2361,6 @@
       ]
     },
     {
-      "id": "titan-quest",
-      "title": "Titan Quest",
-      "playtimeMinutes": 205,
-      "lastPlayed": null,
-      "cover": "covers/steam-4540.jpg",
-      "rating": null,
-      "notes": null,
-      "platforms": [
-        "steam"
-      ],
-      "copies": [
-        {
-          "platform": "steam",
-          "platformId": "4540",
-          "title": "Titan Quest",
-          "playtimeMinutes": 205,
-          "lastPlayed": null
-        }
-      ]
-    },
-    {
       "id": "world-of-goo",
       "title": "World of Goo",
       "playtimeMinutes": 202,
@@ -3113,6 +3092,16 @@
       "id": "classic-monster-hunter-3ds",
       "title": "Monster Hunter (3DS)",
       "console": "3DS",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-myst-iii-exile",
+      "title": "Myst III: Exile",
+      "console": "PC",
       "amount": "some",
       "years": null,
       "cover": null,
