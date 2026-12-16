@@ -87,7 +87,6 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .year-lede b{font-weight:800}
 .year-list{list-style:none;margin:0;padding:4px 0 10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:20px 16px}
 .year-list li{display:grid;gap:6px;align-content:start}
-.year-month{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
 .year-list .cover{border-radius:6px}
 .year-list .title{font-size:14px}
 .year-list .meta{font-size:11.5px}
@@ -256,7 +255,6 @@ function renderYear(builtAt) {
     ' all time.',
   );
   document.getElementById('year-list').replaceChildren(...played.map((g) => el('li', {}, [
-    el('div', { className: 'year-month', textContent: new Date(g.lastPlayed).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) }),
     el('div', { className: 'cover' }, [
       g.cover ? el('img', { src: g.cover, alt: '', loading: 'lazy' }) : el('div', { className: 'fallback', textContent: g.title }),
     ]),
