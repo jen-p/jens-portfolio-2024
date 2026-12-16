@@ -173,6 +173,7 @@ for (const g of [...games, ...classics]) {
   const art = artFiles.find((f) => f.startsWith(`art-${g.id}.`));
   if (!g.cover && art) g.cover = `covers/${art}`;
   delete g.coverSearch;
+  delete g.coverId;
 }
 
 for (const id of Object.keys(overrides)) {

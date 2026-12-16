@@ -7,7 +7,9 @@
 //
 // To steer a lookup, set "coverSearch" in overrides.json, e.g.
 //   "classic-monster-hunter-3ds": { "coverSearch": "Monster Hunter 4 Ultimate" }
-// or "coverSearch": false to stop looking for one.
+// or "coverSearch": false to stop looking for one. When two games share a name
+// (Link's Awakening 1993 and 2019), give SteamGridDB's game id instead:
+//   "the-legend-of-zelda-link-s-awakening": { "coverId": 5253316 }
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -51,10 +53,16 @@ async function sgdb(endpoint) {
 
 const normalize = (t) => t.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
 
-// Match the game by name, preferring an exact title, then the top search result.
-async function findArt(query) {
-  const results = (await sgdb(`search/autocomplete/${encodeURIComponent(query)}`)) ?? [];
-  const match = results.find((r) => normalize(r.name) === normalize(query)) ?? results[0];
+// Match the game by SteamGridDB id if given, else by name: an exact title, then the top result.
+async function findArt(query, coverId) {
+  let match;
+  if (coverId) {
+    const game = await sgdb(`games/id/${coverId}`);
+    match = game && { id: game.id, name: game.name };
+  } else {
+    const results = (await sgdb(`search/autocomplete/${encodeURIComponent(query)}`)) ?? [];
+    match = results.find((r) => normalize(r.name) === normalize(query)) ?? results[0];
+  }
   if (!match) return null;
   // 600x900 portrait grids match the page's cards. Highest-voted first; no NSFW or joke art.
   const grids = (await sgdb(`grids/game/${match.id}?dimensions=600x900&types=static&nsfw=false&humor=false`)) ?? [];
@@ -69,7 +77,7 @@ for (const g of missing) {
     .replace(/[™®]/g, '')
     .replace(/\s*\((3DS|DS|PSP|PS\d|PS Vita|\d{4})\)\s*/gi, ' ')
     .trim();
-  const art = await findArt(query);
+  const art = await findArt(query, overrides[g.id]?.coverId);
   const cover = art?.urls.length && (await downloadCover(`art-${g.id}`, art.urls));
   if (cover) found.push(`${g.title}  ←  ${art.name}`);
   else notFound.push(art ? `${g.title} (matched "${art.name}", but it has no portrait art)` : g.title);
