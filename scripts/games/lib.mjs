@@ -42,6 +42,16 @@ export function writeJson(file, data) {
   fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
 }
 
+// overrides.json, one game per line so it stays easy to edit by hand:
+//   "persona-4": { "rating": 5, "notes": "..." },
+export function writeOverrides(file, overrides) {
+  const lines = Object.entries(overrides).map(([id, fields]) => {
+    const inner = Object.entries(fields).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(', ');
+    return `  ${JSON.stringify(id)}: { ${inner} }`;
+  });
+  fs.writeFileSync(file, `{\n${lines.join(',\n')}\n}\n`);
+}
+
 // Writes one platform's games, sorted for stable diffs between syncs.
 export function writePlatform(platform, games) {
   games.sort((a, b) => a.platformId.localeCompare(b.platformId, 'en', { numeric: true }));

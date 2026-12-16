@@ -48,6 +48,12 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .chips{display:flex;gap:4px;flex-wrap:wrap}
 .chip{font-family:var(--mono);font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid currentColor}
 .stars{color:var(--accent);letter-spacing:.1em;font-size:14px}
+/* rating mode (local edit server only) */
+.stars.rate{display:flex;gap:2px;letter-spacing:0}
+.stars.rate button{border:0;border-radius:4px;padding:2px 3px;background:none;color:var(--accent);font-size:18px;line-height:1}
+.stars.rate button:hover{background:var(--hair)}
+.stars.rate[aria-busy="true"]{opacity:.5}
+.edit-banner{position:sticky;top:0;z-index:2;margin:0 0 24px;padding:10px 14px;border-radius:8px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:13px}
 .notes{font-size:14px;color:var(--dim);margin:0}
 .empty{color:var(--dim);font-family:var(--mono)}
 /* classics: games from before playtime was tracked, grouped by how much */
@@ -62,6 +68,7 @@ footer a{color:var(--dim)}
 </head>
 <body>
 <main class="wrap">
+  <p class="edit-banner" id="edit-banner" role="status" hidden>Rating mode: click a star to save it, or click it again to clear. Stop the edit server to turn editing off.</p>
   <div class="eyebrow">Jen's game library</div>
   <h1>Every game, by <span>hours played</span></h1>
   <div class="stats" id="stats"></div>
@@ -101,6 +108,43 @@ const state = { sort: 'hours', platform: 'all', query: '' };
 const fold = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, '');
 let games = [];
 let classics = [];
+// True only when served by the local edit server (npm run games:rate), never on the live site.
+let editing = false;
+
+// Read-only stars, or clickable ones in rating mode. Click the current rating to clear it.
+function renderStars(item) {
+  if (!editing) {
+    return item.rating
+      ? el('div', { className: 'stars', textContent: '★'.repeat(item.rating) + '☆'.repeat(5 - item.rating), ariaLabel: `${item.rating} out of 5` })
+      : null;
+  }
+  const group = el('div', { className: 'stars rate', role: 'group', ariaLabel: `Rate ${item.title}` });
+  for (let n = 1; n <= 5; n++) {
+    const button = el('button', { type: 'button', textContent: n <= (item.rating ?? 0) ? '★' : '☆', ariaLabel: `${n} out of 5` });
+    button.setAttribute('aria-pressed', String(item.rating === n));
+    button.addEventListener('click', () => saveRating(item, item.rating === n ? null : n, group));
+    group.append(button);
+  }
+  return group;
+}
+
+async function saveRating(item, rating, group) {
+  group.setAttribute('aria-busy', 'true');
+  try {
+    const res = await fetch('/__rating', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: item.id, rating }),
+    });
+    if (!res.ok) throw new Error(await res.text());
+    item.rating = rating;
+    renderGrid();
+    renderClassics();
+  } catch (err) {
+    group.removeAttribute('aria-busy');
+    alert(`Couldn't save the rating: ${err.message}`);
+  }
+}
 
 const fmtHours = (min) => {
   const h = min / 60;
@@ -164,7 +208,7 @@ function renderGrid() {
     ]);
     const chips = el('div', { className: 'chips' }, g.platforms.map((p) =>
       el('span', { className: 'chip', textContent: PLATFORM_NAMES[p] ?? p, style: `color:var(--${p}, var(--dim))` })));
-    const stars = g.rating ? el('div', { className: 'stars', textContent: '★'.repeat(g.rating) + '☆'.repeat(5 - g.rating), ariaLabel: `${g.rating} out of 5` }) : null;
+    const stars = renderStars(g);
     const notes = g.notes ? el('p', { className: 'notes', textContent: g.notes }) : null;
     return el('li', { className: 'game' }, [cover, el('div', { className: 'title', textContent: g.title }), bar, meta, stars, chips, notes]);
   }));
@@ -200,7 +244,7 @@ function renderClassics() {
           c.console ? el('span', { className: 'hours', textContent: c.console }) : null,
           c.years ? el('span', { textContent: c.years }) : null,
         ]);
-        const stars = c.rating ? el('div', { className: 'stars', textContent: '★'.repeat(c.rating) + '☆'.repeat(5 - c.rating), ariaLabel: `${c.rating} out of 5` }) : null;
+        const stars = renderStars(c);
         const notes = c.notes ? el('p', { className: 'notes', textContent: c.notes }) : null;
         return el('li', { className: 'game' }, [cover, el('div', { className: 'title', textContent: c.title }), meta, stars, notes]);
       })),
@@ -224,6 +268,16 @@ fetch('games.json')
       renderGrid();
       renderClassics();
     });
+    // Only the local edit server answers /__edit; skip the check anywhere else.
+    if (['localhost', '127.0.0.1'].includes(location.hostname)) {
+      fetch('/__edit').then((res) => {
+        if (!res.ok) return;
+        editing = true;
+        document.getElementById('edit-banner').hidden = false;
+        renderGrid();
+        renderClassics();
+      }).catch(() => {});
+    }
   });
 </script>
 </body>
