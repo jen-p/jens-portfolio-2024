@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:43:19.371Z",
+  "builtAt": "2026-12-16T17:56:41.124Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -7,7 +7,7 @@
       "playtimeMinutes": 51300,
       "lastPlayed": null,
       "cover": "covers/art-animal-crossing-new-horizons.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -28,7 +28,7 @@
       "playtimeMinutes": 30116,
       "lastPlayed": "2024-08-25T01:38:27.000Z",
       "cover": "covers/steam-582010.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "steam"
@@ -49,7 +49,7 @@
       "playtimeMinutes": 24071,
       "lastPlayed": "2024-07-21T15:21:44.000Z",
       "cover": "covers/steam-1222690.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "ea",
@@ -78,7 +78,7 @@
       "playtimeMinutes": 22717,
       "lastPlayed": "2020-05-02T16:43:33.530Z",
       "cover": "covers/playstation-CUSA17416_00.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "playstation",
@@ -107,7 +107,7 @@
       "playtimeMinutes": 22200,
       "lastPlayed": null,
       "cover": "covers/art-fire-emblem-three-houses.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -128,7 +128,7 @@
       "playtimeMinutes": 17536,
       "lastPlayed": "2020-09-08T19:41:24.530Z",
       "cover": "covers/playstation-CUSA05877_00.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "playstation"
@@ -149,7 +149,7 @@
       "playtimeMinutes": 16500,
       "lastPlayed": null,
       "cover": "covers/art-the-legend-of-zelda-breath-of-the-wild.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -170,7 +170,7 @@
       "playtimeMinutes": 16371,
       "lastPlayed": "2023-12-03T19:53:09.000Z",
       "cover": "covers/steam-1091500.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "steam"
@@ -191,7 +191,7 @@
       "playtimeMinutes": 13188,
       "lastPlayed": "2023-07-02T17:38:36.000Z",
       "cover": "covers/gog-1207664643.webp",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "gog"
@@ -226,7 +226,7 @@
       "playtimeMinutes": 11400,
       "lastPlayed": null,
       "cover": "covers/art-the-legend-of-zelda-tears-of-the-kingdom.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -247,7 +247,7 @@
       "playtimeMinutes": 11355,
       "lastPlayed": "2026-08-22T13:30:40.000Z",
       "cover": "covers/steam-2161700.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "steam"
@@ -268,7 +268,7 @@
       "playtimeMinutes": 10800,
       "lastPlayed": null,
       "cover": "covers/art-monster-hunter-rise.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -289,7 +289,7 @@
       "playtimeMinutes": 10113,
       "lastPlayed": "2023-09-23T21:38:00.000Z",
       "cover": "covers/steam-1086940.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -310,7 +310,7 @@
       "playtimeMinutes": 8258,
       "lastPlayed": null,
       "cover": "covers/art-mass-effect-andromeda.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "ea"
@@ -331,7 +331,7 @@
       "playtimeMinutes": 7213,
       "lastPlayed": "2018-03-25T18:04:57.410Z",
       "cover": "covers/playstation-CUSA01633_00.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "playstation"
@@ -359,7 +359,7 @@
       "playtimeMinutes": 6846,
       "lastPlayed": "2026-06-09T12:00:11.000Z",
       "cover": "covers/steam-2140650.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -380,7 +380,7 @@
       "playtimeMinutes": 6655,
       "lastPlayed": "2024-06-02T12:38:10.000Z",
       "cover": "covers/steam-2420110.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "steam"
@@ -401,7 +401,7 @@
       "playtimeMinutes": 6375,
       "lastPlayed": "2026-06-09T11:40:56.000Z",
       "cover": "covers/steam-1328670.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "steam"
@@ -422,7 +422,7 @@
       "playtimeMinutes": 6207,
       "lastPlayed": "2020-05-30T17:05:18.330Z",
       "cover": "covers/playstation-CUSA07211_00.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "playstation"
@@ -443,7 +443,7 @@
       "playtimeMinutes": 6000,
       "lastPlayed": null,
       "cover": "covers/art-fire-emblem-engage.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -464,7 +464,7 @@
       "playtimeMinutes": 5830,
       "lastPlayed": "2024-11-25T20:51:40.050Z",
       "cover": "covers/playstation-CUSA11456_00.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "playstation"
@@ -492,7 +492,7 @@
       "playtimeMinutes": 5621,
       "lastPlayed": "2026-09-11T20:20:25.000Z",
       "cover": "covers/steam-2246340.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "steam"
@@ -513,7 +513,7 @@
       "playtimeMinutes": 4976,
       "lastPlayed": "2026-10-02T01:44:24.000Z",
       "cover": "covers/steam-3523840.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -534,7 +534,7 @@
       "playtimeMinutes": 4958,
       "lastPlayed": "2024-12-22T18:10:09.000Z",
       "cover": "covers/steam-1845910.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -555,7 +555,7 @@
       "playtimeMinutes": 4800,
       "lastPlayed": null,
       "cover": "covers/art-pokemon-legends-arceus.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -576,7 +576,7 @@
       "playtimeMinutes": 4581,
       "lastPlayed": "2017-03-05T22:13:44.000Z",
       "cover": "covers/steam-24980.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "steam",
@@ -605,7 +605,7 @@
       "playtimeMinutes": 4533,
       "lastPlayed": "2023-03-12T02:56:16.000Z",
       "cover": "covers/steam-990080.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -626,7 +626,7 @@
       "playtimeMinutes": 4160,
       "lastPlayed": "2016-01-25T04:24:59.000Z",
       "cover": "covers/steam-208580.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -647,7 +647,7 @@
       "playtimeMinutes": 4144,
       "lastPlayed": "2024-01-27T19:04:58.000Z",
       "cover": "covers/steam-1496790.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -668,7 +668,7 @@
       "playtimeMinutes": 3901,
       "lastPlayed": "2012-05-20T07:00:00.000Z",
       "cover": "covers/steam-17460.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "steam"
@@ -689,7 +689,7 @@
       "playtimeMinutes": 3536,
       "lastPlayed": "2024-07-08T23:57:21.000Z",
       "cover": "covers/steam-47810.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "steam"
@@ -710,7 +710,7 @@
       "playtimeMinutes": 3482,
       "lastPlayed": "2016-08-20T23:32:06.000Z",
       "cover": "covers/steam-20900.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam",
@@ -739,7 +739,7 @@
       "playtimeMinutes": 3073,
       "lastPlayed": "2025-10-25T20:26:00.000Z",
       "cover": "covers/steam-413150.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -760,7 +760,7 @@
       "playtimeMinutes": 3044,
       "lastPlayed": "2016-01-16T00:25:31.000Z",
       "cover": "covers/steam-32370.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -781,7 +781,7 @@
       "playtimeMinutes": 2973,
       "lastPlayed": "2024-07-04T20:06:06.000Z",
       "cover": "covers/steam-1245620.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -802,7 +802,7 @@
       "playtimeMinutes": 2838,
       "lastPlayed": "2021-03-13T00:23:51.250Z",
       "cover": "covers/playstation-CUSA19640_00.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "playstation"
@@ -823,7 +823,7 @@
       "playtimeMinutes": 2801,
       "lastPlayed": "2024-04-20T22:40:22.000Z",
       "cover": "covers/steam-208650.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -844,7 +844,7 @@
       "playtimeMinutes": 2400,
       "lastPlayed": null,
       "cover": "covers/art-persona-3-portable.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -865,7 +865,7 @@
       "playtimeMinutes": 2214,
       "lastPlayed": "2020-08-29T16:35:51.110Z",
       "cover": "covers/playstation-CUSA11461_00.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "playstation"
@@ -886,7 +886,7 @@
       "playtimeMinutes": 2100,
       "lastPlayed": null,
       "cover": "covers/art-birushana-rising-flower-of-genpei.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -907,7 +907,7 @@
       "playtimeMinutes": 2051,
       "lastPlayed": "2017-07-29T21:28:30.000Z",
       "cover": "covers/steam-6310.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -928,7 +928,7 @@
       "playtimeMinutes": 2022,
       "lastPlayed": "2014-06-15T20:43:52.000Z",
       "cover": "covers/steam-3720.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "steam"
@@ -949,7 +949,7 @@
       "playtimeMinutes": 2016,
       "lastPlayed": "2024-10-14T22:05:08.490Z",
       "cover": "covers/playstation-CUSA08344_00.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "playstation"
@@ -977,7 +977,7 @@
       "playtimeMinutes": 1952,
       "lastPlayed": "2024-01-26T23:02:59.000Z",
       "cover": "covers/steam-200260.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -998,7 +998,7 @@
       "playtimeMinutes": 1874,
       "lastPlayed": "2017-07-23T21:56:36.000Z",
       "cover": "covers/steam-441830.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1019,7 +1019,7 @@
       "playtimeMinutes": 1845,
       "lastPlayed": "2023-07-04T16:27:01.000Z",
       "cover": "covers/steam-1774580.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1040,7 +1040,7 @@
       "playtimeMinutes": 1641,
       "lastPlayed": "2019-04-06T04:15:31.000Z",
       "cover": "covers/steam-239120.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "steam"
@@ -1061,7 +1061,7 @@
       "playtimeMinutes": 1522,
       "lastPlayed": "2017-07-12T01:06:30.000Z",
       "cover": "covers/steam-15130.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1082,7 +1082,7 @@
       "playtimeMinutes": 1500,
       "lastPlayed": null,
       "cover": "covers/art-overcooked-2.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "nintendo",
@@ -1110,8 +1110,8 @@
       "title": "The Legend of Zelda: Link's Awakening",
       "playtimeMinutes": 1500,
       "lastPlayed": null,
-      "cover": "covers/art-the-legend-of-zelda-link-s-awakening.jpg",
-      "rating": null,
+      "cover": "covers/art-the-legend-of-zelda-link-s-awakening.png",
+      "rating": 4,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -1132,7 +1132,7 @@
       "playtimeMinutes": 1489,
       "lastPlayed": null,
       "cover": "covers/art-mass-effect-3-2012.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "ea"
@@ -1153,7 +1153,7 @@
       "playtimeMinutes": 1466,
       "lastPlayed": "2011-12-10T08:00:00.000Z",
       "cover": "covers/steam-550.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1174,7 +1174,7 @@
       "playtimeMinutes": 1417,
       "lastPlayed": "2021-09-04T03:19:45.000Z",
       "cover": "covers/steam-607080.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1195,7 +1195,7 @@
       "playtimeMinutes": 1376,
       "lastPlayed": "2021-02-07T20:26:26.000Z",
       "cover": "covers/steam-1172380.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1216,7 +1216,7 @@
       "playtimeMinutes": 1370,
       "lastPlayed": null,
       "cover": "covers/steam-440.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "steam"
@@ -1237,7 +1237,7 @@
       "playtimeMinutes": 1369,
       "lastPlayed": "2017-02-17T00:00:20.160Z",
       "cover": "covers/playstation-CUSA00994_00.jpg",
-      "rating": null,
+      "rating": 1,
       "notes": null,
       "platforms": [
         "playstation"
@@ -1258,7 +1258,7 @@
       "playtimeMinutes": 1309,
       "lastPlayed": "2016-08-25T00:32:01.000Z",
       "cover": "covers/steam-20920.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1279,7 +1279,7 @@
       "playtimeMinutes": 1228,
       "lastPlayed": "2017-08-05T05:02:35.000Z",
       "cover": "covers/steam-6300.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1300,7 +1300,7 @@
       "playtimeMinutes": 1170,
       "lastPlayed": "2017-03-13T02:13:12.000Z",
       "cover": "covers/steam-35140.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam",
@@ -1329,7 +1329,7 @@
       "playtimeMinutes": 1131,
       "lastPlayed": "2017-06-19T02:57:36.000Z",
       "cover": "covers/steam-3830.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1350,7 +1350,7 @@
       "playtimeMinutes": 1061,
       "lastPlayed": "2017-03-13T01:19:32.000Z",
       "cover": "covers/steam-498240.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1371,7 +1371,7 @@
       "playtimeMinutes": 941,
       "lastPlayed": "2025-11-01T21:50:36.000Z",
       "cover": "covers/steam-1269640.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1392,7 +1392,7 @@
       "playtimeMinutes": 917,
       "lastPlayed": "2025-12-21T23:20:06.000Z",
       "cover": "covers/steam-1730700.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1413,7 +1413,7 @@
       "playtimeMinutes": 900,
       "lastPlayed": null,
       "cover": "covers/art-ghost-trick-phantom-detective.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -1434,7 +1434,7 @@
       "playtimeMinutes": 900,
       "lastPlayed": null,
       "cover": "covers/art-pokemon-scarlet.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -1455,7 +1455,7 @@
       "playtimeMinutes": 900,
       "lastPlayed": null,
       "cover": "covers/art-wytchwood.png",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -1476,7 +1476,7 @@
       "playtimeMinutes": 857,
       "lastPlayed": "2016-02-01T04:14:06.000Z",
       "cover": "covers/steam-32430.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1497,7 +1497,7 @@
       "playtimeMinutes": 828,
       "lastPlayed": "2014-06-07T14:07:24.000Z",
       "cover": "covers/steam-500.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1518,7 +1518,7 @@
       "playtimeMinutes": 784,
       "lastPlayed": "2024-07-27T15:40:45.000Z",
       "cover": "covers/steam-1238040.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1539,7 +1539,7 @@
       "playtimeMinutes": 775,
       "lastPlayed": "2022-07-23T17:47:37.000Z",
       "cover": "covers/steam-1332010.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1560,7 +1560,7 @@
       "playtimeMinutes": 719,
       "lastPlayed": "2025-02-16T00:56:33.000Z",
       "cover": "covers/steam-3065170.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1581,7 +1581,7 @@
       "playtimeMinutes": 689,
       "lastPlayed": "2017-03-02T00:52:38.000Z",
       "cover": "covers/steam-319630.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "steam"
@@ -1602,7 +1602,7 @@
       "playtimeMinutes": 647,
       "lastPlayed": "2020-01-03T22:33:07.380Z",
       "cover": "covers/playstation-CUSA11260_00.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "playstation"
@@ -1623,7 +1623,7 @@
       "playtimeMinutes": 633,
       "lastPlayed": "2026-06-20T00:50:39.000Z",
       "cover": "covers/steam-2111550.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -1644,7 +1644,7 @@
       "playtimeMinutes": 608,
       "lastPlayed": "2025-08-25T18:27:30.000Z",
       "cover": "covers/steam-1708010.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1665,7 +1665,7 @@
       "playtimeMinutes": 590,
       "lastPlayed": "2018-12-30T05:14:16.000Z",
       "cover": "covers/steam-448510.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "steam"
@@ -1686,7 +1686,7 @@
       "playtimeMinutes": 582,
       "lastPlayed": "2026-05-15T00:39:20.000Z",
       "cover": "covers/steam-2589500.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1707,7 +1707,7 @@
       "playtimeMinutes": 575,
       "lastPlayed": "2016-08-05T02:36:35.000Z",
       "cover": "covers/steam-388880.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1728,7 +1728,7 @@
       "playtimeMinutes": 571,
       "lastPlayed": "2018-01-13T23:08:37.000Z",
       "cover": "covers/steam-481510.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1749,7 +1749,7 @@
       "playtimeMinutes": 544,
       "lastPlayed": "2018-05-05T13:02:45.730Z",
       "cover": "covers/playstation-CUSA02533_00.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "playstation"
@@ -1770,7 +1770,7 @@
       "playtimeMinutes": 526,
       "lastPlayed": "2019-09-14T16:31:20.000Z",
       "cover": "covers/steam-399810.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "steam"
@@ -1791,7 +1791,7 @@
       "playtimeMinutes": 525,
       "lastPlayed": "2017-01-04T00:01:18.480Z",
       "cover": "covers/playstation-CUSA00552_00.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "playstation"
@@ -1812,7 +1812,7 @@
       "playtimeMinutes": 517,
       "lastPlayed": "2014-08-17T18:37:30.000Z",
       "cover": "covers/steam-233290.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1833,7 +1833,7 @@
       "playtimeMinutes": 514,
       "lastPlayed": "2025-05-11T01:42:40.000Z",
       "cover": "covers/steam-434170.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "steam"
@@ -1854,7 +1854,7 @@
       "playtimeMinutes": 508,
       "lastPlayed": "2017-03-12T16:55:23.000Z",
       "cover": "covers/steam-247080.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1875,7 +1875,7 @@
       "playtimeMinutes": 471,
       "lastPlayed": "2017-05-20T17:18:58.220Z",
       "cover": "covers/playstation-CUSA05962_00.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "playstation"
@@ -1896,7 +1896,7 @@
       "playtimeMinutes": 450,
       "lastPlayed": "2020-11-22T18:10:31.000Z",
       "cover": "covers/steam-435150.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1917,7 +1917,7 @@
       "playtimeMinutes": 434,
       "lastPlayed": "2014-06-07T20:34:49.000Z",
       "cover": "covers/steam-242700.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -1938,7 +1938,7 @@
       "playtimeMinutes": 420,
       "lastPlayed": null,
       "cover": "covers/art-little-kitty-big-city.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -1959,7 +1959,7 @@
       "playtimeMinutes": 420,
       "lastPlayed": null,
       "cover": "covers/art-unpacking.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "nintendo"
@@ -1980,7 +1980,7 @@
       "playtimeMinutes": 385,
       "lastPlayed": "2016-02-05T04:10:03.000Z",
       "cover": "covers/steam-32500.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -2001,7 +2001,7 @@
       "playtimeMinutes": 383,
       "lastPlayed": "2018-04-21T23:11:27.000Z",
       "cover": "covers/steam-698780.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -2022,7 +2022,7 @@
       "playtimeMinutes": 351,
       "lastPlayed": "2019-03-08T03:25:03.000Z",
       "cover": "covers/steam-312750.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -2064,7 +2064,7 @@
       "playtimeMinutes": 330,
       "lastPlayed": "2015-05-16T20:54:25.000Z",
       "cover": "covers/steam-232790.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -2106,7 +2106,7 @@
       "playtimeMinutes": 306,
       "lastPlayed": "2011-09-13T07:00:00.000Z",
       "cover": "covers/steam-12900.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null,
       "platforms": [
         "steam"
@@ -2576,7 +2576,7 @@
       "playtimeMinutes": 58,
       "lastPlayed": "2026-07-03T18:52:13.000Z",
       "cover": "covers/steam-996580.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -2744,7 +2744,7 @@
       "playtimeMinutes": 0,
       "lastPlayed": "2014-03-01T23:14:22.000Z",
       "cover": "covers/xbox-1313671132.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "xbox"
@@ -2765,7 +2765,7 @@
       "playtimeMinutes": 0,
       "lastPlayed": "2014-03-09T15:39:12.000Z",
       "cover": "covers/art-fez.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "xbox"
@@ -2807,7 +2807,7 @@
       "playtimeMinutes": 0,
       "lastPlayed": "2009-10-31T02:50:20.000Z",
       "cover": "covers/xbox-1297287144.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "xbox"
@@ -2828,7 +2828,7 @@
       "playtimeMinutes": 0,
       "lastPlayed": "2014-12-29T01:22:20.000Z",
       "cover": "covers/xbox-1161365458.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "xbox"
@@ -2893,7 +2893,7 @@
       "amount": "a lot",
       "years": null,
       "cover": "covers/art-classic-hakuoki.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null
     },
     {
@@ -2913,7 +2913,7 @@
       "amount": "a lot",
       "years": null,
       "cover": "covers/art-classic-persona-4.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null
     },
     {
@@ -2923,7 +2923,7 @@
       "amount": "a lot",
       "years": null,
       "cover": "covers/art-classic-persona-4-golden.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null
     },
     {
@@ -2963,7 +2963,7 @@
       "amount": "some",
       "years": "2013",
       "cover": "covers/art-classic-final-fantasy-xiii-2.jpg",
-      "rating": null,
+      "rating": 2,
       "notes": null
     },
     {
@@ -2973,7 +2973,7 @@
       "amount": "some",
       "years": null,
       "cover": "covers/art-classic-fire-emblem-awakening.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null
     },
     {
@@ -2983,7 +2983,7 @@
       "amount": "some",
       "years": null,
       "cover": "covers/art-classic-fire-emblem-fates.png",
-      "rating": null,
+      "rating": 3,
       "notes": null
     },
     {
@@ -2993,7 +2993,7 @@
       "amount": "some",
       "years": null,
       "cover": "covers/art-classic-ghost-trick-phantom-detective.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null
     },
     {
@@ -3023,7 +3023,7 @@
       "amount": "some",
       "years": null,
       "cover": "covers/art-classic-katamari-damacy.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null
     },
     {
@@ -3033,7 +3033,7 @@
       "amount": "some",
       "years": null,
       "cover": "covers/art-classic-lightning-returns-final-fantasy-xiii.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null
     },
     {
