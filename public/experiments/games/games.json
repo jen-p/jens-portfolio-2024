@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:24:10.791Z",
+  "builtAt": "2026-12-16T17:24:54.762Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -3060,9 +3060,39 @@
       "notes": null
     },
     {
+      "id": "classic-persona-3-fes",
+      "title": "Persona 3 FES",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
       "id": "classic-persona-3-portable",
       "title": "Persona 3 Portable",
       "console": "PSP",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-persona-4",
+      "title": "Persona 4",
+      "console": "PS2",
+      "amount": "some",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-persona-4-golden",
+      "title": "Persona 4 Golden",
+      "console": "PS Vita",
       "amount": "some",
       "years": null,
       "cover": null,
