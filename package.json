@@ -11,7 +11,8 @@
     "games:gog": "node scripts/games/sync-gog.mjs",
     "games:ea": "node scripts/games/sync-ea.mjs",
     "games:build": "node scripts/games/build.mjs",
-    "games:sync": "node scripts/games/sync-all.mjs"
+    "games:sync": "node scripts/games/sync-all.mjs",
+    "games:playstation": "node scripts/games/sync-playstation.mjs"
   },
   "dependencies": {
     "body-parser": "^1.20.3",
@@ -25,6 +26,7 @@
     "eslint": "^9",
     "gh-pages": "^6.3.0",
     "next": "^15.2.2",
+    "psn-api": "^2.18.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-helmet": "^6.1.0",

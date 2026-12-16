@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T16:45:31.286Z",
+  "builtAt": "2026-12-16T16:49:58.090Z",
   "games": [
     {
       "id": "monster-hunter-world",
@@ -48,6 +48,27 @@
           "title": "Dragon Age™ Inquisition",
           "playtimeMinutes": 2674,
           "lastPlayed": "2024-07-21T15:21:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "persona-5",
+      "title": "Persona 5",
+      "playtimeMinutes": 17536,
+      "lastPlayed": "2020-09-08T19:41:24.530Z",
+      "cover": "covers/playstation-CUSA05877_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA05877_00",
+          "title": "Persona 5",
+          "playtimeMinutes": 17536,
+          "lastPlayed": "2020-09-08T19:41:24.530Z"
         }
       ]
     },
@@ -104,6 +125,27 @@
           "title": "The Witcher 3: Wild Hunt",
           "playtimeMinutes": 0,
           "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "persona-5-royal",
+      "title": "Persona 5 Royal",
+      "playtimeMinutes": 11617,
+      "lastPlayed": "2020-05-02T16:43:33.530Z",
+      "cover": "covers/playstation-CUSA17416_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA17416_00",
+          "title": "Persona 5 Royal",
+          "playtimeMinutes": 11617,
+          "lastPlayed": "2020-05-02T16:43:33.530Z"
         }
       ]
     },
@@ -171,6 +213,34 @@
       ]
     },
     {
+      "id": "final-fantasy-xv",
+      "title": "FINAL FANTASY XV",
+      "playtimeMinutes": 7213,
+      "lastPlayed": "2018-03-25T18:04:57.410Z",
+      "cover": "covers/playstation-CUSA01633_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA01633_00",
+          "title": "FINAL FANTASY XV",
+          "playtimeMinutes": 7213,
+          "lastPlayed": "2018-03-25T18:04:57.410Z"
+        },
+        {
+          "platform": "playstation",
+          "platformId": "CUSA06300_00",
+          "title": "FINAL FANTASY XV",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2018-03-07T00:30:10.770Z"
+        }
+      ]
+    },
+    {
       "id": "harvest-moon-the-winds-of-anthos",
       "title": "Harvest Moon: The Winds of Anthos",
       "playtimeMinutes": 6846,
@@ -230,6 +300,55 @@
           "title": "Mass Effect™ Legendary Edition",
           "playtimeMinutes": 6375,
           "lastPlayed": "2026-06-09T11:40:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-vii-remake",
+      "title": "FINAL FANTASY VII REMAKE",
+      "playtimeMinutes": 6207,
+      "lastPlayed": "2020-05-30T17:05:18.330Z",
+      "cover": "covers/playstation-CUSA07211_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA07211_00",
+          "title": "FINAL FANTASY VII REMAKE",
+          "playtimeMinutes": 6207,
+          "lastPlayed": "2020-05-30T17:05:18.330Z"
+        }
+      ]
+    },
+    {
+      "id": "ghost-of-tsushima",
+      "title": "Ghost of Tsushima",
+      "playtimeMinutes": 5830,
+      "lastPlayed": "2024-11-25T20:51:40.050Z",
+      "cover": "covers/playstation-CUSA11456_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA11456_00",
+          "title": "Ghost of Tsushima",
+          "playtimeMinutes": 5829,
+          "lastPlayed": "2024-11-25T20:51:40.050Z"
+        },
+        {
+          "platform": "playstation",
+          "platformId": "CUSA18331_00",
+          "title": "Ghost of Tsushima",
+          "playtimeMinutes": 1,
+          "lastPlayed": "2024-10-14T22:02:52.220Z"
         }
       ]
     },
@@ -523,6 +642,27 @@
       ]
     },
     {
+      "id": "persona5-strikers",
+      "title": "Persona®5 Strikers",
+      "playtimeMinutes": 2838,
+      "lastPlayed": "2021-03-13T00:23:51.250Z",
+      "cover": "covers/playstation-CUSA19640_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA19640_00",
+          "title": "Persona®5 Strikers",
+          "playtimeMinutes": 2838,
+          "lastPlayed": "2021-03-13T00:23:51.250Z"
+        }
+      ]
+    },
+    {
       "id": "batman-arkham-knight",
       "title": "Batman™: Arkham Knight",
       "playtimeMinutes": 2801,
@@ -540,6 +680,27 @@
           "title": "Batman™: Arkham Knight",
           "playtimeMinutes": 2801,
           "lastPlayed": "2024-04-20T22:40:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "title": "Control",
+      "playtimeMinutes": 2214,
+      "lastPlayed": "2020-08-29T16:35:51.110Z",
+      "cover": "covers/playstation-CUSA11461_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA11461_00",
+          "title": "Control",
+          "playtimeMinutes": 2214,
+          "lastPlayed": "2020-08-29T16:35:51.110Z"
         }
       ]
     },
@@ -582,6 +743,34 @@
           "title": "Evil Genius",
           "playtimeMinutes": 2022,
           "lastPlayed": "2014-06-15T20:43:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "detroit-become-human",
+      "title": "Detroit: Become Human™",
+      "playtimeMinutes": 2016,
+      "lastPlayed": "2024-10-14T22:05:08.490Z",
+      "cover": "covers/playstation-CUSA08344_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA08344_00",
+          "title": "Detroit: Become Human™",
+          "playtimeMinutes": 1844,
+          "lastPlayed": "2024-10-14T22:05:08.490Z"
+        },
+        {
+          "platform": "playstation",
+          "platformId": "CUSA10347_00",
+          "title": "Detroit: Become Human™",
+          "playtimeMinutes": 172,
+          "lastPlayed": "2018-05-10T00:52:52.120Z"
         }
       ]
     },
@@ -792,6 +981,27 @@
           "title": "Team Fortress 2",
           "playtimeMinutes": 1370,
           "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-type-0-hd",
+      "title": "FINAL FANTASY TYPE-0 HD",
+      "playtimeMinutes": 1369,
+      "lastPlayed": "2017-02-17T00:00:20.160Z",
+      "cover": "covers/playstation-CUSA00994_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA00994_00",
+          "title": "FINAL FANTASY TYPE-0 HD",
+          "playtimeMinutes": 1369,
+          "lastPlayed": "2017-02-17T00:00:20.160Z"
         }
       ]
     },
@@ -1069,6 +1279,27 @@
       ]
     },
     {
+      "id": "death-stranding",
+      "title": "DEATH STRANDING™",
+      "playtimeMinutes": 647,
+      "lastPlayed": "2020-01-03T22:33:07.380Z",
+      "cover": "covers/playstation-CUSA11260_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA11260_00",
+          "title": "DEATH STRANDING™",
+          "playtimeMinutes": 647,
+          "lastPlayed": "2020-01-03T22:33:07.380Z"
+        }
+      ]
+    },
+    {
       "id": "schrodinger-s-cat-burglar",
       "title": "Schrodinger's Cat Burglar",
       "playtimeMinutes": 633,
@@ -1195,6 +1426,27 @@
       ]
     },
     {
+      "id": "heavy-rain",
+      "title": "HEAVY RAIN™",
+      "playtimeMinutes": 544,
+      "lastPlayed": "2018-05-05T13:02:45.730Z",
+      "cover": "covers/playstation-CUSA02533_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA02533_00",
+          "title": "HEAVY RAIN™",
+          "playtimeMinutes": 544,
+          "lastPlayed": "2018-05-05T13:02:45.730Z"
+        }
+      ]
+    },
+    {
       "id": "call-of-cthulhu",
       "title": "Call of Cthulhu",
       "playtimeMinutes": 526,
@@ -1212,6 +1464,27 @@
           "title": "Call of Cthulhu",
           "playtimeMinutes": 526,
           "lastPlayed": "2019-09-14T16:31:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "the-last-of-us-remastered",
+      "title": "The Last of Us™ Remastered",
+      "playtimeMinutes": 525,
+      "lastPlayed": "2017-01-04T00:01:18.480Z",
+      "cover": "covers/playstation-CUSA00552_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA00552_00",
+          "title": "The Last of Us™ Remastered",
+          "playtimeMinutes": 525,
+          "lastPlayed": "2017-01-04T00:01:18.480Z"
         }
       ]
     },
@@ -1275,6 +1548,27 @@
           "title": "Crypt of the NecroDancer",
           "playtimeMinutes": 508,
           "lastPlayed": "2017-03-12T16:55:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "everything",
+      "title": "Everything",
+      "playtimeMinutes": 471,
+      "lastPlayed": "2017-05-20T17:18:58.220Z",
+      "cover": "covers/playstation-CUSA05962_00.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "CUSA05962_00",
+          "title": "Everything",
+          "playtimeMinutes": 471,
+          "lastPlayed": "2017-05-20T17:18:58.220Z"
         }
       ]
     },
