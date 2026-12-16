@@ -11,7 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { COVERS_DIR, DATA_DIR, PAGE_DIR, loadEnv, requireEnv, readJson, downloadCover } from './lib.mjs';
+import { DATA_DIR, PAGE_DIR, loadEnv, requireEnv, readJson, downloadCover } from './lib.mjs';
 
 loadEnv();
 const key = requireEnv('STEAMGRIDDB_API_KEY', 'See the steps at the top of scripts/games/covers.mjs.');
@@ -21,8 +21,10 @@ const overrides = {
   ...readJson(path.join(DATA_DIR, 'overrides.private.json'), {}),
 };
 const { games = [], classics = [] } = readJson(path.join(PAGE_DIR, 'games.json'), {});
-const haveArt = (id) => fs.existsSync(COVERS_DIR) && fs.readdirSync(COVERS_DIR).some((f) => f.startsWith(`art-${id}.`));
-const missing = [...games, ...classics].filter((g) => !g.cover && !haveArt(g.id) && overrides[g.id]?.coverSearch !== false);
+// A cover counts only if its file is on disk: deleting a wrong art-<id> file
+// should trigger a new lookup even before the next build.
+const hasCover = (g) => g.cover && fs.existsSync(path.join(PAGE_DIR, g.cover));
+const missing = [...games, ...classics].filter((g) => !hasCover(g) && overrides[g.id]?.coverSearch !== false);
 if (!missing.length) {
   console.log('Every game has a cover.');
   process.exit(0);

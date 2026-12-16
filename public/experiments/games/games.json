@@ -1,12 +1,12 @@
 {
-  "builtAt": "2026-12-16T17:34:00.653Z",
+  "builtAt": "2026-12-16T17:37:11.531Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
       "title": "Animal Crossing: New Horizons",
       "playtimeMinutes": 51300,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-animal-crossing-new-horizons.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -106,7 +106,7 @@
       "title": "Fire Emblem: Three Houses",
       "playtimeMinutes": 22200,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-fire-emblem-three-houses.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -148,7 +148,7 @@
       "title": "The Legend of Zelda: Breath of the Wild",
       "playtimeMinutes": 16500,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-the-legend-of-zelda-breath-of-the-wild.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -225,7 +225,7 @@
       "title": "The Legend of Zelda: Tears of the Kingdom",
       "playtimeMinutes": 11400,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-the-legend-of-zelda-tears-of-the-kingdom.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -267,7 +267,7 @@
       "title": "Monster Hunter Rise",
       "playtimeMinutes": 10800,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-monster-hunter-rise.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -309,7 +309,7 @@
       "title": "Mass Effect: Andromeda",
       "playtimeMinutes": 8258,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-mass-effect-andromeda.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -442,7 +442,7 @@
       "title": "Fire Emblem Engage",
       "playtimeMinutes": 6000,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-fire-emblem-engage.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -554,7 +554,7 @@
       "title": "Pokémon Legends: Arceus",
       "playtimeMinutes": 4800,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-pokemon-legends-arceus.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -843,7 +843,7 @@
       "title": "Persona 3 Portable",
       "playtimeMinutes": 2400,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-persona-3-portable.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -885,7 +885,7 @@
       "title": "Birushana: Rising Flower of Genpei",
       "playtimeMinutes": 2100,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-birushana-rising-flower-of-genpei.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -1081,7 +1081,7 @@
       "title": "Overcooked! 2",
       "playtimeMinutes": 1500,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-overcooked-2.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -1110,7 +1110,7 @@
       "title": "The Legend of Zelda: Link's Awakening",
       "playtimeMinutes": 1500,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-the-legend-of-zelda-link-s-awakening.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -1131,7 +1131,7 @@
       "title": "Mass Effect™ 3 (2012)",
       "playtimeMinutes": 1489,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-mass-effect-3-2012.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -1412,7 +1412,7 @@
       "title": "Ghost Trick: Phantom Detective",
       "playtimeMinutes": 900,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-ghost-trick-phantom-detective.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -1433,7 +1433,7 @@
       "title": "Pokémon Scarlet",
       "playtimeMinutes": 900,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-pokemon-scarlet.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -1454,7 +1454,7 @@
       "title": "Wytchwood",
       "playtimeMinutes": 900,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-wytchwood.png",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -1937,7 +1937,7 @@
       "title": "Little Kitty, Big City",
       "playtimeMinutes": 420,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-little-kitty-big-city.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -1958,7 +1958,7 @@
       "title": "Unpacking",
       "playtimeMinutes": 420,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-unpacking.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -2084,7 +2084,7 @@
       "title": "Jade Empire™: Special Edition",
       "playtimeMinutes": 330,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-jade-empire-special-edition.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -2168,7 +2168,7 @@
       "title": "Super Mario Party",
       "playtimeMinutes": 300,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-super-mario-party.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -2512,7 +2512,7 @@
       "title": "Cozy Grove",
       "playtimeMinutes": 60,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-cozy-grove.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -2764,7 +2764,7 @@
       "title": "Fez",
       "playtimeMinutes": 0,
       "lastPlayed": "2014-03-09T15:39:12.000Z",
-      "cover": null,
+      "cover": "covers/art-fez.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -2827,7 +2827,7 @@
       "title": "Marvel: Ultimate Alliance",
       "playtimeMinutes": 0,
       "lastPlayed": "2009-11-27T22:43:30.000Z",
-      "cover": null,
+      "cover": "covers/art-marvel-ult-alliance.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -2890,7 +2890,7 @@
       "title": "Star Wars: The Old Republic",
       "playtimeMinutes": 0,
       "lastPlayed": null,
-      "cover": null,
+      "cover": "covers/art-star-wars-the-old-republic.jpg",
       "rating": null,
       "notes": null,
       "platforms": [
@@ -2914,7 +2914,7 @@
       "console": "PS1",
       "amount": "a lot",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-final-fantasy-vii.jpg",
       "rating": null,
       "notes": null
     },
@@ -2924,7 +2924,7 @@
       "console": "PS1",
       "amount": "a lot",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-final-fantasy-viii.jpg",
       "rating": null,
       "notes": null
     },
@@ -2934,7 +2934,7 @@
       "console": "PSP / PS Vita / PS3",
       "amount": "a lot",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-hakuoki.jpg",
       "rating": null,
       "notes": null
     },
@@ -2944,7 +2944,7 @@
       "console": "PS2",
       "amount": "a lot",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-persona-3-fes.jpg",
       "rating": null,
       "notes": null
     },
@@ -2954,7 +2954,7 @@
       "console": "PS2",
       "amount": "a lot",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-persona-4.jpg",
       "rating": null,
       "notes": null
     },
@@ -2964,7 +2964,7 @@
       "console": "PS Vita",
       "amount": "a lot",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-persona-4-golden.jpg",
       "rating": null,
       "notes": null
     },
@@ -2974,7 +2974,7 @@
       "console": "PS1",
       "amount": "a lot",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-the-legend-of-dragoon.jpg",
       "rating": null,
       "notes": null
     },
@@ -2984,7 +2984,7 @@
       "console": "PS2",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-amplitude.jpg",
       "rating": null,
       "notes": null
     },
@@ -2994,7 +2994,7 @@
       "console": "3DS",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-fire-emblem-awakening.jpg",
       "rating": null,
       "notes": null
     },
@@ -3004,7 +3004,7 @@
       "console": "3DS",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-fire-emblem-fates.png",
       "rating": null,
       "notes": null
     },
@@ -3014,7 +3014,7 @@
       "console": "DS",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-ghost-trick-phantom-detective.jpg",
       "rating": null,
       "notes": null
     },
@@ -3024,7 +3024,7 @@
       "console": "Game Boy Advance",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-harvest-moon-friends-of-mineral-town.jpg",
       "rating": null,
       "notes": null
     },
@@ -3034,7 +3034,7 @@
       "console": "Game Boy Advance",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-harvest-moon-more-friends-of-mineral-town.jpg",
       "rating": null,
       "notes": null
     },
@@ -3044,7 +3044,7 @@
       "console": "PS2",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-katamari-damacy.jpg",
       "rating": null,
       "notes": null
     },
@@ -3054,7 +3054,7 @@
       "console": null,
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-lightning-returns-final-fantasy-xiii.jpg",
       "rating": null,
       "notes": null
     },
@@ -3064,7 +3064,7 @@
       "console": "PSP",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-littlebigplanet.jpg",
       "rating": null,
       "notes": null
     },
@@ -3074,7 +3074,7 @@
       "console": "PS1",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-metal-gear-solid.jpg",
       "rating": null,
       "notes": null
     },
@@ -3084,7 +3084,7 @@
       "console": "PS2",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-metal-gear-solid-2-sons-of-liberty.jpg",
       "rating": null,
       "notes": null
     },
@@ -3094,17 +3094,17 @@
       "console": "3DS",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-monster-hunter-3ds.jpg",
       "rating": null,
       "notes": null
     },
     {
       "id": "classic-myst-iii-exile",
       "title": "Myst III: Exile",
-      "console": "PC",
+      "console": "PS2",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-myst-iii-exile.jpg",
       "rating": null,
       "notes": null
     },
@@ -3114,7 +3114,7 @@
       "console": "PSP",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-persona-3-portable.jpg",
       "rating": null,
       "notes": null
     },
@@ -3124,7 +3124,7 @@
       "console": "DS / 3DS",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-phoenix-wright-ace-attorney-series.jpg",
       "rating": null,
       "notes": "All of them"
     },
@@ -3134,7 +3134,7 @@
       "console": "SNES",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-the-legend-of-zelda-a-link-to-the-past.jpg",
       "rating": null,
       "notes": null
     },
@@ -3144,7 +3144,7 @@
       "console": "Game Boy",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-the-legend-of-zelda-link-s-awakening.jpg",
       "rating": null,
       "notes": null
     },
@@ -3154,7 +3154,7 @@
       "console": "PS2",
       "amount": "some",
       "years": null,
-      "cover": null,
+      "cover": "covers/art-classic-we-love-katamari.jpg",
       "rating": null,
       "notes": null
     }
