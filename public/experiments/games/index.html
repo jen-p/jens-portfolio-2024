@@ -60,7 +60,8 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .stars.rate button:hover{background:var(--hair)}
 .stars.rate[aria-busy="true"]{opacity:.5}
 /* series: ranked bars, one hue (#c98a1f passes the palette checks on this surface) */
-.series{margin-top:56px;display:grid;gap:14px;position:relative}
+.section-title{font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1;letter-spacing:-.015em;margin:0;text-wrap:balance}
+.series{margin-top:72px;display:grid;gap:14px;position:relative}
 .series-list{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .series-row{width:100%;display:grid;grid-template-columns:minmax(120px,230px) 1fr;gap:16px;align-items:center;text-align:left;border:0;border-radius:6px;padding:5px 8px;background:none;min-height:32px}
 .series-row:hover,.series-row:focus-visible{background:var(--hair)}
@@ -79,6 +80,17 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .tip .row{display:flex;justify-content:space-between;gap:16px}
 .tip .row span:last-child{font-variant-numeric:tabular-nums;color:var(--dim)}
 .series-chip{border-color:#c98a1f}
+/* year in review: this year's games, most recently played first, wrapping to fit the window */
+.year{margin-top:56px;display:grid;gap:14px}
+.year-lede{font-size:clamp(20px,2.6vw,26px);font-weight:400;line-height:1.25;margin:0;max-width:40ch;text-wrap:balance}
+.year-lede span{color:var(--accent)}
+.year-lede b{font-weight:800}
+.year-list{list-style:none;margin:0;padding:4px 0 10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:20px 16px}
+.year-list li{display:grid;gap:6px;align-content:start}
+.year-month{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.year-list .cover{border-radius:6px}
+.year-list .title{font-size:14px}
+.year-list .meta{font-size:11.5px}
 .edit-banner{position:sticky;top:60px;z-index:2;margin:0 0 24px;padding:10px 14px;border-radius:8px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:13px}
 .notes{font-size:14px;color:var(--dim);margin:0}
 .empty{color:var(--dim);font-family:var(--mono)}
@@ -102,8 +114,14 @@ footer a{color:var(--dim)}
   <h1>Every game, by <span>hours played</span></h1>
   <div class="stats" id="stats"></div>
 
+  <section class="year" id="year" aria-labelledby="year-heading" hidden>
+    <h2 class="section-title" id="year-heading"></h2>
+    <p class="year-lede" id="year-lede"></p>
+    <ol class="year-list" id="year-list"></ol>
+  </section>
+
   <section class="series" id="series" aria-labelledby="series-heading" hidden>
-    <h2 class="eyebrow" id="series-heading">Hours by series</h2>
+    <h2 class="section-title" id="series-heading">All-time hours by series</h2>
     <ol class="series-list" id="series-list"></ol>
     <button type="button" class="series-more" id="series-more" hidden></button>
     <p class="series-note">Classics count as games in a series but add no hours. Select a series to show only its games.</p>
@@ -217,6 +235,37 @@ function renderStats() {
   ];
   document.getElementById('stats').replaceChildren(...stats.map(([num, label]) =>
     el('div', { className: 'stat' }, [el('div', { className: 'num', textContent: num }), el('div', { className: 'label', textContent: label })])));
+}
+
+// The sync year's games, most recent first.
+function renderYear(builtAt) {
+  const year = new Date(builtAt).getFullYear();
+  const played = games
+    .filter((g) => g.lastPlayed && new Date(g.lastPlayed).getFullYear() === year)
+    .sort(sorters.recent);
+  if (!played.length) return;
+  const top = [...played].sort(sorters.hours)[0];
+  const max = Math.max(1, top.playtimeMinutes);
+  document.getElementById('year-heading').textContent = `${year} in review`;
+  document.getElementById('year-lede').replaceChildren(
+    el('b', { textContent: played.length }),
+    ` game${played.length === 1 ? '' : 's'} played this year. The big one: `,
+    el('span', { textContent: top.title }),
+    ', at ',
+    el('b', { textContent: fmtHours(top.playtimeMinutes) }),
+    ' all time.',
+  );
+  document.getElementById('year-list').replaceChildren(...played.map((g) => el('li', {}, [
+    el('div', { className: 'year-month', textContent: new Date(g.lastPlayed).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) }),
+    el('div', { className: 'cover' }, [
+      g.cover ? el('img', { src: g.cover, alt: '', loading: 'lazy' }) : el('div', { className: 'fallback', textContent: g.title }),
+    ]),
+    el('div', { className: 'title', textContent: g.title }),
+    // Scaled to this year's biggest game, so the year's own differences show.
+    el('div', { className: 'bar' }, [el('div', { style: `width:max(3px, ${(g.playtimeMinutes / max) * 100}%)` })]),
+    el('div', { className: 'meta' }, [el('span', { className: 'hours', textContent: fmtHours(g.playtimeMinutes) })]),
+  ])));
+  document.getElementById('year').hidden = false;
 }
 
 function renderPlatforms() {
@@ -371,6 +420,7 @@ fetch('games.json')
     games = data.games;
     document.getElementById('synced').textContent = `Synced ${new Date(data.builtAt).toLocaleDateString('en-US', { dateStyle: 'medium' })}`;
     renderStats();
+    renderYear(data.builtAt);
     renderPlatforms();
     renderGrid();
     classics = data.classics ?? [];
