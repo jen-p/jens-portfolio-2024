@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:23:28.219Z",
+  "builtAt": "2026-12-16T17:23:47.370Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -2954,6 +2954,16 @@
       "title": "The Legend of Dragoon",
       "console": "PS1",
       "amount": "a lot",
+      "years": null,
+      "cover": null,
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-amplitude",
+      "title": "Amplitude",
+      "console": "PS2",
+      "amount": "some",
       "years": null,
       "cover": null,
       "rating": null,
