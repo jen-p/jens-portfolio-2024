@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:25:02.754Z",
+  "builtAt": "2026-12-16T17:25:27.104Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -2903,27 +2903,6 @@
           "title": "P4A",
           "playtimeMinutes": 0,
           "lastPlayed": "2014-12-29T01:22:20.000Z"
-        }
-      ]
-    },
-    {
-      "id": "red-dead-redemption",
-      "title": "Red Dead Redemption",
-      "playtimeMinutes": 0,
-      "lastPlayed": "2010-06-19T22:56:02.000Z",
-      "cover": "covers/xbox-1414793259.jpg",
-      "rating": null,
-      "notes": null,
-      "platforms": [
-        "xbox"
-      ],
-      "copies": [
-        {
-          "platform": "xbox",
-          "platformId": "1414793259",
-          "title": "Red Dead Redemption",
-          "playtimeMinutes": 0,
-          "lastPlayed": "2010-06-19T22:56:02.000Z"
         }
       ]
     }
