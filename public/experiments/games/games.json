@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:40:16.051Z",
+  "builtAt": "2026-12-16T17:40:43.692Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -2781,48 +2781,6 @@
       ]
     },
     {
-      "id": "final-fantasy-xiii",
-      "title": "FINAL FANTASY XIII",
-      "playtimeMinutes": 0,
-      "lastPlayed": "2013-06-17T01:39:46.000Z",
-      "cover": "covers/xbox-1397819364.jpg",
-      "rating": null,
-      "notes": null,
-      "platforms": [
-        "xbox"
-      ],
-      "copies": [
-        {
-          "platform": "xbox",
-          "platformId": "1397819364",
-          "title": "FINAL FANTASY XIII",
-          "playtimeMinutes": 0,
-          "lastPlayed": "2013-06-17T01:39:46.000Z"
-        }
-      ]
-    },
-    {
-      "id": "final-fantasy-xiii-2",
-      "title": "FINAL FANTASY XIII-2",
-      "playtimeMinutes": 0,
-      "lastPlayed": "2013-07-26T01:18:48.000Z",
-      "cover": "covers/xbox-1397819398.jpg",
-      "rating": null,
-      "notes": null,
-      "platforms": [
-        "xbox"
-      ],
-      "copies": [
-        {
-          "platform": "xbox",
-          "platformId": "1397819398",
-          "title": "FINAL FANTASY XIII-2",
-          "playtimeMinutes": 0,
-          "lastPlayed": "2013-07-26T01:18:48.000Z"
-        }
-      ]
-    },
-    {
       "id": "marvel-ult-alliance",
       "title": "Marvel: Ultimate Alliance",
       "playtimeMinutes": 0,
@@ -2985,6 +2943,26 @@
       "amount": "some",
       "years": null,
       "cover": "covers/art-classic-amplitude.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-final-fantasy-xiii",
+      "title": "Final Fantasy XIII",
+      "console": "Xbox 360",
+      "amount": "some",
+      "years": "2013",
+      "cover": "covers/art-classic-final-fantasy-xiii.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-final-fantasy-xiii-2",
+      "title": "Final Fantasy XIII-2",
+      "console": "Xbox 360",
+      "amount": "some",
+      "years": "2013",
+      "cover": "covers/art-classic-final-fantasy-xiii-2.jpg",
       "rating": null,
       "notes": null
     },
