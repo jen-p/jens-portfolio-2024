@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:13:21.632Z",
+  "builtAt": "2026-12-16T17:15:11.606Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -2927,5 +2927,6 @@
         }
       ]
     }
-  ]
+  ],
+  "classics": []
 }

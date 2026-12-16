@@ -47,6 +47,12 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .stars{color:var(--accent);letter-spacing:.1em;font-size:14px}
 .notes{font-size:14px;color:var(--dim);margin:0}
 .empty{color:var(--dim);font-family:var(--mono)}
+/* classics: games from before playtime was tracked, grouped by how much */
+.classics{margin-top:88px;padding-top:40px;border-top:1px solid var(--hair);display:grid;gap:12px}
+.classics h2{font-size:clamp(32px,5.6vw,60px);font-weight:800;line-height:.95;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.classics .lede{color:var(--dim);font-size:18px;margin:0 0 8px;max-width:60ch}
+.amount{margin-top:28px;display:grid;gap:16px}
+.amount h3{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0}
 footer{margin-top:56px;font-family:var(--mono);font-size:12px;color:var(--dim)}
 footer a{color:var(--dim)}
 </style>
@@ -70,6 +76,13 @@ footer a{color:var(--dim)}
 
   <ul class="grid" id="grid"></ul>
   <p class="empty" id="empty" hidden>No games match.</p>
+
+  <section class="classics" id="classics" hidden>
+    <div class="eyebrow">Before the clock was running</div>
+    <h2>The games that came before</h2>
+    <p class="lede">From cartridges and discs, before anything counted the hours. Sorted by how much I played them.</p>
+    <div id="amounts"></div>
+  </section>
 
   <footer>
     <span id="synced"></span> · <a href="/experiments/">More experiments</a>
@@ -159,6 +172,30 @@ function bindToggle(groupId, key) {
   });
 }
 
+function renderClassics(classics) {
+  if (!classics?.length) return;
+  const groups = [['a lot', 'A lot'], ['some', 'Some'], ['a little', 'A little']];
+  document.getElementById('amounts').replaceChildren(...groups
+    .map(([amount, label]) => [label, classics.filter((c) => c.amount === amount)])
+    .filter(([, list]) => list.length)
+    .map(([label, list]) => el('div', { className: 'amount' }, [
+      el('h3', { textContent: label }),
+      el('ul', { className: 'grid' }, list.map((c) => {
+        const cover = el('div', { className: 'cover' }, [
+          c.cover ? el('img', { src: c.cover, alt: '', loading: 'lazy' }) : el('div', { className: 'fallback', textContent: c.title }),
+        ]);
+        const meta = el('div', { className: 'meta' }, [
+          c.console ? el('span', { className: 'hours', textContent: c.console }) : null,
+          c.years ? el('span', { textContent: c.years }) : null,
+        ]);
+        const stars = c.rating ? el('div', { className: 'stars', textContent: '★'.repeat(c.rating) + '☆'.repeat(5 - c.rating), ariaLabel: `${c.rating} out of 5` }) : null;
+        const notes = c.notes ? el('p', { className: 'notes', textContent: c.notes }) : null;
+        return el('li', { className: 'game' }, [cover, el('div', { className: 'title', textContent: c.title }), meta, stars, notes]);
+      })),
+    ])));
+  document.getElementById('classics').hidden = false;
+}
+
 fetch('games.json')
   .then((res) => res.json())
   .then((data) => {
@@ -167,6 +204,7 @@ fetch('games.json')
     renderStats();
     renderPlatforms();
     renderGrid();
+    renderClassics(data.classics);
     bindToggle('sort', 'sort');
     bindToggle('platforms', 'platform');
   });

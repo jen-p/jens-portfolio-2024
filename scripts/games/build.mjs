@@ -22,7 +22,7 @@ const EDITION = /\s*[-–:]?\s*\(?(complete|enhanced|definitive|game of the year
 const slug = (title) =>
   title
     .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '') // é -> e, so Pokémon and Pokemon match.
+    .replace(/[\u0300-\u036f]/g, '') // é -> e, so Pokémon and Pokemon match.
     .toLowerCase()
     .replace(/[™®©]/g, '')
     .replace(EDITION, '')
@@ -37,6 +37,12 @@ const STORE_KEY = { steam: 'steam', gog: 'gog', ea: 'origin', xbox: 'xboxone', p
 // with columns title,hours,last_played,console. Only title is required; last_played
 // can be 2024, 2024-03 or 2024-03-15. These are committed, unlike the synced files.
 const MANUAL_DIR = path.join(DATA_DIR, 'manual');
+
+// manual/classic.csv holds games from before playtime was tracked (SNES, PS1, DS...):
+// title,console,amount,years,notes, where amount is "a lot", "some" or "a little".
+// They get their own section on the page and don't count toward hours.
+const CLASSIC_FILE = 'classic.csv';
+const AMOUNTS = ['a lot', 'some', 'a little'];
 function parseCsvLine(line) {
   const cells = [];
   let cell = '';
@@ -50,12 +56,14 @@ function parseCsvLine(line) {
   }
   return [...cells, cell.trim()];
 }
-function readManual(file) {
-  const platform = path.basename(file, '.csv');
+function readCsv(file) {
   const [header, ...lines] = fs.readFileSync(file, 'utf8').split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#'));
   const columns = parseCsvLine(header);
-  return lines.map((line) => {
-    const row = Object.fromEntries(parseCsvLine(line).map((v, i) => [columns[i], v]));
+  return lines.map((line) => Object.fromEntries(parseCsvLine(line).map((v, i) => [columns[i], v])));
+}
+function readManual(file) {
+  const platform = path.basename(file, '.csv');
+  return readCsv(file).map((row) => {
     const date = row.last_played ? new Date(row.last_played) : null;
     return {
       platform,
@@ -75,7 +83,7 @@ const copies = [
     .filter((f) => f.endsWith('.json') && !f.startsWith('overrides'))
     .flatMap((f) => readJson(path.join(DATA_DIR, f)).games),
   ...(fs.existsSync(MANUAL_DIR) ? fs.readdirSync(MANUAL_DIR) : [])
-    .filter((f) => f.endsWith('.csv'))
+    .filter((f) => f.endsWith('.csv') && f !== CLASSIC_FILE)
     .flatMap((f) => readManual(path.join(MANUAL_DIR, f))),
 ];
 
@@ -130,23 +138,48 @@ for (const [id, group] of entries) {
   games.push(merged);
 }
 
+games.sort((a, b) => b.playtimeMinutes - a.playtimeMinutes || a.title.localeCompare(b.title));
+
+const classicFile = path.join(MANUAL_DIR, CLASSIC_FILE);
+const classics = [];
+for (const row of fs.existsSync(classicFile) ? readCsv(classicFile) : []) {
+  const id = `classic-${slug(row.title)}`;
+  const amount = (row.amount || 'some').toLowerCase();
+  if (!AMOUNTS.includes(amount)) console.warn(`classic.csv: "${row.title}" has amount "${row.amount}"; use ${AMOUNTS.join(', ')}`);
+  const classic = {
+    id,
+    title: row.title,
+    console: row.console || null,
+    amount: AMOUNTS.includes(amount) ? amount : 'some',
+    years: row.years || null,
+    cover: null,
+    rating: null,
+    notes: row.notes || null,
+    ...overrides[id],
+  };
+  if (overrides[id]) entries.set(id, []); // So the unknown-id warning below skips it.
+  if (classic.hidden) continue;
+  delete classic.hidden;
+  classics.push(classic);
+}
+classics.sort((a, b) => AMOUNTS.indexOf(a.amount) - AMOUNTS.indexOf(b.amount) || a.title.localeCompare(b.title));
 for (const id of Object.keys(overrides)) {
   if (!entries.has(id) && !foldedIds.has(id)) console.warn(`overrides.json: no game with id "${id}"`);
 }
 
-games.sort((a, b) => b.playtimeMinutes - a.playtimeMinutes || a.title.localeCompare(b.title));
 const out = path.join(PAGE_DIR, 'games.json');
-writeJson(out, { builtAt: new Date().toISOString(), games });
+writeJson(out, { builtAt: new Date().toISOString(), games, classics });
 
 // Covers ship with the site, so drop any not on the page (hidden or no longer played).
 // A later sync downloads them again if they're needed.
-const used = new Set(games.map((g) => g.cover).filter(Boolean));
+const used = new Set([...games, ...classics].map((g) => g.cover).filter(Boolean));
 for (const file of fs.existsSync(COVERS_DIR) ? fs.readdirSync(COVERS_DIR) : []) {
   if (!used.has(`covers/${file}`)) fs.rmSync(path.join(COVERS_DIR, file));
 }
 
 const hours = Math.round(games.reduce((s, g) => s + g.playtimeMinutes, 0) / 60);
 console.log(`Wrote ${games.length} played games (${hours} hours) to ${path.relative(ROOT, out)}; left out ${unplayed} owned but unplayed.`);
+if (classics.length) console.log(`Plus ${classics.length} classic games from before playtime was tracked.`);
 for (const g of games.slice(0, 15)) {
   console.log(`  ${String(Math.round(g.playtimeMinutes / 60)).padStart(5)}h  ${g.id}  [${g.platforms.join(', ')}]`);
 }
