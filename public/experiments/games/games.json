@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T17:24:01.559Z",
+  "builtAt": "2026-12-16T17:24:10.791Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -2950,9 +2950,9 @@
       "notes": null
     },
     {
-      "id": "classic-hakuoki-ps-vita",
-      "title": "Hakuoki (PS Vita)",
-      "console": "PS Vita",
+      "id": "classic-hakuoki",
+      "title": "Hakuoki",
+      "console": "PSP / PS Vita / PS3",
       "amount": "a lot",
       "years": null,
       "cover": null,
@@ -3003,26 +3003,6 @@
       "id": "classic-ghost-trick-phantom-detective",
       "title": "Ghost Trick: Phantom Detective",
       "console": "DS",
-      "amount": "some",
-      "years": null,
-      "cover": null,
-      "rating": null,
-      "notes": null
-    },
-    {
-      "id": "classic-hakuoki-ps3",
-      "title": "Hakuoki (PS3)",
-      "console": "PS3",
-      "amount": "some",
-      "years": null,
-      "cover": null,
-      "rating": null,
-      "notes": null
-    },
-    {
-      "id": "classic-hakuoki-psp",
-      "title": "Hakuoki (PSP)",
-      "console": "PSP",
       "amount": "some",
       "years": null,
       "cover": null,
