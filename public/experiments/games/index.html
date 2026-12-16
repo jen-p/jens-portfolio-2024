@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jen's Games, by Hours Played</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Data comes from games.json, built by scripts/games/build.mjs. */
+:root{
+  --bg:#12131f; --panel:#1c1e2e; --text:#f3f1fa; --dim:rgba(243,241,250,.66); --hair:rgba(243,241,250,.14);
+  --accent:#f4b23e;
+  --steam:#66c0f4; --gog:#b58cf0; --ea:#ff6a4d; --xbox:#5dc21e; --playstation:#3d7cf5; --nintendo:#ff5a5f;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--display);line-height:1.4}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(32px,6vw,72px) 16px 80px}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+h1{font-size:clamp(44px,9vw,104px);font-weight:800;line-height:.92;letter-spacing:-.02em;margin:10px 0 0;text-wrap:balance}
+h1 span{color:var(--accent)}
+.stats{display:flex;flex-wrap:wrap;gap:16px 40px;margin:32px 0 0;padding-top:24px;border-top:1px solid var(--hair)}
+.stat .num{font-size:clamp(32px,5vw,52px);font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.stat .label{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:6px}
+.controls{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin:40px 0 24px;font-family:var(--mono);font-size:13px}
+.group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.group > span{color:var(--dim);margin-right:4px}
+button{font:inherit;color:var(--text);background:transparent;border:1px solid var(--hair);border-radius:999px;padding:6px 12px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:28px 18px}
+.game{display:grid;gap:8px;align-content:start}
+.cover{position:relative;aspect-ratio:2/3;border-radius:8px;overflow:hidden;background:var(--panel)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .fallback{position:absolute;inset:0;display:grid;place-items:center;padding:14px;text-align:center;font-weight:700;font-size:18px;line-height:1.15;background:linear-gradient(160deg,var(--panel),#2a2d45)}
+.rank{position:absolute;top:8px;left:8px;font-family:var(--mono);font-size:12px;background:rgba(18,19,31,.82);padding:3px 7px;border-radius:999px}
+.title{font-weight:700;font-size:16px;line-height:1.2}
+.meta{font-family:var(--mono);font-size:12px;color:var(--dim);display:flex;flex-wrap:wrap;gap:4px 10px}
+.hours{color:var(--text);font-variant-numeric:tabular-nums}
+.bar{height:4px;border-radius:2px;background:var(--hair);overflow:hidden}
+.bar > div{height:100%;background:var(--accent)}
+.chips{display:flex;gap:4px;flex-wrap:wrap}
+.chip{font-family:var(--mono);font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid currentColor}
+.stars{color:var(--accent);letter-spacing:.1em;font-size:14px}
+.notes{font-size:14px;color:var(--dim);margin:0}
+.empty{color:var(--dim);font-family:var(--mono)}
+footer{margin-top:56px;font-family:var(--mono);font-size:12px;color:var(--dim)}
+footer a{color:var(--dim)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">Jen's game library</div>
+  <h1>Every game, by <span>hours played</span></h1>
+  <div class="stats" id="stats"></div>
+
+  <div class="controls">
+    <div class="group" id="sort" role="group" aria-label="Sort by">
+      <span>Sort</span>
+      <button data-sort="hours" aria-pressed="true">Hours</button>
+      <button data-sort="recent" aria-pressed="false">Last played</button>
+      <button data-sort="rating" aria-pressed="false">Rating</button>
+      <button data-sort="title" aria-pressed="false">A–Z</button>
+    </div>
+    <div class="group" id="platforms" role="group" aria-label="Platform"><span>Platform</span></div>
+  </div>
+
+  <ul class="grid" id="grid"></ul>
+  <p class="empty" id="empty" hidden>No games match.</p>
+
+  <footer>
+    <span id="synced"></span> · <a href="/experiments/">More experiments</a>
+  </footer>
+</main>
+
+<script>
+const PLATFORM_NAMES = { steam: 'Steam', gog: 'GOG', ea: 'EA', xbox: 'Xbox', playstation: 'PlayStation', nintendo: 'Switch' };
+const state = { sort: 'hours', platform: 'all' };
+let games = [];
+
+const fmtHours = (min) => {
+  const h = min / 60;
+  return h >= 10 ? `${Math.round(h).toLocaleString()}h` : h >= 1 ? `${h.toFixed(1)}h` : `${min}m`;
+};
+const fmtDate = (iso) => iso ? new Date(iso).toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : null;
+const el = (tag, props = {}, children = []) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children.filter((c) => c !== null && c !== undefined));
+  return node;
+};
+
+const sorters = {
+  hours: (a, b) => b.playtimeMinutes - a.playtimeMinutes,
+  recent: (a, b) => (b.lastPlayed ?? '').localeCompare(a.lastPlayed ?? ''),
+  rating: (a, b) => (b.rating ?? -1) - (a.rating ?? -1) || b.playtimeMinutes - a.playtimeMinutes,
+  title: (a, b) => a.title.localeCompare(b.title),
+};
+
+function renderStats() {
+  const minutes = games.reduce((s, g) => s + g.playtimeMinutes, 0);
+  const stats = [
+    [games.length.toLocaleString(), 'games played'],
+    [Math.round(minutes / 60).toLocaleString(), 'hours'],
+    [Math.round(minutes / 60 / 24).toLocaleString(), 'days, end to end'],
+  ];
+  document.getElementById('stats').replaceChildren(...stats.map(([num, label]) =>
+    el('div', { className: 'stat' }, [el('div', { className: 'num', textContent: num }), el('div', { className: 'label', textContent: label })])));
+}
+
+function renderPlatforms() {
+  const group = document.getElementById('platforms');
+  const present = [...new Set(games.flatMap((g) => g.platforms))];
+  for (const p of ['all', ...present]) {
+    const button = el('button', { textContent: p === 'all' ? 'All' : PLATFORM_NAMES[p] ?? p });
+    button.dataset.platform = p;
+    button.setAttribute('aria-pressed', String(p === state.platform));
+    group.append(button);
+  }
+}
+
+function renderGrid() {
+  const max = Math.max(1, ...games.map((g) => g.playtimeMinutes));
+  const byHours = [...games].sort(sorters.hours);
+  const rank = new Map(byHours.map((g, i) => [g.id, i + 1]));
+  const shown = games
+    .filter((g) => state.platform === 'all' || g.platforms.includes(state.platform))
+    .sort(sorters[state.sort]);
+
+  document.getElementById('grid').replaceChildren(...shown.map((g) => {
+    const cover = el('div', { className: 'cover' }, [
+      g.cover ? el('img', { src: g.cover, alt: '', loading: 'lazy' }) : el('div', { className: 'fallback', textContent: g.title }),
+      el('span', { className: 'rank', textContent: `#${rank.get(g.id)}` }),
+    ]);
+    const bar = el('div', { className: 'bar' }, [el('div', { style: `width:${(g.playtimeMinutes / max) * 100}%` })]);
+    const meta = el('div', { className: 'meta' }, [
+      el('span', { className: 'hours', textContent: fmtHours(g.playtimeMinutes) }),
+      g.lastPlayed ? el('span', { textContent: `last ${fmtDate(g.lastPlayed)}` }) : null,
+    ]);
+    const chips = el('div', { className: 'chips' }, g.platforms.map((p) =>
+      el('span', { className: 'chip', textContent: PLATFORM_NAMES[p] ?? p, style: `color:var(--${p}, var(--dim))` })));
+    const stars = g.rating ? el('div', { className: 'stars', textContent: '★'.repeat(g.rating) + '☆'.repeat(5 - g.rating), ariaLabel: `${g.rating} out of 5` }) : null;
+    const notes = g.notes ? el('p', { className: 'notes', textContent: g.notes }) : null;
+    return el('li', { className: 'game' }, [cover, el('div', { className: 'title', textContent: g.title }), bar, meta, stars, chips, notes]);
+  }));
+  document.getElementById('empty').hidden = shown.length > 0;
+}
+
+function bindToggle(groupId, key) {
+  document.getElementById(groupId).addEventListener('click', (e) => {
+    const button = e.target.closest('button');
+    if (!button) return;
+    state[key] = button.dataset[key];
+    for (const b of e.currentTarget.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b === button));
+    renderGrid();
+  });
+}
+
+fetch('games.json')
+  .then((res) => res.json())
+  .then((data) => {
+    games = data.games;
+    document.getElementById('synced').textContent = `Synced ${new Date(data.builtAt).toLocaleDateString('en-US', { dateStyle: 'medium' })}`;
+    renderStats();
+    renderPlatforms();
+    renderGrid();
+    bindToggle('sort', 'sort');
+    bindToggle('platforms', 'platform');
+  });
+</script>
+</body>
+</html>
