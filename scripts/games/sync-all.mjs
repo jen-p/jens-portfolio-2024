@@ -10,6 +10,7 @@ const syncs = [
   ['steam', process.env.STEAM_API_KEY && process.env.STEAM_ID],
   ['gog', fs.existsSync(process.env.GALAXY_DB || 'C:/ProgramData/GOG.com/Galaxy/storage/galaxy-2.0.db')],
   ['ea', process.env.EA_TOKEN],
+  ['epic', fs.existsSync('.env.epic.local')],
   ['playstation', process.env.PSN_NPSSO],
   ['xbox', process.env.XBOX_API_KEY],
 ];

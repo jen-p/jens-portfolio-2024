@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T18:08:12.058Z",
+  "builtAt": "2026-12-17T15:22:54.934Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -737,6 +737,27 @@
           "platformId": "1207658924",
           "title": "The Witcher: Enhanced Edition",
           "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "borderlands-3",
+      "title": "Borderlands 3",
+      "playtimeMinutes": 3227,
+      "lastPlayed": "2019-09-21T00:00:00.000Z",
+      "cover": "covers/epic-5cf86732e2744fec98a1c8a077d9f3a8.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "epic"
+      ],
+      "copies": [
+        {
+          "platform": "epic",
+          "platformId": "Catnip",
+          "title": "Borderlands 3",
+          "playtimeMinutes": 3227,
           "lastPlayed": null
         }
       ]
@@ -1559,27 +1580,6 @@
           "title": "Stray",
           "playtimeMinutes": 775,
           "lastPlayed": "2022-07-23T17:47:37.000Z"
-        }
-      ]
-    },
-    {
-      "id": "monster-hunter-wilds-ascendance-beta-test",
-      "title": "Monster Hunter Wilds: Ascendance Beta test",
-      "playtimeMinutes": 719,
-      "lastPlayed": "2025-02-16T00:56:33.000Z",
-      "cover": "covers/steam-3065170.jpg",
-      "rating": 4,
-      "notes": null,
-      "platforms": [
-        "steam"
-      ],
-      "copies": [
-        {
-          "platform": "steam",
-          "platformId": "3065170",
-          "title": "Monster Hunter Wilds: Ascendance Beta test",
-          "playtimeMinutes": 719,
-          "lastPlayed": "2025-02-16T00:56:33.000Z"
         }
       ]
     },
@@ -2747,6 +2747,27 @@
       ]
     },
     {
+      "id": "anthem",
+      "title": "Anthem",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2019-03-02T00:00:00.000Z",
+      "cover": "covers/art-anthem.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "EA Play-anthem",
+          "title": "Anthem",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2019-03-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "beautiful-katamari",
       "title": "Beautiful Katamari",
       "playtimeMinutes": 0,
@@ -2764,6 +2785,27 @@
           "title": "Beautiful Katamari",
           "playtimeMinutes": 0,
           "lastPlayed": "2014-03-01T23:14:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dreamfall-chapters",
+      "title": "Dreamfall Chapters",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2017-07-22T00:00:00.000Z",
+      "cover": "covers/art-dreamfall-chapters.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-dreamfall-chapters",
+          "title": "Dreamfall Chapters",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2017-07-22T00:00:00.000Z"
         }
       ]
     },
@@ -2789,6 +2831,90 @@
       ]
     },
     {
+      "id": "guild-wars-2",
+      "title": "Guild Wars 2",
+      "playtimeMinutes": 0,
+      "lastPlayed": null,
+      "cover": "covers/art-guild-wars-2.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-guild-wars-2",
+          "title": "Guild Wars 2",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "horizon-zero-dawn",
+      "title": "Horizon Zero Dawn",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2022-01-09T00:00:00.000Z",
+      "cover": "covers/art-horizon-zero-dawn.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-horizon-zero-dawn",
+          "title": "Horizon Zero Dawn",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2022-01-09T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "katawa-shoujo",
+      "title": "Katawa Shoujo",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2013-08-15T00:00:00.000Z",
+      "cover": "covers/art-katawa-shoujo.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-katawa-shoujo",
+          "title": "Katawa Shoujo",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2013-08-15T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "life-is-strange-double-exposure",
+      "title": "Life is Strange: Double Exposure",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2025-08-25T00:00:00.000Z",
+      "cover": "covers/art-life-is-strange-double-exposure.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-life-is-strange-double-exposure",
+          "title": "Life is Strange: Double Exposure",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2025-08-25T00:00:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "marvel-ult-alliance",
       "title": "Marvel: Ultimate Alliance",
       "playtimeMinutes": 0,
@@ -2806,6 +2932,27 @@
           "title": "Marvel Ult. Alliance",
           "playtimeMinutes": 0,
           "lastPlayed": "2009-11-27T22:43:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "path-of-exile-2",
+      "title": "Path of Exile 2",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2025-06-21T00:00:00.000Z",
+      "cover": "covers/art-path-of-exile-2.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-path-of-exile-2",
+          "title": "Path of Exile 2",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2025-06-21T00:00:00.000Z"
         }
       ]
     },
@@ -2831,6 +2978,27 @@
       ]
     },
     {
+      "id": "spore",
+      "title": "Spore",
+      "playtimeMinutes": 0,
+      "lastPlayed": null,
+      "cover": "covers/art-spore.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-spore",
+          "title": "Spore",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
       "id": "star-wars-the-old-republic",
       "title": "Star Wars: The Old Republic",
       "playtimeMinutes": 0,
@@ -2848,6 +3016,69 @@
           "title": "Star Wars: The Old Republic",
           "playtimeMinutes": 0,
           "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "starship-titanic",
+      "title": "Starship Titanic",
+      "playtimeMinutes": 0,
+      "lastPlayed": null,
+      "cover": "covers/art-starship-titanic.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-starship-titanic",
+          "title": "Starship Titanic",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "the-last-of-us-part-ii",
+      "title": "The Last of Us Part II",
+      "playtimeMinutes": 0,
+      "lastPlayed": null,
+      "cover": "covers/art-the-last-of-us-part-ii.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "playstation"
+      ],
+      "copies": [
+        {
+          "platform": "playstation",
+          "platformId": "PS4-the-last-of-us-part-ii",
+          "title": "The Last of Us Part II",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
+        }
+      ]
+    },
+    {
+      "id": "yakuza-like-a-dragon",
+      "title": "Yakuza: Like a Dragon",
+      "playtimeMinutes": 0,
+      "lastPlayed": "2024-07-27T00:00:00.000Z",
+      "cover": "covers/art-yakuza-like-a-dragon.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-yakuza-like-a-dragon",
+          "title": "Yakuza: Like a Dragon",
+          "playtimeMinutes": 0,
+          "lastPlayed": "2024-07-27T00:00:00.000Z"
         }
       ]
     }
@@ -3122,6 +3353,286 @@
       "cover": "covers/art-classic-we-love-katamari.jpg",
       "rating": null,
       "notes": null
+    },
+    {
+      "id": "classic-animal-crossing-city-folk",
+      "title": "Animal Crossing: City Folk",
+      "console": "Wii",
+      "amount": "a little",
+      "years": null,
+      "cover": "covers/art-classic-animal-crossing-city-folk.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-bust-a-move-ds",
+      "title": "Bust-a-Move DS",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-bust-a-move-ds.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-children-of-mana",
+      "title": "Children of Mana",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-children-of-mana.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-chrono-trigger",
+      "title": "Chrono Trigger",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2008",
+      "cover": "covers/art-classic-chrono-trigger.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-dokapon-journey",
+      "title": "Dokapon Journey",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2009",
+      "cover": "covers/art-classic-dokapon-journey.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-earthbound",
+      "title": "EarthBound",
+      "console": "SNES",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-earthbound.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-elite-beat-agents",
+      "title": "Elite Beat Agents",
+      "console": "DS",
+      "amount": "a little",
+      "years": null,
+      "cover": "covers/art-classic-elite-beat-agents.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-final-fantasy-crystal-chronicles-ring-of-fates",
+      "title": "Final Fantasy Crystal Chronicles: Ring of Fates",
+      "console": "DS",
+      "amount": "a little",
+      "years": null,
+      "cover": "covers/art-classic-final-fantasy-crystal-chronicles-ring-of-fates.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-final-fantasy-fables-chocobo-tales",
+      "title": "Final Fantasy Fables: Chocobo Tales",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2009",
+      "cover": "covers/art-classic-final-fantasy-fables-chocobo-tales.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-final-fantasy-iv",
+      "title": "Final Fantasy IV",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2011",
+      "cover": "covers/art-classic-final-fantasy-iv.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-harvest-moon-ds-island-of-happiness",
+      "title": "Harvest Moon DS: Island of Happiness",
+      "console": "DS",
+      "amount": "a little",
+      "years": null,
+      "cover": "covers/art-classic-harvest-moon-ds-island-of-happiness.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-hotel-dusk-room-215",
+      "title": "Hotel Dusk: Room 215",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-hotel-dusk-room-215.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-kirby-s-dream-land-3",
+      "title": "Kirby's Dream Land 3",
+      "console": "SNES",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-kirby-s-dream-land-3.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-mario-kart-ds",
+      "title": "Mario Kart DS",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2009",
+      "cover": "covers/art-classic-mario-kart-ds.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-mario-party-ds",
+      "title": "Mario Party DS",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2009",
+      "cover": "covers/art-classic-mario-party-ds.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-pokemon-platinum",
+      "title": "Pokémon Platinum",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-pokemon-platinum.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-pokemon-soulsilver",
+      "title": "Pokémon SoulSilver",
+      "console": "DS",
+      "amount": "a little",
+      "years": null,
+      "cover": "covers/art-classic-pokemon-soulsilver.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-professor-layton-and-the-curious-village",
+      "title": "Professor Layton and the Curious Village",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-professor-layton-and-the-curious-village.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-professor-layton-and-the-diabolical-box",
+      "title": "Professor Layton and the Diabolical Box",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-professor-layton-and-the-diabolical-box.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-rune-factory-a-fantasy-harvest-moon",
+      "title": "Rune Factory: A Fantasy Harvest Moon",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2009",
+      "cover": "covers/art-classic-rune-factory-a-fantasy-harvest-moon.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-scribblenauts",
+      "title": "Scribblenauts",
+      "console": "DS",
+      "amount": "a little",
+      "years": null,
+      "cover": "covers/art-classic-scribblenauts.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-super-mario-rpg-legend-of-the-seven-stars",
+      "title": "Super Mario RPG: Legend of the Seven Stars",
+      "console": "SNES",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-super-mario-rpg-legend-of-the-seven-stars.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-tetris-ds",
+      "title": "Tetris DS",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-tetris-ds.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-the-legend-of-zelda-spirit-tracks",
+      "title": "The Legend of Zelda: Spirit Tracks",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-the-legend-of-zelda-spirit-tracks.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-the-world-ends-with-you",
+      "title": "The World Ends with You",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2010",
+      "cover": "covers/art-classic-the-world-ends-with-you.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-tokimeki-memorial-girl-s-side",
+      "title": "Tokimeki Memorial Girl's Side",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2012",
+      "cover": "covers/art-classic-tokimeki-memorial-girl-s-side.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-tokimeki-memorial-girl-s-side-2nd-season",
+      "title": "Tokimeki Memorial Girl's Side 2nd Season",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2013",
+      "cover": "covers/art-classic-tokimeki-memorial-girl-s-side-2nd-season.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-yoshi-s-island-ds",
+      "title": "Yoshi's Island DS",
+      "console": "DS",
+      "amount": "a little",
+      "years": "2009",
+      "cover": "covers/art-classic-yoshi-s-island-ds.jpg",
+      "rating": null,
+      "notes": null
     }
   ],
   "series": [
@@ -3199,11 +3710,6 @@
           "playtimeMinutes": 5621
         },
         {
-          "id": "monster-hunter-wilds-ascendance-beta-test",
-          "title": "Monster Hunter Wilds: Ascendance Beta test",
-          "playtimeMinutes": 719
-        },
-        {
           "id": "monster-hunter-stories-3-twisted-reflection-trial-version",
           "title": "Monster Hunter Stories 3: Twisted Reflection Trial Version",
           "playtimeMinutes": 63
@@ -3271,6 +3777,10 @@
         {
           "id": "classic-the-legend-of-zelda-link-s-awakening",
           "title": "The Legend of Zelda: Link's Awakening"
+        },
+        {
+          "id": "classic-the-legend-of-zelda-spirit-tracks",
+          "title": "The Legend of Zelda: Spirit Tracks"
         }
       ]
     },
@@ -3404,6 +3914,18 @@
         {
           "id": "classic-lightning-returns-final-fantasy-xiii",
           "title": "Lightning Returns: Final Fantasy XIII"
+        },
+        {
+          "id": "classic-final-fantasy-crystal-chronicles-ring-of-fates",
+          "title": "Final Fantasy Crystal Chronicles: Ring of Fates"
+        },
+        {
+          "id": "classic-final-fantasy-fables-chocobo-tales",
+          "title": "Final Fantasy Fables: Chocobo Tales"
+        },
+        {
+          "id": "classic-final-fantasy-iv",
+          "title": "Final Fantasy IV"
         }
       ]
     },
@@ -3435,6 +3957,14 @@
         {
           "id": "classic-harvest-moon-more-friends-of-mineral-town",
           "title": "Harvest Moon: More Friends of Mineral Town"
+        },
+        {
+          "id": "classic-harvest-moon-ds-island-of-happiness",
+          "title": "Harvest Moon DS: Island of Happiness"
+        },
+        {
+          "id": "classic-rune-factory-a-fantasy-harvest-moon",
+          "title": "Rune Factory: A Fantasy Harvest Moon"
         }
       ]
     },
@@ -3508,6 +4038,23 @@
       "classics": []
     },
     {
+      "name": "Horizon",
+      "playtimeMinutes": 6655,
+      "games": [
+        {
+          "id": "horizon-forbidden-west",
+          "title": "Horizon Forbidden West™ Complete Edition",
+          "playtimeMinutes": 6655
+        },
+        {
+          "id": "horizon-zero-dawn",
+          "title": "Horizon Zero Dawn",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": []
+    },
+    {
       "name": "Pokémon",
       "playtimeMinutes": 5700,
       "games": [
@@ -3522,7 +4069,16 @@
           "playtimeMinutes": 900
         }
       ],
-      "classics": []
+      "classics": [
+        {
+          "id": "classic-pokemon-platinum",
+          "title": "Pokémon Platinum"
+        },
+        {
+          "id": "classic-pokemon-soulsilver",
+          "title": "Pokémon SoulSilver"
+        }
+      ]
     },
     {
       "name": "The Longest Journey",
@@ -3537,6 +4093,11 @@
           "id": "dreamfall-the-longest-journey",
           "title": "Dreamfall: The Longest Journey",
           "playtimeMinutes": 1228
+        },
+        {
+          "id": "dreamfall-chapters",
+          "title": "Dreamfall Chapters",
+          "playtimeMinutes": 0
         }
       ],
       "classics": []
@@ -3636,6 +4197,57 @@
           "id": "oxenfree-ii-lost-signals",
           "title": "OXENFREE II: Lost Signals",
           "playtimeMinutes": 248
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Life is Strange",
+      "playtimeMinutes": 689,
+      "games": [
+        {
+          "id": "life-is-strange",
+          "title": "Life is Strange™",
+          "playtimeMinutes": 689
+        },
+        {
+          "id": "life-is-strange-double-exposure",
+          "title": "Life is Strange: Double Exposure",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "The Last of Us",
+      "playtimeMinutes": 525,
+      "games": [
+        {
+          "id": "the-last-of-us-remastered",
+          "title": "The Last of Us™ Remastered",
+          "playtimeMinutes": 525
+        },
+        {
+          "id": "the-last-of-us-part-ii",
+          "title": "The Last of Us Part II",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Path of Exile",
+      "playtimeMinutes": 306,
+      "games": [
+        {
+          "id": "path-of-exile",
+          "title": "Path of Exile",
+          "playtimeMinutes": 306
+        },
+        {
+          "id": "path-of-exile-2",
+          "title": "Path of Exile 2",
+          "playtimeMinutes": 0
         }
       ],
       "classics": []

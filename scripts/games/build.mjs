@@ -5,7 +5,7 @@
 // matched by title with edition suffixes removed, or by the store ids GOG lists.
 // overrides.json is keyed by the entry's id (printed below and in games.json):
 //   "the-witcher-3-wild-hunt": { "rating": 5, "notes": "..." }
-// Any field can be set: title, rating, notes, hidden, played, playtimeMinutes,
+// Any field can be set: title, rating, notes, hidden, unlisted, played, playtimeMinutes,
 // lastPlayed, cover. Use "sameAs": "<other id>" to merge entries the titles miss.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -61,8 +61,9 @@ function readCsv(file) {
   const columns = parseCsvLine(header);
   return lines.map((line) => Object.fromEntries(parseCsvLine(line).map((v, i) => [columns[i], v])));
 }
+// <platform>.private.csv works the same but is never committed, for games the repo shouldn't name.
 function readManual(file) {
-  const platform = path.basename(file, '.csv');
+  const platform = path.basename(file, '.csv').replace(/\.private$/, '');
   return readCsv(file).map((row) => {
     const date = row.last_played ? new Date(row.last_played) : null;
     return {
@@ -110,6 +111,7 @@ for (const copy of copies) {
 const latest = (dates) => dates.filter(Boolean).sort().at(-1) ?? null;
 const games = [];
 let unplayed = 0;
+const unlisted = [];
 for (const [id, group] of entries) {
   group.sort((a, b) => b.playtimeMinutes - a.playtimeMinutes);
   const merged = {
@@ -135,7 +137,9 @@ for (const [id, group] of entries) {
     continue;
   }
   delete merged.hidden;
-  games.push(merged);
+  // "unlisted": true keeps a game off the page but still counts its hours toward its series.
+  if (merged.unlisted) unlisted.push(merged);
+  else games.push(merged);
 }
 
 games.sort((a, b) => b.playtimeMinutes - a.playtimeMinutes || a.title.localeCompare(b.title));
@@ -190,10 +194,11 @@ const seriesOf = (item) => {
 const series = Object.keys(seriesWords)
   .map((name) => {
     const inSeries = games.filter((g) => seriesOf(g) === name);
+    const unlistedIn = unlisted.filter((g) => seriesOf(g) === name);
     const classicsIn = classics.filter((c) => seriesOf(c) === name);
     return {
       name,
-      playtimeMinutes: inSeries.reduce((sum, g) => sum + g.playtimeMinutes, 0),
+      playtimeMinutes: [...inSeries, ...unlistedIn].reduce((sum, g) => sum + g.playtimeMinutes, 0),
       games: inSeries.map(({ id, title, playtimeMinutes }) => ({ id, title, playtimeMinutes })),
       classics: classicsIn.map(({ id, title }) => ({ id, title })),
     };

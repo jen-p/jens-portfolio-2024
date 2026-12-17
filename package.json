@@ -10,6 +10,7 @@
     "games:steam": "node scripts/games/sync-steam.mjs",
     "games:gog": "node scripts/games/sync-gog.mjs",
     "games:ea": "node scripts/games/sync-ea.mjs",
+    "games:epic": "node scripts/games/sync-epic.mjs",
     "games:build": "node scripts/games/build.mjs",
     "games:sync": "node scripts/games/sync-all.mjs",
     "games:playstation": "node scripts/games/sync-playstation.mjs",

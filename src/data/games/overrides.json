@@ -76,7 +76,7 @@
   "pokemon-scarlet": { "rating": 2 },
   "wytchwood": { "rating": 3 },
   "life-is-strange": { "rating": 2 },
-  "monster-hunter-wilds-ascendance-beta-test": { "rating": 4 },
+  "monster-hunter-wilds-ascendance-beta-test": { "rating": 4, "unlisted": true },
   "stray": { "rating": 4 },
   "dragon-age-ii": { "rating": 4 },
   "left-4-dead": { "rating": 4 },
@@ -115,5 +115,6 @@
   "classic-katamari-damacy": { "rating": 5 },
   "classic-ghost-trick-phantom-detective": { "rating": 5 },
   "classic-lightning-returns-final-fantasy-xiii": { "rating": 5 },
-  "classic-final-fantasy-xiii-2": { "rating": 2 }
+  "classic-final-fantasy-xiii-2": { "rating": 2 },
+  "borderlands-3": { "lastPlayed": "2019-09-21T00:00:00.000Z" }
 }
