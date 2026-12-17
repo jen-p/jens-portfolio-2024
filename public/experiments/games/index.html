@@ -11,7 +11,7 @@
 :root{
   --bg:#12131f; --panel:#1c1e2e; --text:#f3f1fa; --dim:rgba(243,241,250,.66); --hair:rgba(243,241,250,.14);
   --accent:#f4b23e;
-  --steam:#66c0f4; --gog:#b58cf0; --ea:#ff6a4d; --xbox:#5dc21e; --playstation:#3d7cf5; --nintendo:#ff5a5f;
+  --steam:#66c0f4; --gog:#b58cf0; --ea:#ff6a4d; --epic:#d6d4e0; --xbox:#5dc21e; --playstation:#3d7cf5; --nintendo:#ff5a5f;
   --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
   --mono:"DM Mono",ui-monospace,Menlo,monospace;
   color-scheme:dark;
@@ -159,7 +159,7 @@ footer a{color:var(--dim)}
 </main>
 
 <script>
-const PLATFORM_NAMES = { steam: 'Steam', gog: 'GOG', ea: 'EA', xbox: 'Xbox', playstation: 'PlayStation', nintendo: 'Switch', pc: 'PC' };
+const PLATFORM_NAMES = { steam: 'Steam', gog: 'GOG', ea: 'EA', epic: 'Epic', xbox: 'Xbox', playstation: 'PlayStation', nintendo: 'Switch', pc: 'PC' };
 const state = { sort: 'hours', platform: 'all', query: '', series: null };
 // Search ignores case, accents and symbols: "knights of the old" finds
 // "STAR WARS™ Knights of the Old Republic™", "pokemon" finds "Pokémon".
