@@ -5,7 +5,7 @@
     "desc": "My reading year in review, built from my Goodreads and StoryGraph exports",
     "link": "/experiments/reading-2026/index.html",
     "hero": "/images/experiments/reading-2026.png?v=2",
-    "alt": "2026, wrapped in pages: Jen's reading year in review"
+    "alt": "Chart of the moods of the books Jen read each month of 2026, mostly adventurous with a darker stretch in late summer"
   },
   {
     "id": "games",
@@ -13,7 +13,7 @@
     "desc": "My game library across Steam, GOG, EA, PlayStation, Xbox and Switch, ranked by hours played",
     "link": "/experiments/games/index.html",
     "hero": "/images/experiments/games.png?v=2",
-    "alt": "Every game, by hours played: 131 games and 7,315 hours, led by the Persona series"
+    "alt": "Grid of Jen's ten most-played game covers, led by Animal Crossing: New Horizons"
   },
   {
     "id": "cursor-party",
