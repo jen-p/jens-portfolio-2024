@@ -3,7 +3,7 @@
   "titan-quest": { "hidden": true },
   "batman-aa": { "sameAs": "batman-arkham-asylum" },
   "p4a": { "title": "Persona 4 Arena", "rating": 3 },
-  "marvel-ult-alliance": { "title": "Marvel: Ultimate Alliance" },
+  "marvel-ult-alliance": { "hidden": true },
   "red-dead-redemption": { "hidden": true, "notes": "In Xbox history, but I never really played it" },
   "classic-persona-4": { "coverSearch": "Shin Megami Tensei: Persona 4", "rating": 5 },
   "persona-3-portable": { "coverSearch": "Shin Megami Tensei: Persona 3 Portable", "rating": 3 },

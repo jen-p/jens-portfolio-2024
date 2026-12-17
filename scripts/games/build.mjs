@@ -34,8 +34,9 @@ const slug = (title) =>
 const STORE_KEY = { steam: 'steam', gog: 'gog', ea: 'origin', xbox: 'xboxone', playstation: 'psn' };
 
 // Hand-kept lists for platforms with no API: src/data/games/manual/<platform>.csv,
-// with columns title,hours,last_played,console. Only title is required; last_played
-// can be 2024, 2024-03 or 2024-03-15. These are committed, unlike the synced files.
+// with columns title,hours,last_played,console,released. Only title is required; last_played
+// and released can be 2024, 2024-03 or 2024-03-15. released is the game's release date on that
+// console: with no last_played, the page sorts the game by it and labels it as a release date. These are committed, unlike the synced files.
 const MANUAL_DIR = path.join(DATA_DIR, 'manual');
 
 // manual/classic.csv holds games from before playtime was tracked (SNES, PS1, DS...):
@@ -66,12 +67,14 @@ function readManual(file) {
   const platform = path.basename(file, '.csv').replace(/\.private$/, '');
   return readCsv(file).map((row) => {
     const date = row.last_played ? new Date(row.last_played) : null;
+    const released = row.released ? new Date(row.released) : null;
     return {
       platform,
       platformId: `${row.console || platform}-${slug(row.title)}`,
       title: row.title,
       playtimeMinutes: Math.round(Number(row.hours || 0) * 60),
       lastPlayed: date && !isNaN(date) ? date.toISOString() : null,
+      released: released && !isNaN(released) ? released.toISOString() : null,
       played: true, // Being on a hand-kept list means it was played, even with no hours.
       cover: null,
     };
@@ -119,6 +122,7 @@ for (const [id, group] of entries) {
     title: group[0].title,
     playtimeMinutes: group.reduce((sum, c) => sum + c.playtimeMinutes, 0),
     lastPlayed: latest(group.map((c) => c.lastPlayed)),
+    released: latest(group.map((c) => c.released)),
     cover: group.find((c) => c.cover)?.cover ?? null,
     rating: null,
     notes: null,
@@ -129,6 +133,7 @@ for (const [id, group] of entries) {
     ...overrides[id],
   };
   delete merged.sameAs;
+  if (merged.lastPlayed || !merged.released) delete merged.released; // Only a stand-in for a missing date.
   const played = merged.played ?? (merged.playtimeMinutes > 0 || merged.lastPlayed !== null || group.some((c) => c.played));
   delete merged.played;
   if (merged.hidden) continue;
