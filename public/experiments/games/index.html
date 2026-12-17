@@ -11,7 +11,7 @@
 :root{
   --bg:#12131f; --panel:#1c1e2e; --text:#f3f1fa; --dim:rgba(243,241,250,.66); --hair:rgba(243,241,250,.14);
   --accent:#f4b23e;
-  --steam:#66c0f4; --gog:#b58cf0; --ea:#ff6a4d; --epic:#d6d4e0; --xbox:#5dc21e; --playstation:#3d7cf5; --nintendo:#ff5a5f;
+  --steam:#66c0f4; --gog:#b58cf0; --ea:#ff6a4d; --xbox:#5dc21e; --playstation:#3d7cf5; --nintendo:#ff5a5f; --epic:#d4d4d8;
   --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
   --mono:"DM Mono",ui-monospace,Menlo,monospace;
   color-scheme:dark;
@@ -53,6 +53,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .bar > div{height:100%;background:var(--accent)}
 .chips{display:flex;gap:4px;flex-wrap:wrap}
 .chip{font-family:var(--mono);font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid currentColor}
+.chip.also{color:var(--dim);border-style:dashed}
 .stars{color:var(--accent);letter-spacing:.1em;font-size:14px}
 /* rating mode (local edit server only) */
 .stars.rate{display:flex;gap:2px;letter-spacing:0}
@@ -149,7 +150,7 @@ footer a{color:var(--dim)}
   <section class="classics" id="classics" hidden>
     <div class="eyebrow">Before the clock was running</div>
     <h2>The games that came before</h2>
-    <p class="lede">From cartridges and discs, before anything counted the hours. Sorted by how much I played them.</p>
+    <p class="lede">From cartridges and discs, before anything counted the hours. Grouped by console, most played first.</p>
     <div id="amounts"></div>
   </section>
 
@@ -223,7 +224,7 @@ const el = (tag, props = {}, children = []) => {
 
 const sorters = {
   hours: (a, b) => b.playtimeMinutes - a.playtimeMinutes,
-  recent: (a, b) => (b.lastPlayed ?? '').localeCompare(a.lastPlayed ?? ''),
+  recent: (a, b) => (b.lastPlayed ?? b.released ?? '').localeCompare(a.lastPlayed ?? a.released ?? ''),
   rating: (a, b) => (b.rating ?? -1) - (a.rating ?? -1) || b.playtimeMinutes - a.playtimeMinutes,
   title: (a, b) => a.title.localeCompare(b.title),
 };
@@ -328,10 +329,15 @@ function renderGrid() {
     const meta = el('div', { className: 'meta' }, [
       // Some platforms (e.g. Xbox 360) never tracked time: played, but hours unknown.
       el('span', { className: 'hours', textContent: g.playtimeMinutes ? fmtHours(g.playtimeMinutes) : 'hours unknown' }),
-      g.lastPlayed ? el('span', { textContent: `last ${fmtDate(g.lastPlayed)}` }) : null,
+      g.lastPlayed ? el('span', { textContent: `last ${fmtDate(g.lastPlayed)}` })
+        : g.released ? el('span', { textContent: `released ${fmtDate(g.released)}`, title: 'No last-played date: sorted by when it came out' }) : null,
     ]);
-    const chips = el('div', { className: 'chips' }, g.platforms.map((p) =>
-      el('span', { className: 'chip', textContent: PLATFORM_NAMES[p] ?? p, style: `color:var(--${p}, var(--dim))` })));
+    const chips = el('div', { className: 'chips' }, [
+      ...g.platforms.map((p) =>
+        el('span', { className: 'chip', textContent: PLATFORM_NAMES[p] ?? p, style: `color:var(--${p}, var(--dim))` })),
+      // "alsoOn" in overrides.json: consoles it was also played on, with no hours counted here.
+      ...(g.alsoOn ?? []).map((name) => el('span', { className: 'chip also', textContent: name, title: `Also played on ${name}` })),
+    ]);
     const stars = renderStars(g);
     const notes = g.notes ? el('p', { className: 'notes', textContent: g.notes }) : null;
     return el('li', { className: 'game' }, [cover, el('div', { className: 'title', textContent: g.title }), bar, meta, stars, chips, notes]);
@@ -423,10 +429,13 @@ function renderClassics() {
   const shown = classics.filter((c) => (!state.query || fold(c.title).includes(state.query)) && (!ids || ids.has(c.id)));
   section.hidden = shown.length === 0;
   if (!shown.length) return;
-  const groups = [['a lot', 'A lot'], ['some', 'Some'], ['a little', 'A little']];
-  document.getElementById('amounts').replaceChildren(...groups
-    .map(([amount, label]) => [label, shown.filter((c) => c.amount === amount)])
-    .filter(([, list]) => list.length)
+  // Consoles in the order Jen picked; a game listed on several ("DS / 3DS") goes under the first.
+  const ORDER = ['PS Vita', 'Xbox 360', 'PS3', 'PSP', 'PS2', 'PS1', '3DS', 'DS', 'Game Boy Advance', 'Game Boy', 'Wii', 'SNES'];
+  const firstConsole = (c) => (c.console || 'Other').split(' / ')[0];
+  const consoles = [...new Set(shown.map(firstConsole))]
+    .sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99) || a.localeCompare(b));
+  document.getElementById('amounts').replaceChildren(...consoles
+    .map((name) => [name, shown.filter((c) => firstConsole(c) === name)])
     .map(([label, list]) => el('div', { className: 'amount' }, [
       el('h3', { textContent: label }),
       el('ul', { className: 'grid' }, list.map((c) => {
@@ -434,7 +443,8 @@ function renderClassics() {
           c.cover ? el('img', { src: c.cover, alt: '', loading: 'lazy' }) : el('div', { className: 'fallback', textContent: c.title }),
         ]);
         const meta = el('div', { className: 'meta' }, [
-          c.console ? el('span', { className: 'hours', textContent: c.console }) : null,
+          el('span', { className: 'hours', textContent: c.amount }),
+          c.console?.includes(' / ') ? el('span', { textContent: c.console }) : null,
           c.years ? el('span', { textContent: c.years }) : null,
         ]);
         const stars = renderStars(c);

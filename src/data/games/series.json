@@ -18,5 +18,11 @@
   "Left 4 Dead": ["left 4 dead"],
   "Oxenfree": ["oxenfree"],
   "Metal Gear Solid": ["metal gear"],
-  "Myst": ["myst", "realmyst"]
+  "Myst": ["myst", "realmyst"],
+  "Horizon": ["horizon zero dawn", "horizon forbidden west"],
+  "Life is Strange": ["life is strange"],
+  "Path of Exile": ["path of exile"],
+  "The Last of Us": ["last of us"],
+  "Portal": ["portal"],
+  "Animal Crossing": ["animal crossing"]
 }
