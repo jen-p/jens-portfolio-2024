@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T15:22:54.934Z",
+  "builtAt": "2026-12-17T15:30:33.226Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -1652,7 +1652,7 @@
       "playtimeMinutes": 608,
       "lastPlayed": "2025-08-25T18:27:30.000Z",
       "cover": "covers/steam-1708010.jpg",
-      "rating": 3,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -2051,7 +2051,7 @@
       "playtimeMinutes": 346,
       "lastPlayed": "2025-12-21T19:22:00.000Z",
       "cover": "covers/steam-2111170.jpg",
-      "rating": null,
+      "rating": 1,
       "notes": null,
       "platforms": [
         "steam"
@@ -2072,7 +2072,7 @@
       "playtimeMinutes": 330,
       "lastPlayed": "2015-05-16T20:54:25.000Z",
       "cover": "covers/steam-232790.jpg",
-      "rating": 3,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -2093,7 +2093,7 @@
       "playtimeMinutes": 330,
       "lastPlayed": null,
       "cover": "covers/art-jade-empire-special-edition.jpg",
-      "rating": null,
+      "rating": 1,
       "notes": null,
       "platforms": [
         "ea"
@@ -2114,7 +2114,7 @@
       "playtimeMinutes": 306,
       "lastPlayed": "2011-09-13T07:00:00.000Z",
       "cover": "covers/steam-12900.jpg",
-      "rating": 2,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -2269,7 +2269,7 @@
       "playtimeMinutes": 258,
       "lastPlayed": null,
       "cover": "covers/steam-400.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -2290,7 +2290,7 @@
       "playtimeMinutes": 248,
       "lastPlayed": "2025-12-22T17:45:38.000Z",
       "cover": "covers/steam-1574310.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -2311,7 +2311,7 @@
       "playtimeMinutes": 244,
       "lastPlayed": "2016-09-06T21:24:53.000Z",
       "cover": "covers/steam-383870.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -2332,7 +2332,7 @@
       "playtimeMinutes": 228,
       "lastPlayed": "2022-12-12T03:33:36.000Z",
       "cover": "covers/steam-389730.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -2353,7 +2353,7 @@
       "playtimeMinutes": 223,
       "lastPlayed": "2026-08-18T01:15:51.000Z",
       "cover": "covers/steam-1880620.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -2437,7 +2437,7 @@
       "playtimeMinutes": 98,
       "lastPlayed": "2019-09-15T01:05:33.000Z",
       "cover": "covers/steam-702670.jpg",
-      "rating": null,
+      "rating": 3,
       "notes": null,
       "platforms": [
         "steam"
@@ -2458,7 +2458,7 @@
       "playtimeMinutes": 92,
       "lastPlayed": "2024-11-06T01:41:52.000Z",
       "cover": "covers/steam-1966720.jpg",
-      "rating": null,
+      "rating": 1,
       "notes": null,
       "platforms": [
         "steam"
@@ -2584,7 +2584,7 @@
       "playtimeMinutes": 58,
       "lastPlayed": "2026-07-03T18:52:13.000Z",
       "cover": "covers/steam-996580.jpg",
-      "rating": 3,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "steam"
@@ -2752,7 +2752,7 @@
       "playtimeMinutes": 0,
       "lastPlayed": "2019-03-02T00:00:00.000Z",
       "cover": "covers/art-anthem.jpg",
-      "rating": null,
+      "rating": 1,
       "notes": null,
       "platforms": [
         "pc"
@@ -2794,7 +2794,7 @@
       "playtimeMinutes": 0,
       "lastPlayed": "2017-07-22T00:00:00.000Z",
       "cover": "covers/art-dreamfall-chapters.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "pc"
@@ -2836,7 +2836,7 @@
       "playtimeMinutes": 0,
       "lastPlayed": null,
       "cover": "covers/art-guild-wars-2.jpg",
-      "rating": null,
+      "rating": 4,
       "notes": null,
       "platforms": [
         "pc"
@@ -2857,7 +2857,7 @@
       "playtimeMinutes": 0,
       "lastPlayed": "2022-01-09T00:00:00.000Z",
       "cover": "covers/art-horizon-zero-dawn.jpg",
-      "rating": null,
+      "rating": 5,
       "notes": null,
       "platforms": [
         "pc"
@@ -2974,6 +2974,27 @@
           "title": "P4A",
           "playtimeMinutes": 0,
           "lastPlayed": "2014-12-29T01:22:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "portal-2",
+      "title": "Portal 2",
+      "playtimeMinutes": 0,
+      "lastPlayed": null,
+      "cover": "covers/art-portal-2.jpg",
+      "rating": null,
+      "notes": null,
+      "platforms": [
+        "pc"
+      ],
+      "copies": [
+        {
+          "platform": "pc",
+          "platformId": "PC-portal-2",
+          "title": "Portal 2",
+          "playtimeMinutes": 0,
+          "lastPlayed": null
         }
       ]
     },
@@ -4247,6 +4268,23 @@
         {
           "id": "path-of-exile-2",
           "title": "Path of Exile 2",
+          "playtimeMinutes": 0
+        }
+      ],
+      "classics": []
+    },
+    {
+      "name": "Portal",
+      "playtimeMinutes": 258,
+      "games": [
+        {
+          "id": "portal",
+          "title": "Portal",
+          "playtimeMinutes": 258
+        },
+        {
+          "id": "portal-2",
+          "title": "Portal 2",
           "playtimeMinutes": 0
         }
       ],
