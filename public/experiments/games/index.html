@@ -85,6 +85,8 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .year-lede{font-size:clamp(20px,2.6vw,26px);font-weight:400;line-height:1.25;margin:0;max-width:40ch;text-wrap:balance}
 .year-lede span{color:var(--accent)}
 .year-lede b{font-weight:800}
+.year-stats{margin:4px 0 8px;padding-top:0;border-top:0;gap:12px 32px}
+.year-stats .num{font-size:clamp(24px,3.2vw,34px)}
 .year-list{list-style:none;margin:0;padding:4px 0 10px;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:20px 16px}
 .year-list li{display:grid;gap:6px;align-content:start}
 .year-list .cover{border-radius:6px}
@@ -116,6 +118,7 @@ footer a{color:var(--dim)}
   <section class="year" id="year" aria-labelledby="year-heading" hidden>
     <h2 class="section-title" id="year-heading"></h2>
     <p class="year-lede" id="year-lede"></p>
+    <div class="stats year-stats" id="year-stats" hidden></div>
     <ol class="year-list" id="year-list"></ol>
   </section>
 
@@ -236,33 +239,62 @@ function renderStats() {
     el('div', { className: 'stat' }, [el('div', { className: 'num', textContent: num }), el('div', { className: 'label', textContent: label })])));
 }
 
-// The sync year's games, most recent first.
+// Each year's Steam playtime by game, copied by hand from Steam Replay, which gives
+// each game's share of the year but no hours. `anchor` is a game first played that
+// year, so its all-time hours are all from that year; dividing by its share gives the
+// year's total, and every other game's hours follow from its share. Games not listed
+// got at most `rest` percent. (games.json only has all-time hours.)
+const YEAR_SHARE = {
+  2026: {
+    shares: {
+      'harvest-moon-home-sweet-home-special-edition': 40,
+      'harvest-moon-the-winds-of-anthos': 40,
+      'schrodinger-s-cat-burglar': 5,
+      'persona-3-reload': 5,
+    },
+    rest: 5,
+    anchor: 'harvest-moon-home-sweet-home-special-edition',
+    stats: [['107', 'achievements'], ['6', 'games with achievements'], ['1', 'rare achievement']],
+    lede: (total) => [el('b', { textContent: '80%' }), ` of my ~${fmtHours(total)} on Steam went to `, el('span', { textContent: 'Harvest Moon' }), '.'],
+  },
+};
+
+// The sync year's games, most recent first, with roughly how many hours each got that year.
 function renderYear(builtAt) {
   const year = new Date(builtAt).getFullYear();
   const played = games
     .filter((g) => g.lastPlayed && new Date(g.lastPlayed).getFullYear() === year)
     .sort(sorters.recent);
   if (!played.length) return;
-  const top = [...played].sort(sorters.hours)[0];
-  const max = Math.max(1, top.playtimeMinutes);
+  const share = YEAR_SHARE[year];
+  const anchor = share && games.find((g) => g.id === share.anchor);
+  const total = anchor ? anchor.playtimeMinutes / (share.shares[anchor.id] / 100) : 0;
+  const yearMinutes = (g) => share.shares[g.id] ? total * share.shares[g.id] / 100 : null;
   document.getElementById('year-heading').textContent = `${year} in review`;
   document.getElementById('year-lede').replaceChildren(
     el('b', { textContent: played.length }),
-    ` game${played.length === 1 ? '' : 's'} played this year. The big one: `,
-    el('span', { textContent: top.title }),
-    ', at ',
-    el('b', { textContent: fmtHours(top.playtimeMinutes) }),
-    ' all time.',
+    ` game${played.length === 1 ? '' : 's'} played this year.`,
+    ...(total ? [' ', ...share.lede(total)] : []),
   );
-  document.getElementById('year-list').replaceChildren(...played.map((g) => el('li', {}, [
-    el('div', { className: 'cover' }, [
-      g.cover ? el('img', { src: g.cover, alt: '', loading: 'lazy' }) : el('div', { className: 'fallback', textContent: g.title }),
-    ]),
-    el('div', { className: 'title', textContent: g.title }),
-    // Scaled to this year's biggest game, so the year's own differences show.
-    el('div', { className: 'bar' }, [el('div', { style: `width:max(3px, ${(g.playtimeMinutes / max) * 100}%)` })]),
-    el('div', { className: 'meta' }, [el('span', { className: 'hours', textContent: fmtHours(g.playtimeMinutes) })]),
-  ])));
+  const stats = document.getElementById('year-stats');
+  stats.hidden = !share?.stats;
+  if (share?.stats) stats.replaceChildren(...share.stats.map(([num, label]) =>
+    el('div', { className: 'stat' }, [el('div', { className: 'num', textContent: num }), el('div', { className: 'label', textContent: label })])));
+  const max = total * Math.max(...Object.values(share?.shares ?? { x: 1 })) / 100;
+  document.getElementById('year-list').replaceChildren(...played.map((g) => {
+    const m = total ? yearMinutes(g) : null;
+    return el('li', {}, [
+      el('div', { className: 'cover' }, [
+        g.cover ? el('img', { src: g.cover, alt: '', loading: 'lazy' }) : el('div', { className: 'fallback', textContent: g.title }),
+      ]),
+      el('div', { className: 'title', textContent: g.title }),
+      // Scaled to the year's biggest game. Estimates, so the labels carry a "~".
+      total ? el('div', { className: 'bar' }, [el('div', { style: `width:${m ? (m / max) * 100 : 2}%` })]) : null,
+      total ? el('div', { className: 'meta' }, [
+        el('span', { className: m ? 'hours' : '', textContent: m ? `~${fmtHours(m)}` : `under ${fmtHours(total * share.rest / 100)}` }),
+      ]) : null,
+    ]);
+  }));
   document.getElementById('year').hidden = false;
 }
 
