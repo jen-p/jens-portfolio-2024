@@ -6,7 +6,7 @@
   "marvel-ult-alliance": { "hidden": true },
   "red-dead-redemption": { "hidden": true, "notes": "In Xbox history, but I never really played it" },
   "classic-persona-4": { "coverSearch": "Shin Megami Tensei: Persona 4", "rating": 5 },
-  "persona-3-portable": { "coverSearch": "Shin Megami Tensei: Persona 3 Portable", "rating": 3 },
+  "persona-3-portable": { "coverSearch": "Shin Megami Tensei: Persona 3 Portable", "rating": 3, "alsoOn": ["PSP"] },
   "classic-persona-3-portable": { "coverSearch": "Shin Megami Tensei: Persona 3 Portable" },
   "final-fantasy-xiii": { "hidden": true, "notes": "Moved to the classics, with the rest of the trilogy" },
   "final-fantasy-xiii-2": { "hidden": true, "notes": "Moved to the classics, with the rest of the trilogy" },

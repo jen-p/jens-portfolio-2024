@@ -53,6 +53,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .bar > div{height:100%;background:var(--accent)}
 .chips{display:flex;gap:4px;flex-wrap:wrap}
 .chip{font-family:var(--mono);font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid currentColor}
+.chip.also{color:var(--dim);border-style:dashed}
 .stars{color:var(--accent);letter-spacing:.1em;font-size:14px}
 /* rating mode (local edit server only) */
 .stars.rate{display:flex;gap:2px;letter-spacing:0}
@@ -331,8 +332,12 @@ function renderGrid() {
       g.lastPlayed ? el('span', { textContent: `last ${fmtDate(g.lastPlayed)}` })
         : g.released ? el('span', { textContent: `released ${fmtDate(g.released)}`, title: 'No last-played date: sorted by when it came out' }) : null,
     ]);
-    const chips = el('div', { className: 'chips' }, g.platforms.map((p) =>
-      el('span', { className: 'chip', textContent: PLATFORM_NAMES[p] ?? p, style: `color:var(--${p}, var(--dim))` })));
+    const chips = el('div', { className: 'chips' }, [
+      ...g.platforms.map((p) =>
+        el('span', { className: 'chip', textContent: PLATFORM_NAMES[p] ?? p, style: `color:var(--${p}, var(--dim))` })),
+      // "alsoOn" in overrides.json: consoles it was also played on, with no hours counted here.
+      ...(g.alsoOn ?? []).map((name) => el('span', { className: 'chip also', textContent: name, title: `Also played on ${name}` })),
+    ]);
     const stars = renderStars(g);
     const notes = g.notes ? el('p', { className: 'notes', textContent: g.notes }) : null;
     return el('li', { className: 'game' }, [cover, el('div', { className: 'title', textContent: g.title }), bar, meta, stars, chips, notes]);

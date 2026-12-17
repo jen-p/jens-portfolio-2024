@@ -5,7 +5,7 @@
 // matched by title with edition suffixes removed, or by the store ids GOG lists.
 // overrides.json is keyed by the entry's id (printed below and in games.json):
 //   "the-witcher-3-wild-hunt": { "rating": 5, "notes": "..." }
-// Any field can be set: title, rating, notes, hidden, unlisted, played, playtimeMinutes,
+// Any field can be set: title, rating, notes, hidden, unlisted, alsoOn, played, playtimeMinutes,
 // lastPlayed, cover. Use "sameAs": "<other id>" to merge entries the titles miss.
 import fs from 'node:fs';
 import path from 'node:path';
