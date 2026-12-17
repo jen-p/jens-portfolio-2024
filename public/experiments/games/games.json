@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T15:30:33.226Z",
+  "builtAt": "2026-12-17T15:36:59.800Z",
   "games": [
     {
       "id": "animal-crossing-new-horizons",
@@ -3186,6 +3186,26 @@
       "notes": null
     },
     {
+      "id": "classic-animal-crossing-new-leaf",
+      "title": "Animal Crossing: New Leaf",
+      "console": "3DS",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-animal-crossing-new-leaf.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-animal-crossing-wild-world",
+      "title": "Animal Crossing: Wild World",
+      "console": "DS",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-animal-crossing-wild-world.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
       "id": "classic-final-fantasy-xiii",
       "title": "Final Fantasy XIII",
       "console": "Xbox 360",
@@ -3346,6 +3366,16 @@
       "notes": "All of them"
     },
     {
+      "id": "classic-the-legend-of-zelda-a-link-between-worlds",
+      "title": "The Legend of Zelda: A Link Between Worlds",
+      "console": "3DS",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-the-legend-of-zelda-a-link-between-worlds.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
       "id": "classic-the-legend-of-zelda-a-link-to-the-past",
       "title": "The Legend of Zelda: A Link to the Past",
       "console": "SNES",
@@ -3356,12 +3386,42 @@
       "notes": null
     },
     {
+      "id": "classic-the-legend-of-zelda-four-swords",
+      "title": "The Legend of Zelda: Four Swords",
+      "console": "Game Boy Advance",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-the-legend-of-zelda-four-swords.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
       "id": "classic-the-legend-of-zelda-link-s-awakening",
       "title": "The Legend of Zelda: Link's Awakening",
       "console": "Game Boy",
       "amount": "some",
       "years": null,
       "cover": "covers/art-classic-the-legend-of-zelda-link-s-awakening.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-the-legend-of-zelda-phantom-hourglass",
+      "title": "The Legend of Zelda: Phantom Hourglass",
+      "console": "DS",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-the-legend-of-zelda-phantom-hourglass.jpg",
+      "rating": null,
+      "notes": null
+    },
+    {
+      "id": "classic-the-legend-of-zelda-the-minish-cap",
+      "title": "The Legend of Zelda: The Minish Cap",
+      "console": "Game Boy Advance",
+      "amount": "some",
+      "years": null,
+      "cover": "covers/art-classic-the-legend-of-zelda-the-minish-cap.jpg",
       "rating": null,
       "notes": null
     },
@@ -3712,6 +3772,31 @@
       ]
     },
     {
+      "name": "Animal Crossing",
+      "playtimeMinutes": 51300,
+      "games": [
+        {
+          "id": "animal-crossing-new-horizons",
+          "title": "Animal Crossing: New Horizons",
+          "playtimeMinutes": 51300
+        }
+      ],
+      "classics": [
+        {
+          "id": "classic-animal-crossing-new-leaf",
+          "title": "Animal Crossing: New Leaf"
+        },
+        {
+          "id": "classic-animal-crossing-wild-world",
+          "title": "Animal Crossing: Wild World"
+        },
+        {
+          "id": "classic-animal-crossing-city-folk",
+          "title": "Animal Crossing: City Folk"
+        }
+      ]
+    },
+    {
       "name": "Monster Hunter",
       "playtimeMinutes": 47319,
       "games": [
@@ -3792,12 +3877,28 @@
       ],
       "classics": [
         {
+          "id": "classic-the-legend-of-zelda-a-link-between-worlds",
+          "title": "The Legend of Zelda: A Link Between Worlds"
+        },
+        {
           "id": "classic-the-legend-of-zelda-a-link-to-the-past",
           "title": "The Legend of Zelda: A Link to the Past"
         },
         {
+          "id": "classic-the-legend-of-zelda-four-swords",
+          "title": "The Legend of Zelda: Four Swords"
+        },
+        {
           "id": "classic-the-legend-of-zelda-link-s-awakening",
           "title": "The Legend of Zelda: Link's Awakening"
+        },
+        {
+          "id": "classic-the-legend-of-zelda-phantom-hourglass",
+          "title": "The Legend of Zelda: Phantom Hourglass"
+        },
+        {
+          "id": "classic-the-legend-of-zelda-the-minish-cap",
+          "title": "The Legend of Zelda: The Minish Cap"
         },
         {
           "id": "classic-the-legend-of-zelda-spirit-tracks",
