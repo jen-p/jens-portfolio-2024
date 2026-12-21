@@ -11,9 +11,11 @@ const Whoami = () => (
       <div className="content">
         <h1>Who am I?</h1>
         <div className="blurb section">
-          <p>I'm Jennifer Patel, a Boston-based product designer with 14 years of experience leading UX and transforming complex challenges into intuitive solutions across healthcare, AI, government, and enterprise sectors, creating usable and beautiful designs for humans. I have a passion for creating solutions to advance medical science, improve access to care, and to keep pushing for social equality and global good.</p>
-          <p>With BFA in New Media Design & Imaging from the Rochester Institute of Technology, I've been designing for enterprise and healthcare at GoInvo since 2011. I've covered projects in all aspects, from user and domain research, project management, ideation, pixels, prototypes, user testing, facilitating workshops, and guiding as well as contributing to development and production, ranging from small homegrown efforts to larger systems in corporate healthcare.</p>
-          <p>Outside the office, you’ll usually find me curled up with a good mystery, fantasy, or sci fi novel, working up a crochet project, or chasing my cats off my keyboard. I love immersive worlds—whether it’s through gaming, writing stories, or rewatching Star Trek and Doctor Who. I’m always up for a good plot twist.</p>
+          <p>I'm Jennifer Patel, a Boston-based product designer with 15 years of experience leading UX and transforming complex challenges into intuitive solutions across healthcare, AI, government, and enterprise sectors, creating usable and beautiful designs for humans. I have a passion for creating solutions to advance medical science, improve access to care, and to keep pushing for social equality and global good.</p>
+          <p>I'm currently a UX design lead at athenahealth, working on tools that help healthcare organizations exchange information more effectively. I lead design from end to end, conducting research and testing to inform design decisions, mapping workflows, and delivering designs to production.</p>
+          <p>Before that, I was at GoInvo, designing for healthcare, government, and enterprise clients. I've covered projects in all aspects, from user and domain research, project management, ideation, pixels, prototypes, user testing, facilitating workshops, and guiding as well as contributing to development and production, ranging from small homegrown efforts to larger systems in corporate healthcare.</p>
+          <p></p>
+          <p>Outside the office, you’ll usually find me curled up with a good mystery, fantasy, or sci fi novel, working up a crochet project, or chasing my cats off my keyboard. I love experiencing stories- whether it’s through reading gaming, writing my own stories, or rewatching Star Trek and Doctor Who. </p>
         </div>
 
         <div className="flex-container">
@@ -29,6 +31,7 @@ const Whoami = () => (
           <div className="skills section one-col">
             <h2>Skills</h2>
             <ul className="two-col-list">
+              <li>AI product design</li>
               <li>Usability research</li>
               <li>Product research</li>
               <li>Product Architecture</li>
@@ -59,7 +62,7 @@ const Whoami = () => (
                 </p>
               </div>
               <div className="pub-item">
-                <h4><a href="https://goinvo.com/vision/patient-centered-consent/">A Guide to Patient-Centered</a></h4>
+                <h4><a href="https://goinvo.com/vision/patient-centered-consent/">A Guide to Patient-Centered Consent</a></h4>
                 <p><em>Feb 2020, co-author</em>
                   <br />Sharon Lee
                   <br />Jen Patel
@@ -99,6 +102,7 @@ const Whoami = () => (
         <div className="flex-container">
           <div className="edu section one-col">
             <h2>Education</h2>
+            <p>AI product design certification</p>
             <p>2007 - 2011 BFA 
               <br />New Media Design & Imaging, 
               <br />Rochester Institute of Technology
@@ -106,13 +110,6 @@ const Whoami = () => (
             <p>I'm always learning new things every day, and with every project.</p>
           </div>
 
-          <div className="contact-socials section one-col">
-            <h2>Find me online</h2>
-            <ul className="no-list-style">
-              <li><a href="www.linkedin.com\in\jennifer-patel-sobus"><span className="icon linkedin"></span>LinkedIn</a></li>
-              <li><a href="https://github.com/jen-p"><span className="icon github"></span>GitHub</a></li>
-            </ul>
-          </div>
         </div>
 
       </div>
