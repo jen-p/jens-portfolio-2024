@@ -1,3 +1,5 @@
+@use 'variables' as *;
+
 .whoami {
     margin-top: 80px;
 }
@@ -17,22 +19,68 @@
   }
 }
 
-.pub {
-  .pub-item {
-    h4 {
-      margin-bottom: 0;
-    }
-    p {
-      margin-top: 0;
-    }
-  }
-}
-
 .contact-socials {
   .icon {
     width: 24px;
     height: 24px;
     margin-right: 10px;
     margin-bottom: -5px;
+  }
+}
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px 32px;
+  @media only screen and (max-width: $bp-small) {
+    grid-template-columns: 1fr;
+  }
+  h3 {
+    font-family: $font-family;
+    font-size: $fs-sm;
+    line-height: $lh-sm;
+    font-weight: $fw-bold;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: $teal;
+    margin: 0 0 8px;
+  }
+  li {
+    margin-bottom: 4px;
+  }
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 6px 0 rgba(24, 24, 24, 0.15);
+  padding: 24px;
+  h3 {
+    font-family: $font-family;
+    font-size: $fs-base;
+    line-height: $lh-base;
+    font-weight: $fw-bold;
+    margin: 0 0 8px;
+  }
+  p {
+    margin: 0 0 8px;
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  .card__meta {
+    color: $gray;
+    font-size: $fs-sm;
+  }
+  .card__body {
+    font-size: $fs-sm;
+    line-height: $lh-sm;
   }
 }
