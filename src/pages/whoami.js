@@ -5,6 +5,57 @@ import Image from 'next/image'
 import styles from "../styles/main.scss"
 import Layout from '../components/layout'
 
+const skillGroups = [
+  { title: 'Research & strategy', skills: ['Usability research', 'Product research', 'Product architecture', 'Journey mapping'] },
+  { title: 'Design', skills: ['AI product design', 'Product design', 'Interface design', 'Prototyping', 'Figma', 'Adobe Design Suite'] },
+  { title: 'Code', skills: ['HTML5', 'CSS, LESS, SCSS', 'Some JS, jQuery, React.js'] },
+  { title: 'Leadership', skills: ['Project management', 'Studio management'] },
+]
+
+const publications = [
+  {
+    title: 'Physician Burnout',
+    link: 'https://goinvo.com/vision/physician-burnout/',
+    date: 'May 2020',
+    role: 'Co-author',
+    authors: ['Meghana Karande', 'Jen Patel'],
+  },
+  {
+    title: 'A Guide to Patient-Centered Consent',
+    link: 'https://goinvo.com/vision/patient-centered-consent/',
+    date: 'Feb 2020',
+    role: 'Co-author',
+    authors: ['Sharon Lee', 'Jen Patel'],
+  },
+  {
+    title: 'It’s Time for Open Source Healthcare',
+    link: 'https://designmuseumfoundation.org/open-source-healthcare/',
+    date: 'Summer 2019',
+    role: 'Co-author',
+    authors: ['Juhan Sonin', 'Jon Follett', 'Jen Patel'],
+  },
+  {
+    title: 'Loneliness in Our Human Code',
+    link: 'https://goinvo.com/vision/loneliness-in-our-human-code/',
+    date: 'Nov 2018',
+    role: 'Editor',
+    authors: ['Vanessa Li', 'Jen Patel'],
+  },
+  {
+    title: 'Inspired EHRs: Designing for Clinicians',
+    link: 'http://inspiredehrs.org/',
+    date: 'Fall 2015',
+    role: 'Co-author, designer, engineer',
+    extra: { label: 'JAMIA paper', link: 'https://academic.oup.com/jamia/article/26/2/95/5260829' },
+    authors: ['Jeffery L Belden', 'Richelle J Koopman', 'Catherine Plaisant', 'Joi L Moore', 'Jennifer Patel', 'Nathan J Lowrance', 'Andrew Hutson', 'Suzanne A Boren'],
+  },
+]
+
+const education = [
+  { title: 'AI Product Design Certification', issuer: 'ELVTR', date: '2025' },
+  { title: 'BFA, New Media Design & Imaging', issuer: 'Rochester Institute of Technology', date: '2007 – 2011' },
+]
+
 const Whoami = () => (
   <Layout>
     <div className="whoami container">
@@ -30,86 +81,46 @@ const Whoami = () => (
 
           <div className="skills section one-col">
             <h2>Skills</h2>
-            <ul className="two-col-list">
-              <li>AI product design</li>
-              <li>Usability research</li>
-              <li>Product research</li>
-              <li>Product Architecture</li>
-              <li>Journey mapping</li>
-              <li>Product design</li>
-              <li>Interface design</li>
-              <li>Prototyping</li>
-              <li>Figma</li>
-              <li>Adobe Design Suite</li>
-              <li>HTML5</li>
-              <li>CSS, LESS, SCSS</li>
-              <li>Some JS, JQuery, React.js</li>
-              <li>Project management</li>
-              <li>Studio management</li>
-            </ul>
+            <div className="skill-groups">
+              {skillGroups.map((group) => (
+                <div className="skill-group" key={group.title}>
+                  <h3>{group.title}</h3>
+                  <ul>
+                    {group.skills.map((skill) => <li key={skill}>{skill}</li>)}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
 
         <div className="pub section">
           <h2>Publications</h2>
-          <div className="flex-container">
-            <div className="one-col">
-              <div className="pub-item">
-                <h4 className="margin-top--none"><a href="https://goinvo.com/vision/physician-burnout/">Physician Burnout</a></h4>
-                <p><em>May 2020, co-author</em>
-                  <br />Meghana Karande
-                  <br />Jen Patel
-                </p>
+          <div className="card-grid">
+            {publications.map((pub) => (
+              <div className="card" key={pub.title}>
+                <h3><a href={pub.link}>{pub.title}</a></h3>
+                <p className="card__meta">{pub.date} · {pub.role}</p>
+                {pub.extra && <p className="card__extra"><a href={pub.extra.link}>{pub.extra.label}</a></p>}
+                <p className="card__body">{pub.authors.join(', ')}</p>
               </div>
-              <div className="pub-item">
-                <h4><a href="https://goinvo.com/vision/patient-centered-consent/">A Guide to Patient-Centered Consent</a></h4>
-                <p><em>Feb 2020, co-author</em>
-                  <br />Sharon Lee
-                  <br />Jen Patel
-                </p>
-              </div>
-              <div className="pub-item">
-                <h4><a href="https://designmuseumfoundation.org/open-source-healthcare/">It’s Time for Open Source Healthcare</a></h4>
-                <p><em>Summer 2019, co-author</em>
-                  <br />Juhan Sonin
-                  <br />Jon Follett
-                  <br />Jen Patel
-                </p>
-              </div>
-            </div>
-            <div className="one-col">
-              <div className="pub-item">
-                <h4  className="margin-top--none"><a href="https://goinvo.com/vision/loneliness-in-our-human-code/">Loneliness in Our Human Code</a></h4>
-                <p><em>Nov 2018, editor</em>
-                  <br />Vanessa Li
-                  <br />Jen Patel
-                </p>
-              </div>
-              <div className="pub-item">
-                <h4><a href="inspiredEHRs.org">Inspired EHRS: Designing for Clinicians</a></h4>
-                <p><a href="https://academic.oup.com/jamia/article/26/2/95/5260829">JAMIA paper</a>
-                  <br /><em>Fall 2015, co-author, designer, engineer</em>
-                  <br />Jeffery L Belden, Richelle J Koopman
-                  <br />Catherine Plaisant, Joi L Moore,
-                  <br />Jennifer Patel, Nathan J Lowrance,
-                  <br />Andrew Hutson, Suzanne A Boren
-                </p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
 
-        <div className="flex-container">
-          <div className="edu section one-col">
-            <h2>Education</h2>
-            <p>AI product design certification</p>
-            <p>2007 - 2011 BFA 
-              <br />New Media Design & Imaging, 
-              <br />Rochester Institute of Technology
-            </p>
-            <p>I'm always learning new things every day, and with every project.</p>
+        <div className="edu section">
+          <h2>Education</h2>
+          <p>I'm always learning new things every day, and with every project.</p>
+          <div className="card-grid">
+            {education.map((item) => (
+              <div className="card" key={item.title}>
+                <h3>{item.title}</h3>
+                <p className="card__body">{item.issuer}</p>
+                <p className="card__meta">{item.date}</p>
+              </div>
+            ))}
           </div>
-
+          
         </div>
 
       </div>
