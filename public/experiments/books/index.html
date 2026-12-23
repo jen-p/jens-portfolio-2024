@@ -50,7 +50,10 @@ select{padding-right:28px;appearance:none;background:url("data:image/svg+xml,%3C
 select option{background:var(--panel)}
 button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
 button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.count{margin-left:auto;color:var(--dim)}
+.result-stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:18px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.result-stats .num{display:block;font-family:var(--display);font-size:clamp(22px,3vw,28px);font-weight:800;letter-spacing:0;text-transform:none;color:var(--text);font-variant-numeric:tabular-nums;line-height:1.1}
+.result-stats .num.name{font-size:clamp(17px,2.2vw,20px);line-height:1.45}
+.result-stats .note{flex-basis:100%;text-transform:none;letter-spacing:0;font-size:12.5px}
 .examples{font-family:var(--mono);font-size:12.5px;color:var(--dim);margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .examples button{font-size:12.5px;padding:3px 10px;border-style:dashed;color:var(--dim)}
 .examples button:hover{color:var(--text);border-color:var(--text)}
@@ -91,7 +94,7 @@ footer a{color:var(--dim)}
 @media (max-width:560px){
   .book{grid-template-columns:56px 1fr;gap:14px}
   .title{font-size:18px}
-  .count{margin-left:0;width:100%}
+  .result-stats{gap:10px 20px}
 }
 </style>
 </head>
@@ -120,9 +123,9 @@ footer a{color:var(--dim)}
         <button type="button" data-sort="rating" aria-pressed="false">Rating</button>
         <button type="button" data-sort="title" aria-pressed="false">A–Z</button>
       </div>
-      <span class="count" id="count" role="status" aria-live="polite"></span>
     </div>
   </div>
+  <div class="result-stats" id="result-stats" role="status" aria-live="polite"></div>
   <p class="examples" id="examples"><span>Try</span></p>
 
   <ol class="results" id="results"></ol>
@@ -365,14 +368,41 @@ function render() {
   const shown = list.slice(0, state.shown);
   $('results').replaceChildren(...shown.map((b) => renderBook(b, matches.get(b.id))));
   const q = state.query.trim();
-  $('count').textContent = q || state.year
-    ? `${list.length.toLocaleString()} ${list.length === 1 ? 'book' : 'books'}${loose ? ' matching some words' : ''}`
-    : '';
+  renderResultStats(list, loose);
   $('empty').hidden = list.length > 0;
   $('empty').textContent = q ? `Nothing matches “${q}”${state.year ? ` in ${state.year}` : ''}. Try fewer or different words.` : 'No books read that year.';
   const left = list.length - shown.length;
   $('show-more').hidden = left <= 0;
   $('show-more').textContent = `Show ${Math.min(left, PAGE)} more of ${left.toLocaleString()}`;
+}
+
+// Totals for whatever the search and year filter show. With a year picked, pages and rereads
+// count only that year's reads; a reread is any read after a book's first.
+function renderResultStats(list, loose) {
+  const box = $('result-stats');
+  if (!list.length) return box.replaceChildren();
+  const readsIn = (b) => (state.year ? b.reads.filter((r) => r.end.startsWith(state.year)).length || 1 : Math.max(b.reads.length, b.readCount ?? 1, 1));
+  const pages = list.reduce((n, b) => n + (b.pages ?? 0) * readsIn(b), 0);
+  const rereadsOf = (b) =>
+    state.year ? b.reads.slice(0, -1).filter((r) => r.end.startsWith(state.year)).length : Math.max(b.reads.length, b.readCount ?? 1, 1) - 1;
+  const rated = list.filter((b) => b.rating);
+  const average = rated.length ? rated.reduce((n, b) => n + b.rating, 0) / rated.length : null;
+  const rereads = list.reduce((n, b) => n + rereadsOf(b), 0);
+  const byAuthor = new Map();
+  for (const b of list) byAuthor.set(b.author, (byAuthor.get(b.author) ?? 0) + 1);
+  const [topAuthor, topCount] = [...byAuthor].sort((a, b) => b[1] - a[1])[0];
+
+  const stat = (num, label, name) => el('div', {}, el('span', { className: name ? 'num name' : 'num', textContent: num }), label);
+  const scope = state.year ? ` in ${state.year}` : '';
+  const stats = [
+    stat(list.length.toLocaleString(), `${list.length === 1 ? 'book' : 'books'}${scope}`),
+    pages ? stat(pages.toLocaleString(), 'pages') : null,
+    average ? stat(`${average.toFixed(1)}★`, 'average rating') : null,
+    rereads > 0 ? stat(rereads.toLocaleString(), rereads === 1 ? 'reread' : 'rereads') : null,
+    topCount > 1 ? stat(topAuthor, `most read · ${topCount} books`, true) : null,
+    loose ? el('div', { className: 'note', textContent: 'No book has every word, so these match some of them.' }) : null,
+  ];
+  box.replaceChildren(...stats.filter(Boolean));
 }
 
 // The query and filters live in the URL, so a search can be bookmarked or shared.
