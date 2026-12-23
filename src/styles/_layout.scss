@@ -73,28 +73,135 @@ header {
 	.header-wrapper {
 		display: flex;
 		justify-content: space-between;
-	}
-	.name, .header-nav {
-		display: inline-block;
+		align-items: center;
+		height: 100%;
 	}
 	.name {
 		font-family: $font-title;
-		padding-top:10px;
 		a, a:visited, a:hover {
 			text-decoration: none;
 			color: $gray;
 		}
 	}
 	.header-nav {
-    	padding: 10px 0 10px 18px;
-		text-align: right;
+		display: flex;
+		align-items: center;
+		padding-left: 18px;
 		a {
 			padding: 9px 0;
 			margin-left: 25px;
 			text-decoration: none;
 			font-weight: $fw-bold;
 		}
-  }
+	}
+	// Switch: 44px tall tap area around a 52x28 track.
+	.theme-toggle {
+		height: 44px;
+		margin-left: 22px;
+		display: flex;
+		align-items: center;
+		padding: 0 2px;
+		border: 0;
+		border-radius: 999px;
+		background: transparent;
+		color: $purple;
+		cursor: pointer;
+		&:focus-visible {
+			outline: 2px solid $teal;
+			outline-offset: 0;
+		}
+	}
+	.theme-toggle__track {
+		position: relative;
+		display: block;
+		width: 52px;
+		height: 28px;
+		box-sizing: border-box;
+		border-radius: 999px;
+		border: 1px solid $outline;
+		background: $bg-light;
+		transition: background-color .3s ease, border-color .3s ease;
+	}
+	.theme-toggle:hover .theme-toggle__track {
+		border-color: $purple;
+	}
+	.theme-toggle__knob {
+		position: absolute;
+		top: 2px;
+		left: 2px;
+		width: 22px;
+		height: 22px;
+		border-radius: 50%;
+		background: $purple;
+		color: $bg-lighter;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		transition: transform .3s ease, background-color .3s ease;
+		view-transition-name: theme-knob;
+		@at-root .theme-vt & {
+			transition: none;
+		}
+		svg {
+			display: block;
+		}
+	}
+	.theme-toggle:hover .theme-toggle__knob {
+		background: $purple-hover;
+	}
+	.theme-toggle__moon {
+		display: none !important;
+	}
+	@at-root [data-theme="dark"] {
+		.theme-toggle__knob {
+			transform: translateX(24px);
+		}
+		.theme-toggle__sun {
+			display: none !important;
+		}
+		.theme-toggle__moon {
+			display: block !important;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.theme-toggle__track,
+		.theme-toggle__knob {
+			transition: none;
+		}
+	}
+	// Phones: tighter so the toggle fits beside the three links.
+	@media only screen and (max-width: $bp-medium) {
+		.header-wrapper {
+			padding: 0 16px;
+		}
+		.name {
+			font-size: $fs-sm;
+			line-height: $lh-sm;
+		}
+		.header-nav {
+			padding-left: 8px;
+			a {
+				margin-left: 14px;
+				font-size: $fs-sm;
+				white-space: nowrap;
+			}
+		}
+		.theme-toggle {
+			margin-left: 12px;
+		}
+	}
+	@media only screen and (max-width: $bp-small) {
+		.header-wrapper {
+			padding: 0 12px;
+		}
+		.header-nav a {
+			margin-left: 9px;
+		}
+		.theme-toggle {
+			margin-left: 6px;
+			padding: 0;
+		}
+	}
 }
 
 footer {
@@ -152,8 +259,15 @@ hr {
 }
 
 img {
+	filter: var(--img-filter);
 	.w-full {}
 	.h-full {}
+}
+// The book and game experiments' cards already have dark backgrounds; dimming them would sink them into the page.
+.projectCard.reading-2026, .projectCard.books, .projectCard.games {
+	img {
+		filter: none;
+	}
 }
 
 .inline-block {

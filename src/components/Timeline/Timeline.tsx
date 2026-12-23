@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState, useRef, useEffect } from 'react';
-import Header from '../header';
 import './Timeline.css';
 
 interface TimelineDate {
@@ -97,7 +96,11 @@ const Timeline: React.FC = () => {
 
   return (
     <div className="timeline-main">
-      <Header />
+      <nav className="sitenav" aria-label="Site">
+        <a href="/">← Portfolio</a>
+        <span className="sep" aria-hidden="true">·</span>
+        <a href="/experiments/">Experiments</a>
+      </nav>
     
         <div className="timeline-modern" role="region" aria-label="Project timeline">
           <div className="timeline-header">

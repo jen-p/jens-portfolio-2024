@@ -1,6 +1,7 @@
 import React from 'react'
 import PropTypes from 'prop-types'
 import Link from 'next/link'
+import ThemeToggle from './themeToggle'
 //import Logo from '../assets/images/logo.inline.svg'
 
 const Header = () => {
@@ -20,6 +21,7 @@ const Header = () => {
             {navItems.map(navItem => {
               return (
                 <Link
+                  key={navItem.link}
                   href={navItem.link}
                   className={`header-nav__link ${navItem.class}`}
                 >
@@ -27,6 +29,7 @@ const Header = () => {
                 </Link>
               )
             })}
+            <ThemeToggle />
           </div>
 
         </div>

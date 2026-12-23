@@ -27,7 +27,8 @@
     .projectCard {
 		display: flex;
 		flex-direction: row;
-		box-shadow: 0 6px 6px 0 rgba(24,24,24,0.15);
+		background: var(--c-card);
+		box-shadow: 0 0 0 1px var(--c-card-ring), 0 6px 6px 0 rgba(24,24,24,0.15);
      	border-radius: 15px;
 		overflow: hidden;
 		padding: 0;

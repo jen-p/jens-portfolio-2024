@@ -1,17 +1,109 @@
-//colors
-$not-black: #181818;
-$gray: #8F8F8F;
-$purple: #895A9D;
-$teal: #198597;
-$light-teal: #E1F9FA;
-$light-teal2: #D3F1F8;
-$light-purple: #E6DCEA;
-$light-purple2: #EEEDFF;
-$light-blue: #E6F0FF;
-$gray-border: #C4C4C4;
-$bg-light: #F4F4F4;
-$bg-lighter: #FAFAFA;
+//colors: each one has a light value and a dark value, set as CSS custom
+//properties below. Dark comes from the "Portfolio dark mode" palette on
+//the design canvas.
+$not-black: var(--c-text);
+$heading: var(--c-heading);
+$gray: var(--c-muted);
+$purple: var(--c-link);
+$purple-hover: var(--c-link-hover);
+$teal: var(--c-accent);
+$light-teal: var(--c-cyan);
+$light-teal2: var(--c-aqua);
+$light-purple: var(--c-lilac);
+$light-purple2: var(--c-lavender);
+$light-blue: var(--c-blue);
+$gray-border: var(--c-divider);
+$outline: var(--c-outline);
+$bg-light: var(--c-raised);
+$bg-lighter: var(--c-page);
+$white: var(--c-cyan-raised);
 $accent: #54D6FF;
+
+@mixin light-tokens {
+  color-scheme: light;
+  --c-page: #FAFAFA;
+  --c-raised: #F4F4F4;
+  --c-text: #181818;
+  --c-heading: #181818;
+  --c-muted: #6B6B6B;      // was #8F8F8F (3.1:1), now 5.1:1
+  --c-link: #7F5494;       // was #895A9D, now 5.6:1
+  --c-link-hover: #7F5494;
+  --c-accent: #198597;
+  --c-outline: #8F8F8F;
+  --c-divider: #C4C4C4;
+  --c-lavender: #EEEDFF;
+  --c-lilac: #E6DCEA;
+  --c-blue: #E6F0FF;
+  --c-aqua: #D3F1F8;
+  --c-cyan: #E1F9FA;
+  --c-cyan-raised: #FFFFFF;
+  --c-tasks: #CBEFFB;
+  --c-card: transparent;       // light cards keep their drop shadow alone
+  --c-card-ring: transparent;
+  --img-filter: none;
+}
+
+@mixin dark-tokens {
+  color-scheme: dark;
+  --c-page: #121219;
+  --c-raised: #1B1B23;
+  --c-text: #D2D1DC;
+  --c-heading: #F0EFF5;
+  --c-muted: #A9A9B7;
+  --c-link: #D1A7EC;
+  --c-link-hover: #E4C8F6;
+  --c-accent: #4CC1CD;
+  --c-outline: #7F7E92;
+  --c-divider: #3C3C48;
+  --c-lavender: #2A2542;
+  --c-lilac: #352A3F;      // not on the canvas: button hover and the short bar
+  --c-blue: #1D2A42;
+  --c-aqua: #0E2F39;
+  --c-cyan: #0F3031;
+  --c-cyan-raised: #204244;
+  --c-tasks: #0E2F39;
+  --c-card: #1E1E29;           // lifts cards whose images have dark backgrounds off the page
+  --c-card-ring: #3A3A48;
+  --img-filter: brightness(0.9); // takes the glare off bright images on the dark page
+}
+
+// Light by default. The script in pages/_document.js sets data-theme on
+// <html> before first paint, from a saved choice or the system setting.
+:root {
+  @include light-tokens;
+}
+
+[data-theme="dark"] {
+  @include dark-tokens;
+}
+
+// Without JavaScript, still follow the system setting.
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    @include dark-tokens;
+  }
+}
+
+// Crossfade when the theme changes (see components/themeToggle.js).
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 600ms;
+  animation-timing-function: ease-in-out;
+}
+
+// The switch's knob slides on its own while the page fades.
+::view-transition-group(theme-knob) {
+  animation-duration: 400ms;
+  animation-timing-function: ease-in-out;
+}
+
+// Always print in light.
+@media print {
+  :root,
+  :root[data-theme] {
+    @include light-tokens;
+  }
+}
 
 //breakpoints
 $bp-small: 420px;

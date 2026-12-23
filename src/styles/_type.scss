@@ -8,6 +8,7 @@ body {
 }
 
 h1, h2, h3 {
+  color: $heading;
   font-family: $font-title;
   font-weight: $fw-light;
 }
@@ -70,7 +71,7 @@ a, a:visited {
       background: $light-purple;
     }
     &.button-white {
-      background-color: #fff;
+      background-color: $white;
       border: none;
       color: $not-black;
       &:hover {
