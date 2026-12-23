@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jen's Bookshelf Search</title>
+<meta name="description" content="Search every book Jen has read by title, author, or what it was about, and see when she read it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400;1,6..72,600&family=DM+Mono:wght@400;500&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/minisearch@7.3.0/dist/umd/index.min.js"></script>
+<style>
+/* Data comes from books.json, built by scripts/books/build.mjs. Colors match the reading-2026 page. */
+:root{
+  --bg:#2b1437; --panel:#3d1f4d; --text:#fbf7ff; --dim:rgba(251,247,255,.72); --hair:rgba(251,247,255,.18);
+  --accent:#f4b23e; --rose:#f2899a; --teal:#7fb7be;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--display);line-height:1.4}
+.wrap{max-width:920px;margin:0 auto;padding:clamp(72px,8vw,96px) 16px 80px}
+/* mini floating menu back to the portfolio, as on the reading and games pages */
+.sitenav{position:fixed;top:max(12px,env(safe-area-inset-top));left:12px;z-index:10;display:flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(43,20,55,.85);border:1px solid var(--hair);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.sitenav a{color:var(--text);text-decoration:none;padding:7px 12px;border-radius:999px}
+.sitenav a:hover{background:rgba(251,247,255,.12)}
+.sitenav a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.sitenav .sep{color:var(--dim)}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+h1{font-size:clamp(40px,8vw,88px);font-weight:800;line-height:.94;letter-spacing:-.02em;margin:10px 0 0;text-wrap:balance}
+h1 span{color:var(--accent)}
+.lede{font-family:var(--serif);font-size:clamp(19px,2.4vw,23px);color:var(--dim);margin:18px 0 0;max-width:52ch}
+.stats{display:flex;flex-wrap:wrap;gap:16px 40px;margin:28px 0 0;padding-top:22px;border-top:1px solid var(--hair)}
+.stat .num{font-size:clamp(28px,4.4vw,44px);font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.stat .label{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:6px}
+
+.finder{position:sticky;top:0;z-index:5;margin:40px -16px 0;padding:14px 16px 12px;background:var(--bg);border-bottom:1px solid var(--hair)}
+.search{position:relative}
+.search input{width:100%;font:inherit;font-size:clamp(18px,2.6vw,22px);color:var(--text);background:var(--panel);border:1px solid var(--hair);border-radius:14px;padding:14px 18px 14px 48px}
+.search input::placeholder{color:var(--dim)}
+.search input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search svg{position:absolute;left:16px;top:50%;translate:0 -50%;color:var(--dim)}
+.controls{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:12px;font-family:var(--mono);font-size:13px}
+.group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.group > span,.controls label{color:var(--dim)}
+button,select{font:inherit;color:var(--text);background:transparent;border:1px solid var(--hair);border-radius:999px;padding:6px 12px;cursor:pointer}
+select{padding-right:28px;appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23fbf7ff' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 11px center}
+select option{background:var(--panel)}
+button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.count{margin-left:auto;color:var(--dim)}
+.examples{font-family:var(--mono);font-size:12.5px;color:var(--dim);margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.examples button{font-size:12.5px;padding:3px 10px;border-style:dashed;color:var(--dim)}
+.examples button:hover{color:var(--text);border-color:var(--text)}
+
+.results{list-style:none;margin:8px 0 0;padding:0}
+.book{display:grid;grid-template-columns:72px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--hair)}
+.cover{aspect-ratio:2/3;border-radius:4px;overflow:hidden;background:var(--panel);position:relative}
+.cover img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
+.cover .fallback{position:absolute;inset:0;display:grid;place-items:center;padding:6px;text-align:center;font-weight:700;font-size:11px;line-height:1.15;background:linear-gradient(160deg,var(--panel),#6e1f3c)}
+.body{min-width:0;display:grid;gap:6px;align-content:start}
+.title{font-weight:700;font-size:20px;line-height:1.15;margin:0}
+.title a{color:inherit;text-decoration:none}
+.title a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.byline{font-family:var(--serif);font-size:17px;color:var(--dim);margin:0}
+.byline .series{font-style:italic}
+.when{font-family:var(--mono);font-size:13px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.when .read{color:var(--accent)}
+.when .reread{color:var(--rose)}
+.when .reading{color:var(--teal)}
+.when .dim{color:var(--dim)}
+.stars{color:var(--accent);letter-spacing:.08em}
+.stars .exact{letter-spacing:0;font-variant-numeric:tabular-nums}
+.desc{font-family:var(--serif);font-size:16.5px;line-height:1.5;margin:4px 0 0;color:rgba(251,247,255,.88)}
+.desc.clamped{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.more{justify-self:start;border:0;padding:0;font-family:var(--mono);font-size:12px;color:var(--dim);text-decoration:underline;text-underline-offset:3px}
+.more:hover{color:var(--text)}
+.review{font-family:var(--serif);font-style:italic;font-size:16px;margin:4px 0 0;padding-left:12px;border-left:2px solid var(--rose);color:var(--dim)}
+.review b{font-family:var(--mono);font-style:normal;font-weight:400;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--rose);display:block;margin-bottom:2px}
+.chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:2px}
+.chip{font-family:var(--mono);font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid var(--hair);color:var(--dim)}
+mark{background:rgba(244,178,62,.28);color:inherit;border-radius:2px;padding:0 1px}
+.why{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.why em{font-style:normal;color:var(--text)}
+.show-more{display:block;margin:28px auto 0;font-family:var(--mono);font-size:13px;padding:8px 18px}
+.empty{font-family:var(--serif);font-size:19px;color:var(--dim);margin:40px 0;text-align:center}
+footer{margin-top:56px;font-family:var(--mono);font-size:12px;color:var(--dim)}
+footer a{color:var(--dim)}
+@media (max-width:560px){
+  .book{grid-template-columns:56px 1fr;gap:14px}
+  .title{font-size:18px}
+  .count{margin-left:0;width:100%}
+}
+</style>
+</head>
+<body>
+<nav class="sitenav" aria-label="Site">
+  <a href="/">← Portfolio</a><span class="sep" aria-hidden="true">·</span><a href="/experiments/">Experiments</a>
+</nav>
+<main class="wrap">
+  <div class="eyebrow">Jen's bookshelf</div>
+  <h1>Every book I've read, <span>by what it was about</span></h1>
+  <p class="lede">For when all I remember is the plot, a character, or roughly when I read it. Search titles, authors, descriptions, subjects and my own notes.</p>
+  <div class="stats" id="stats"></div>
+
+  <div class="finder">
+    <div class="search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="q" placeholder="A heist on a generation ship…" aria-label="Search my books" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="controls">
+      <label for="year">Read in</label>
+      <select id="year"><option value="">Any year</option></select>
+      <div class="group" id="sort" role="group" aria-label="Sort by">
+        <span>Sort</span>
+        <button type="button" data-sort="best" aria-pressed="true">Best match</button>
+        <button type="button" data-sort="recent" aria-pressed="false">Last read</button>
+        <button type="button" data-sort="rating" aria-pressed="false">Rating</button>
+        <button type="button" data-sort="title" aria-pressed="false">A–Z</button>
+      </div>
+      <span class="count" id="count" role="status" aria-live="polite"></span>
+    </div>
+  </div>
+  <p class="examples" id="examples"><span>Try</span></p>
+
+  <ol class="results" id="results"></ol>
+  <p class="empty" id="empty" hidden></p>
+  <button type="button" class="show-more" id="show-more" hidden></button>
+
+  <footer>
+    <span id="built"></span> · <a href="/experiments/reading-2026/index.html">2026, wrapped in pages</a> · <a href="/experiments/">More experiments</a>
+  </footer>
+</main>
+
+<script>
+const PAGE = 40;
+const EXAMPLES = ['dragon riders', 'haunted house', 'time travel', 'heist', 'audiobook 2024', 'reread'];
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const state = { query: '', year: '', sort: 'best', shown: PAGE };
+let books = [];
+let byId = new Map();
+let index;
+
+const $ = (id) => document.getElementById(id);
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children.filter((c) => c != null && c !== false));
+  return node;
+}
+
+// Search ignores case, accents and punctuation: "pokemon" finds "Pokémon", "ya" finds "YA".
+const fold = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const STOP = new Set('a an and the of in on to for with is it its was by at as from that this or my i about book books one where who'.split(' '));
+const lastRead = (b) => b.reads[0]?.end ?? '';
+const readYears = (b) => new Set(b.reads.flatMap((r) => [r.start, r.end]).filter(Boolean).map((d) => d.slice(0, 4)));
+const isAudio = (b) => /audio|audible|mp3|cd/i.test(b.format ?? '');
+
+// Words a query can use that aren't in the text: "audiobook", "reread", "five stars".
+function keywords(b) {
+  const words = [];
+  if (isAudio(b)) words.push('audiobook audio listened');
+  if (b.reads.length > 1 || b.readCount > 1) words.push('reread');
+  if (b.status === 'reading') words.push('currently reading now');
+  if (b.rating >= 5) words.push('five stars favorite');
+  if (/comic|graphic|manga|vol\.|volume/i.test(`${b.title} ${b.format ?? ''} ${(b.subjects ?? []).join(' ')}`)) words.push('comic graphic novel manga');
+  return words.join(' ');
+}
+
+function buildIndex() {
+  index = new MiniSearch({
+    fields: ['title', 'author', 'series', 'description', 'subjects', 'people', 'places', 'shelves', 'review', 'keywords', 'years'],
+    storeFields: [],
+    extractField: (b, field) => {
+      if (field === 'keywords') return keywords(b);
+      if (field === 'years') return [...readYears(b)].join(' ');
+      const v = b[field];
+      return Array.isArray(v) ? v.join(' · ') : v ?? '';
+    },
+    processTerm: (term) => {
+      const t = fold(term).replace(/[^a-z0-9]/g, '');
+      return t && !STOP.has(t) ? t : null;
+    },
+    searchOptions: {
+      boost: { title: 4, series: 3, author: 3, people: 2, subjects: 1.5, shelves: 1.5, review: 1.2, keywords: 2, years: 1.5 },
+      prefix: (term) => term.length > 3,
+      fuzzy: (term) => (term.length > 5 ? 0.2 : false),
+    },
+  });
+  index.addAll(books);
+}
+
+// Every word should match, so "dragon academy" finds books with both. If nothing has every
+// word, fall back to books with most of them, ranked by how well they match.
+function search(query) {
+  let hits = index.search(query, { combineWith: 'AND' });
+  let loose = false;
+  if (!hits.length) {
+    hits = index.search(query, { combineWith: 'OR' });
+    loose = hits.length > 0;
+  }
+  return { hits, loose };
+}
+
+function results() {
+  let list;
+  let matches = new Map();
+  let loose = false;
+  if (state.query.trim()) {
+    const found = search(state.query);
+    loose = found.loose;
+    list = found.hits.map((h) => {
+      matches.set(h.id, h.match);
+      return byId.get(h.id);
+    });
+  } else {
+    list = [...books];
+  }
+  if (state.year) list = list.filter((b) => readYears(b).has(state.year));
+  const sort = state.sort === 'best' && !state.query.trim() ? 'recent' : state.sort;
+  if (sort === 'recent') list.sort((a, b) => lastRead(b).localeCompare(lastRead(a)));
+  if (sort === 'rating') list.sort((a, b) => (b.rating ?? 0) - (a.rating ?? 0) || lastRead(b).localeCompare(lastRead(a)));
+  if (sort === 'title') list.sort((a, b) => a.title.localeCompare(b.title));
+  return { list, matches, loose };
+}
+
+// Highlights matched words, including prefix and fuzzy matches the index found.
+function highlight(text, terms) {
+  if (!terms?.length) return document.createTextNode(text);
+  const frag = document.createDocumentFragment();
+  const re = /[\p{L}\p{N}']+/gu;
+  let last = 0;
+  for (const m of text.matchAll(re)) {
+    const word = fold(m[0]).replace(/[^a-z0-9]/g, '');
+    if (!terms.includes(word)) continue;
+    frag.append(text.slice(last, m.index), el('mark', { textContent: m[0] }));
+    last = m.index + m[0].length;
+  }
+  frag.append(text.slice(last));
+  return frag;
+}
+
+// For a long description, start near the first match so it's visible in the clamped text.
+function excerpt(text, terms) {
+  if (!terms?.length || text.length < 320) return text;
+  const words = [...text.matchAll(/[\p{L}\p{N}']+/gu)];
+  const first = words.find((m) => terms.includes(fold(m[0]).replace(/[^a-z0-9]/g, '')));
+  if (!first || first.index < 160) return text;
+  const start = text.lastIndexOf('. ', first.index - 40);
+  return '…' + text.slice(start > 0 ? start + 2 : first.index - 80);
+}
+
+function formatDate(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return `${MONTHS[m - 1]} ${d}, ${y}`;
+}
+function formatRead(r) {
+  if (!r.start || r.start === r.end) return formatDate(r.end);
+  const [sy, sm] = r.start.split('-');
+  const [ey, em] = r.end.split('-');
+  const startFmt = sy === ey ? `${MONTHS[sm - 1]} ${Number(r.start.slice(8))}` : formatDate(r.start);
+  const endFmt = sy === ey && sm === em ? `${Number(r.end.slice(8))}, ${ey}` : formatDate(r.end);
+  return `${startFmt}–${endFmt}`;
+}
+
+const FIELD_NAMES = { subjects: 'subject', people: 'character', places: 'setting', shelves: 'shelf', review: 'my review', description: 'description', series: 'series', years: 'year read' };
+function renderBook(b, match) {
+  // Words that matched, grouped by which fields they matched in.
+  const terms = match ? Object.keys(match) : [];
+  const termsIn = (field) => terms.filter((t) => match[t].includes(field));
+  const plainFields = new Set(['title', 'author', 'series', 'description', 'review', 'keywords']);
+  const otherHits = match
+    ? [...new Set(Object.values(match).flat())].filter((f) => !plainFields.has(f) && FIELD_NAMES[f])
+    : [];
+
+  const cover = el('div', { className: 'cover' }, el('div', { className: 'fallback', textContent: b.title }));
+  // The edition I shelved, by ISBN, then the work's usual cover (sometimes another language's).
+  const covers = [
+    b.isbn && `https://covers.openlibrary.org/b/isbn/${b.isbn}-M.jpg?default=false`,
+    b.cover && `https://covers.openlibrary.org/b/id/${b.cover}-M.jpg`,
+  ].filter(Boolean);
+  if (covers.length) {
+    const img = el('img', { src: covers.shift(), alt: '', loading: 'lazy', decoding: 'async' });
+    const next = () => (covers.length ? (img.src = covers.shift()) : img.remove());
+    img.addEventListener('load', () => img.naturalWidth > 1 || next());
+    img.addEventListener('error', next);
+    cover.append(img);
+  }
+
+  const titleText = highlight(b.title, termsIn('title'));
+  const title = el('h2', { className: 'title' },
+    b.goodreadsId ? el('a', { href: `https://www.goodreads.com/book/show/${b.goodreadsId}`, rel: 'noopener', target: '_blank' }, titleText) : titleText);
+
+  const byline = el('p', { className: 'byline' }, highlight(b.author, termsIn('author')));
+  if (b.series) byline.append(' · ', el('span', { className: 'series' }, highlight(`${b.series}${b.seriesNumber ? ` #${b.seriesNumber}` : ''}`, termsIn('series'))));
+  if (b.published) byline.append(` · ${b.published}`);
+
+  const when = el('div', { className: 'when' });
+  if (b.status === 'reading') when.append(el('span', { className: 'reading', textContent: 'Reading now' }));
+  b.reads.forEach((r, i) => {
+    when.append(el('span', { className: i === b.reads.length - 1 ? 'read' : 'reread', textContent: `${i === b.reads.length - 1 ? 'Read' : 'Reread'} ${formatRead(r)}` }));
+  });
+  if (!b.reads.length && b.status !== 'reading') when.append(el('span', { className: 'dim', textContent: 'Read, date not logged' }));
+  if (b.readCount > b.reads.length && b.reads.length) when.append(el('span', { className: 'dim', textContent: `${b.readCount} times in all` }));
+  if (b.rating) when.append(renderStars(b.rating));
+  if (isAudio(b)) when.append(el('span', { className: 'dim', textContent: 'Audiobook' }));
+
+  const body = el('div', { className: 'body' }, title, byline, when);
+
+  if (b.description) {
+    const descTerms = termsIn('description');
+    const desc = el('p', { className: 'desc clamped' }, highlight(excerpt(b.description, descTerms), descTerms));
+    body.append(desc);
+    if (b.description.length > 260) {
+      const more = el('button', { type: 'button', className: 'more', textContent: 'More' });
+      more.setAttribute('aria-expanded', 'false');
+      more.addEventListener('click', () => {
+        const open = desc.classList.toggle('clamped') === false;
+        desc.replaceChildren(highlight(open ? b.description : excerpt(b.description, descTerms), descTerms));
+        more.textContent = open ? 'Less' : 'More';
+        more.setAttribute('aria-expanded', String(open));
+      });
+      body.append(more);
+    }
+  }
+  if (b.review) {
+    body.append(el('p', { className: 'review' }, el('b', { textContent: 'My review' }), highlight(b.review.length > 400 ? b.review.slice(0, 400) + '…' : b.review, termsIn('review'))));
+  }
+
+  const chips = el('div', { className: 'chips' });
+  for (const t of b.shelves ?? []) chips.append(el('span', { className: 'chip', textContent: t }));
+  if (chips.childElementCount) body.append(chips);
+
+  // Say why a book matched when it wasn't the visible text: a subject, a character, a tag.
+  const reasons = otherHits
+    .map((f) => [f, [...new Set(termsIn(f).map((t) => findOriginal(b[f], t)).filter(Boolean))]])
+    .filter(([f, words]) => words.length || f === 'years');
+  if (reasons.length) {
+    const why = el('div', { className: 'why' }, 'Matched ');
+    reasons.forEach(([f, words], i) => {
+      why.append(i ? ', ' : '', FIELD_NAMES[f], words.length ? ': ' : '', el('em', { textContent: words.join(', ') }));
+    });
+    body.append(why);
+  }
+  return el('li', { className: 'book' }, cover, body);
+}
+
+// Whole stars, plus the exact number for StoryGraph's quarter stars: ★★★ 3.75.
+function renderStars(rating) {
+  const stars = el('span', { className: 'stars', textContent: '★'.repeat(Math.floor(rating)) });
+  stars.setAttribute('aria-label', `${rating} out of 5`);
+  if (!Number.isInteger(rating)) stars.append(el('span', { className: 'exact', textContent: ` ${rating}` }));
+  return stars;
+}
+
+// The subject or character a matched term came from, e.g. "holden" -> "Jim Holden".
+function findOriginal(value, term) {
+  if (Array.isArray(value)) return value.find((v) => fold(v).replace(/[^a-z0-9 ]/g, '').split(/\s+/).includes(term)) ?? null;
+  return null;
+}
+
+function render() {
+  const { list, matches, loose } = results();
+  const shown = list.slice(0, state.shown);
+  $('results').replaceChildren(...shown.map((b) => renderBook(b, matches.get(b.id))));
+  const q = state.query.trim();
+  $('count').textContent = q || state.year
+    ? `${list.length.toLocaleString()} ${list.length === 1 ? 'book' : 'books'}${loose ? ' matching some words' : ''}`
+    : '';
+  $('empty').hidden = list.length > 0;
+  $('empty').textContent = q ? `Nothing matches “${q}”${state.year ? ` in ${state.year}` : ''}. Try fewer or different words.` : 'No books read that year.';
+  const left = list.length - shown.length;
+  $('show-more').hidden = left <= 0;
+  $('show-more').textContent = `Show ${Math.min(left, PAGE)} more of ${left.toLocaleString()}`;
+}
+
+// The query and filters live in the URL, so a search can be bookmarked or shared.
+function saveUrl() {
+  const params = new URLSearchParams();
+  if (state.query.trim()) params.set('q', state.query.trim());
+  if (state.year) params.set('year', state.year);
+  if (state.sort !== 'best') params.set('sort', state.sort);
+  history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
+}
+
+function setSort(sort) {
+  state.sort = sort;
+  for (const b of $('sort').querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.sort === sort));
+}
+
+function renderStats() {
+  const read = books.filter((b) => b.status === 'read');
+  const years = books.flatMap((b) => [...readYears(b)]).sort();
+  const rereads = books.filter((b) => b.reads.length > 1 || b.readCount > 1).length;
+  const thisYear = String(new Date().getFullYear());
+  const stat = (num, label) => el('div', { className: 'stat' }, el('div', { className: 'num', textContent: num }), el('div', { className: 'label', textContent: label }));
+  $('stats').replaceChildren(
+    stat(read.length.toLocaleString(), 'books read'),
+    stat(books.filter((b) => readYears(b).has(thisYear)).length, `read in ${thisYear}`),
+    stat(rereads, 'reread at least once'),
+    years.length ? stat(years[0], 'earliest logged read') : null,
+  );
+  const select = $('year');
+  for (const y of [...new Set(years)].reverse()) select.append(el('option', { value: y, textContent: y }));
+}
+
+async function init() {
+  const data = await (await fetch('books.json')).json();
+  books = data.books;
+  byId = new Map(books.map((b) => [b.id, b]));
+  buildIndex();
+  renderStats();
+  $('built').textContent = `From my Goodreads and StoryGraph exports, updated ${new Date(data.builtAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}. Descriptions and covers from Open Library.`;
+
+  for (const ex of EXAMPLES) {
+    const button = el('button', { type: 'button', textContent: ex });
+    button.addEventListener('click', () => {
+      $('q').value = state.query = ex;
+      state.shown = PAGE;
+      setSort('best');
+      saveUrl();
+      render();
+      $('q').focus();
+    });
+    $('examples').append(button);
+  }
+
+  const params = new URLSearchParams(location.search);
+  state.query = $('q').value = params.get('q') ?? '';
+  state.year = params.get('year') ?? '';
+  if ([...$('year').options].some((o) => o.value === state.year)) $('year').value = state.year;
+  else state.year = '';
+  setSort(['best', 'recent', 'rating', 'title'].includes(params.get('sort')) ? params.get('sort') : 'best');
+
+  let timer;
+  $('q').addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      state.query = $('q').value;
+      state.shown = PAGE;
+      saveUrl();
+      render();
+    }, 120);
+  });
+  $('year').addEventListener('change', () => {
+    state.year = $('year').value;
+    state.shown = PAGE;
+    saveUrl();
+    render();
+  });
+  $('sort').addEventListener('click', (e) => {
+    const button = e.target.closest('button[data-sort]');
+    if (!button) return;
+    setSort(button.dataset.sort);
+    state.shown = PAGE;
+    saveUrl();
+    render();
+  });
+  $('show-more').addEventListener('click', () => {
+    state.shown += PAGE;
+    render();
+  });
+  render();
+}
+
+init().catch((err) => {
+  console.error(err);
+  $('empty').hidden = false;
+  $('empty').textContent = 'The book list didn’t load. Try refreshing.';
+});
+</script>
+</body>
+</html>
