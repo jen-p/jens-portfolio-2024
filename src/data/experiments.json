@@ -1,5 +1,13 @@
 [
   {
+    "id": "books",
+    "title": "Every Book I've Read, by What It Was About",
+    "desc": "A search of my Goodreads and StoryGraph history by plot, character or year, for when I can't remember the title",
+    "link": "/experiments/books/index.html",
+    "hero": "/images/experiments/books.png",
+    "alt": "Search results for \"dragon riders\": Fourth Wing, Iron Flame and Lord of Chaos, each with its cover, the date Jen read it, and the matching words highlighted in its description"
+  },
+  {
     "id": "reading-2026",
     "title": "2026, Wrapped in Pages",
     "desc": "My reading year in review, built from my Goodreads and StoryGraph exports",

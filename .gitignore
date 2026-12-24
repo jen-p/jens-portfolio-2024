@@ -24,3 +24,6 @@ out
 !/src/data/games/overrides.json
 !/src/data/games/series.json
 /src/data/games/manual/*.private.csv
+
+# Book search: the exports stay in ../book-rec-engine; private overrides can name hidden books.
+/src/data/books/overrides.private.json

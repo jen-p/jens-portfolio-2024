@@ -16,7 +16,9 @@
     "games:playstation": "node scripts/games/sync-playstation.mjs",
     "games:xbox": "node scripts/games/sync-xbox.mjs",
     "games:covers": "node scripts/games/covers.mjs",
-    "games:rate": "node scripts/games/rate-server.mjs"
+    "games:rate": "node scripts/games/rate-server.mjs",
+    "books:describe": "node scripts/books/describe.mjs",
+    "books:build": "node scripts/books/build.mjs"
   },
   "dependencies": {
     "body-parser": "^1.20.3",
